@@ -1,0 +1,18 @@
+# Once a month: opens every official source and lists pages that moved or no longer show the phrase we read.
+# A person then reads the page; nothing is changed automatically.
+name: check sources
+on:
+  schedule:
+    - cron: "0 6 3 * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 tools/check_sources.py

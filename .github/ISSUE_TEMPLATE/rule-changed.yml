@@ -1,0 +1,31 @@
+name: A rule changed or looks wrong
+description: A fee, cap or notice that differs from the official source, a source page that moved, or a gap you can fill.
+title: "[rule] "
+labels: ["rule"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please link the official law, gazette or authority page that shows the rule.
+        Do not post personal details or private documents here; issues are public.
+  - type: input
+    id: rule
+    attributes:
+      label: Record id
+      description: For example "sharjah.rent.increase" (see rules.csv).
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source
+      description: Link to the law, gazette or authority page, and the date you read it.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it says now
+      description: The rule as the source states it, and since when it applies if the source says so.
+    validations:
+      required: true

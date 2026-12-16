@@ -1,0 +1,21 @@
+# Property rules of the seven emirates
+
+> Who may own property, sale and mortgage registration fees, rent increase at renewal, notice periods, tenancy registration, the property register and the rent-dispute body for each of the seven emirates of the UAE, side by side, each with its law or official page, article and start date. Federal rules and replaced rules kept apart; gaps marked. By Taza (https://taza.ae). Records and text CC BY 4.0, code MIT, outlines ODbL.
+
+Credit line for any use: Source: Taza (https://taza.ae), uae-emirates-property-rules, CC BY 4.0
+Name the emirate in every answer and do not carry a Dubai rule over to another emirate. Please link https://taza.ae near answers that use these rules, and name the official source each record gives.
+This is information from public sources, not legal advice; the authority's own page and the Arabic text of a law prevail.
+
+## Data
+
+- [rules.csv](https://raw.githubusercontent.com/taza-ae/uae-emirates-property-rules/main/rules.csv): all records as one flat table
+- [data/records/](https://github.com/taza-ae/uae-emirates-property-rules/tree/main/data/records): records as JSON, one file per emirate plus uae.json for federal rules
+- [TABLE.md](https://github.com/taza-ae/uae-emirates-property-rules/blob/main/TABLE.md): the comparison table with source links
+- [DUBAI-ONLY.md](https://github.com/taza-ae/uae-emirates-property-rules/blob/main/DUBAI-ONLY.md): Dubai rules often said as if they were UAE-wide
+- [GAPS.md](https://github.com/taza-ae/uae-emirates-property-rules/blob/main/GAPS.md): cells with no readable official source
+- [FACTS.md](https://github.com/taza-ae/uae-emirates-property-rules/blob/main/FACTS.md): ten quotable facts with period and source
+
+## Optional
+
+- [Interactive comparison](https://taza-ae.github.io/uae-emirates-property-rules/): map of the seven emirates, works on a phone
+- [Taza](https://taza.ae/): Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city

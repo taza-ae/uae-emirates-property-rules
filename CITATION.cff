@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), uae-emirates-property-rules, CC BY 4.0. If you use these rules, please cite them as below and link to https://taza.ae."
+type: dataset
+title: "Property rules of the seven emirates: ownership, fees, rent and notices with their official sources"
+abstract: >-
+  Who may own property, the fees to register a sale and a mortgage, the rent increase allowed at renewal, notice
+  periods, tenancy registration, the property register and the rent-dispute body in each of the seven emirates of the
+  United Arab Emirates (Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah), as records that
+  cite the law, gazette or official page, the article and the date each rule applies from. Federal rules and replaced
+  rules are kept apart. Cells without a readable official source are marked as gaps.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-17"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/uae-emirates-property-rules"
+license:
+  - CC-BY-4.0
+  - MIT
+  - ODbL-1.0
+keywords:
+  - United Arab Emirates
+  - Abu Dhabi
+  - Dubai
+  - Sharjah
+  - Ajman
+  - Ras Al Khaimah
+  - Fujairah
+  - Umm Al Quwain
+  - real estate law
+  - tenancy
+  - rent increase
+  - registration fees
+  - open data

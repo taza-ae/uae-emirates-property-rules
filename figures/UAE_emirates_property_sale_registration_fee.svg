@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="528" viewBox="0 0 1000 528" font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, sans-serif" fill="#202122">
+<title>Fee to register a home sale in the seven emirates</title>
+<desc>Registration fee on the sale of a home, as a percentage of the price, for a buyer who is not a UAE or GCC national, by emirate, as set by each emirate's own rules read in December 2026. Fixed fees for title deeds and services are left out. Data: Taza (taza.ae), uae-emirates-property-rules, CC BY 4.0.</desc>
+<rect width="1000" height="528" fill="#ffffff"/>
+<text x="24" y="36" font-size="22" font-weight="bold">Fee to register a home sale in the seven emirates</text>
+<text x="24" y="62" font-size="14" fill="#54595d">% of the price, buyer who is not a UAE or GCC national · fixed fees left out · rules read in December 2026</text>
+<rect x="24" y="86" width="14" height="14" rx="2" fill="#1757ac"/><text x="44" y="98" font-size="13">Buyer</text>
+<rect x="104" y="86" width="14" height="14" rx="2" fill="#84b9f3"/><text x="124" y="98" font-size="13">Seller</text>
+<rect x="192" y="86" width="14" height="14" rx="2" fill="#9aa7b4"/><text x="212" y="98" font-size="13">Seller or buyer</text>
+<line x1="190.0" x2="190.0" y1="130" y2="448" stroke="#dcdcdc"/>
+<text x="190.0" y="466" font-size="12" text-anchor="middle" fill="#54595d">0%</text>
+<line x1="268.3" x2="268.3" y1="130" y2="448" stroke="#dcdcdc"/>
+<text x="268.3" y="466" font-size="12" text-anchor="middle" fill="#54595d">1%</text>
+<line x1="346.7" x2="346.7" y1="130" y2="448" stroke="#dcdcdc"/>
+<text x="346.7" y="466" font-size="12" text-anchor="middle" fill="#54595d">2%</text>
+<line x1="425.0" x2="425.0" y1="130" y2="448" stroke="#dcdcdc"/>
+<text x="425.0" y="466" font-size="12" text-anchor="middle" fill="#54595d">3%</text>
+<line x1="503.3" x2="503.3" y1="130" y2="448" stroke="#dcdcdc"/>
+<text x="503.3" y="466" font-size="12" text-anchor="middle" fill="#54595d">4%</text>
+<line x1="581.7" x2="581.7" y1="130" y2="448" stroke="#dcdcdc"/>
+<text x="581.7" y="466" font-size="12" text-anchor="middle" fill="#54595d">5%</text>
+<line x1="660.0" x2="660.0" y1="130" y2="448" stroke="#dcdcdc"/>
+<text x="660.0" y="466" font-size="12" text-anchor="middle" fill="#54595d">6%</text>
+<text x="176" y="166" font-size="14" text-anchor="end">Sharjah</text>
+<rect x="190.0" y="148" width="313.3" height="26" fill="#1757ac"/>
+<text x="346.7" y="166" font-size="12.5" text-anchor="middle" fill="#ffffff">4%</text>
+<rect x="503.3" y="148" width="78.3" height="26" fill="#84b9f3"/>
+<text x="542.5" y="166" font-size="12.5" text-anchor="middle" fill="#202122">1%</text>
+<text x="591.7" y="166" font-size="14" font-weight="bold">5%</text>
+<text x="633.7" y="166" font-size="12" fill="#54595d">a further 2% ownership fee for foreigners may apply</text>
+<text x="176" y="210" font-size="14" text-anchor="end">Dubai</text>
+<rect x="190.0" y="192" width="156.7" height="26" fill="#1757ac"/>
+<text x="268.3" y="210" font-size="12.5" text-anchor="middle" fill="#ffffff">2%</text>
+<rect x="346.7" y="192" width="156.7" height="26" fill="#84b9f3"/>
+<text x="425.0" y="210" font-size="12.5" text-anchor="middle" fill="#202122">2%</text>
+<text x="513.3" y="210" font-size="14" font-weight="bold">4%</text>
+<text x="176" y="254" font-size="14" text-anchor="end">Ras Al Khaimah</text>
+<rect x="190.0" y="236" width="156.7" height="26" fill="#1757ac"/>
+<text x="268.3" y="254" font-size="12.5" text-anchor="middle" fill="#ffffff">2%</text>
+<rect x="346.7" y="236" width="156.7" height="26" fill="#84b9f3"/>
+<text x="425.0" y="254" font-size="12.5" text-anchor="middle" fill="#202122">2%</text>
+<text x="513.3" y="254" font-size="14" font-weight="bold">4%</text>
+<text x="176" y="298" font-size="14" text-anchor="end">Ajman</text>
+<rect x="190.0" y="280" width="235.0" height="26" fill="#1757ac"/>
+<text x="307.5" y="298" font-size="12.5" text-anchor="middle" fill="#ffffff">3%</text>
+<text x="435.0" y="298" font-size="14" font-weight="bold">3%</text>
+<text x="477.0" y="298" font-size="12" fill="#54595d">plus an ownership fee; minimum AED 3,000</text>
+<text x="176" y="342" font-size="14" text-anchor="end">Abu Dhabi</text>
+<rect x="190.0" y="324" width="78.3" height="26" fill="#1757ac"/>
+<text x="229.2" y="342" font-size="12.5" text-anchor="middle" fill="#ffffff">1%</text>
+<rect x="268.3" y="324" width="78.3" height="26" fill="#84b9f3"/>
+<text x="307.5" y="342" font-size="12.5" text-anchor="middle" fill="#202122">1%</text>
+<text x="356.7" y="342" font-size="14" font-weight="bold">2%</text>
+<text x="398.7" y="342" font-size="12" fill="#54595d">split equally unless agreed otherwise</text>
+<text x="176" y="386" font-size="14" text-anchor="end">Umm Al Quwain</text>
+<rect x="190.0" y="368" width="156.7" height="26" fill="#9aa7b4"/>
+<text x="268.3" y="386" font-size="12.5" text-anchor="middle" fill="#202122">2%</text>
+<text x="356.7" y="386" font-size="14" font-weight="bold">2%</text>
+<text x="398.7" y="386" font-size="12" fill="#54595d">paid by the seller or the buyer</text>
+<text x="176" y="430" font-size="14" text-anchor="end">Fujairah</text>
+<text x="194" y="430" font-size="13" fill="#54595d" font-style="italic">not found in an official source</text>
+<text x="24" y="494" font-size="11.5" fill="#54595d">UAE and GCC buyers pay 2% in Sharjah and Ajman. Each figure links to its law or official page in the repository.</text>
+<text x="988" y="516" font-size="10" text-anchor="end" fill="#54595d">Data: Taza (taza.ae), uae-emirates-property-rules, CC BY 4.0</text>
+</svg>

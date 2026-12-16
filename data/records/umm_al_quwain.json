@@ -1,0 +1,239 @@
+{
+ "emirate": "umm_al_quwain",
+ "records": [
+  {
+   "id": "umm_al_quwain.own.foreigners",
+   "topic": "own.foreigners",
+   "status": "current",
+   "summary_en": "UAE and GCC nationals own outright; others may own floors without land in investment areas, usufruct up to 99 years",
+   "summary_ar": "مواطنو الدولة والخليج يتملكون مطلقاً؛ ولغيرهم تملك الطبقات دون الأرض في المناطق الاستثمارية وحق انتفاع حتى 99 عاماً",
+   "value": {
+    "general_rule": "Ownership is limited to UAE nationals, GCC nationals, legal persons wholly owned by them, and public joint-stock companies (Art. 2).",
+    "non_nationals": "Others may own floors/units without the land (\"الطبقات دون الأرض\") in investment areas (المناطق الاستثمارية), which are set by a decision of the Ruler (Art. 1 definition, Art. 3).",
+    "rights": {
+     "usufruct_max_years": 99,
+     "musataha_max_years": 50,
+     "renewable": "by agreement for a similar period",
+     "disposal": "holder of usufruct/musataha over 10 years may dispose incl. mortgage without owner consent unless agreed otherwise"
+    },
+    "investment_areas_list": null
+   },
+   "conditions": "Law 3/2006 as amended by Law 1/2009 (which concerns grant land of nationals and excludes investment land under Decree 7/2006 from that amendment).",
+   "effective_from": "2006-05-21",
+   "effective_from_basis": "Art. 13: in force from publication in the Official Gazette; issue date 21 May 2006 (signature). Publication date not found, so this is the issue date.",
+   "effective_to": null,
+   "law": "Umm Al Quwain Law No. (3) of 2006 on Real Property, amended by Law No. (1) of 2009",
+   "article": "Arts. 1-3",
+   "sources": [
+    {
+     "id": "uaq_law3_2006",
+     "where": "page 3, Arts. 2-3",
+     "quote_ar": "لغير المواطنين ومواطني دول مجلس التعاون الخليجي حق تملك الطبقات دون الأرض في المناطق الاستثمارية ولهم ترتيب كافة الحقوق عليها."
+    },
+    {
+     "id": "uaq_law1_2009",
+     "where": "Arts. 2-4"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "medium",
+   "level": "emirate",
+   "emirate": "umm_al_quwain",
+   "note": "Text read from the page image (scan). The posted official copy carries handwritten margin notes. No Ruler decision listing the investment areas found. Whether later UAQ legislation (after 2009) changed this is unknown: the LD site was last updated July 2017 and no UAQ legislation portal was reachable."
+  },
+  {
+   "id": "umm_al_quwain.fee.sale_registration",
+   "topic": "fee.sale_registration",
+   "status": "current",
+   "summary_en": "2% of the contract value, paid by the seller or the buyer; title deed AED 1,000 plus small fees",
+   "summary_ar": "2% من قيمة العقد يدفعها البائع أو المشتري؛ وورقة الملكية 1,000 درهم مع رسوم صغيرة",
+   "value": {
+    "pct": 2,
+    "base": "contract value",
+    "payer": "seller or buyer (decree does not split it)",
+    "extras": "sale contract registration AED 50 (item 24); title deed issue AED 1,000 + 50 registration + 10 binding (item 3)"
+   },
+   "unit": "percent of contract value",
+   "conditions": "Item 1 \"رسوم بيع اراضي و عقارات\". Art. 3(1): the sale fee is collected from the seller or the buyer. No nationality difference in the table.",
+   "effective_from": "2014-12-16",
+   "effective_from_basis": "Art. 14: in force from signature; signed 16 Dec 2014",
+   "effective_to": null,
+   "law": "Umm Al Quwain Decree No. (6) of 2014 adopting the fees of the Land and Property Department",
+   "article": "Art. 3(1); fee table item 1",
+   "sources": [
+    {
+     "id": "uaq_decree6_2014",
+     "where": "page 2 Art. 3; page 6 table item 1",
+     "quote_ar": "يُستوفى الرسم المقرر على بيع العقار من البائع او المشتري ."
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "medium",
+   "level": "emirate",
+   "emirate": "umm_al_quwain",
+   "note": "Current status unverified: no later UAQ fee instrument was found, but the LD site has not been updated since 2017. Usufruct/musataha contracts: 2% of contract value (item 2; Art. 3(2) amount garbled in OCR)."
+  },
+  {
+   "id": "umm_al_quwain.fee.mortgage_registration",
+   "topic": "fee.mortgage_registration",
+   "status": "current",
+   "summary_en": "1% of the mortgage contract value, paid by the party the right is created for",
+   "summary_ar": "1% من قيمة عقد الرهن يدفعها من تقرر الحق لصالحه",
+   "value": {
+    "pct": 1,
+    "base": "mortgage contract value",
+    "exempt": "Sheikh Zayed Housing Programme mortgages",
+    "mortgage_contract_registration_aed": 50
+   },
+   "unit": "percent",
+   "conditions": "Item 25 (1% of mortgage contract value), item 26 (exempt for Sheikh Zayed housing programme), item 27 increase 1% of the increase, renewal 500, release 500, bank-to-bank transfer 1,000. Payer: the person in whose favour the right is created (Art. 3(3)). Separate \"mortgage title\" (ملكية رهن) for nationals' granted plots under Resolution 7/2008 is charged per square foot.",
+   "effective_from": "2014-12-16",
+   "effective_from_basis": "as fee.sale_registration",
+   "effective_to": null,
+   "law": "Decree No. (6) of 2014",
+   "article": "Art. 3(3); table items 25-37",
+   "sources": [
+    {
+     "id": "uaq_decree6_2014",
+     "where": "page 7 table items 25-27"
+    },
+    {
+     "id": "uaq_decision7_2008",
+     "where": "Arts. 1-4"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "medium",
+   "level": "emirate",
+   "emirate": "umm_al_quwain",
+   "note": "Same currency caveat as the sale fee."
+  },
+  {
+   "id": "umm_al_quwain.rent.increase",
+   "topic": "rent.increase",
+   "status": "gap",
+   "summary_en": "Not found in an official source: the tenancy law (Law 1/2006) is named but its text is not published online",
+   "summary_ar": "لم يُعثر عليه في مصدر رسمي: قانون الإيجار (القانون 1 لسنة 2006) مذكور لكن نصه غير منشور على الإنترنت",
+   "value": null,
+   "effective_from": null,
+   "effective_to": null,
+   "law": "UAQ Law No. (1) of 2006 on landlords and tenants (title known from the recital of Law 3/2006; text not obtained)",
+   "sources": [
+    {
+     "id": "uaq_law3_2006",
+     "where": "page 1, recitals (names the tenancy law)"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "low",
+   "level": "emirate",
+   "emirate": "umm_al_quwain",
+   "note": "not found in an official source. Tried: ld.uaq.ae Laws page (only 5 PDFs: brokerage law, Law 3/2006, Law 1/2009, Resolution 7/2008, Decree 6/2014; no tenancy law); uaq.ae, uaq.gov.ae, legal.uaq.ae, uaqmunicipality.ae, uaqmun.ae (no response); uaqejari.gov.ae (connection failed; firecrawl once: tunnel error); uaelegislation.gov.ae local legislation (403 to scripts); web search for the UAQ tenancy law on official domains (none). Pointers only (not sources): Law 3/2006 recites \"Law No. (1) of 2006 regulating the relationship between landlords and tenants in UAQ\"; press/indexes name amendments Law 1/2007, Law 3/2008 and Law 2/2011. Secondary claims conflict (max 10% a year with notice vs. no fixed cap); none verified."
+  },
+  {
+   "id": "umm_al_quwain.rent.change_notice",
+   "topic": "rent.change_notice",
+   "status": "gap",
+   "summary_en": "Not found in an official source: the tenancy law text is not published online",
+   "summary_ar": "لم يُعثر عليه في مصدر رسمي: نص قانون الإيجار غير منشور على الإنترنت",
+   "value": null,
+   "effective_from": null,
+   "effective_to": null,
+   "law": "UAQ Law No. (1) of 2006 on landlords and tenants (title known from the recital of Law 3/2006; text not obtained)",
+   "sources": [],
+   "checked": "2026-12-17",
+   "confidence": "low",
+   "level": "emirate",
+   "emirate": "umm_al_quwain",
+   "note": "not found in an official source. Tried: ld.uaq.ae Laws page (only 5 PDFs: brokerage law, Law 3/2006, Law 1/2009, Resolution 7/2008, Decree 6/2014; no tenancy law); uaq.ae, uaq.gov.ae, legal.uaq.ae, uaqmunicipality.ae, uaqmun.ae (no response); uaqejari.gov.ae (connection failed; firecrawl once: tunnel error); uaelegislation.gov.ae local legislation (403 to scripts); web search for the UAQ tenancy law on official domains (none). Pointers only (not sources): Law 3/2006 recites \"Law No. (1) of 2006 regulating the relationship between landlords and tenants in UAQ\"; press/indexes name amendments Law 1/2007, Law 3/2008 and Law 2/2011. Secondary claims conflict (max 10% a year with notice vs. no fixed cap); none verified."
+  },
+  {
+   "id": "umm_al_quwain.rent.eviction_notice",
+   "topic": "rent.eviction_notice",
+   "status": "gap",
+   "summary_en": "Not found in an official source: the tenancy law text is not published online",
+   "summary_ar": "لم يُعثر عليه في مصدر رسمي: نص قانون الإيجار غير منشور على الإنترنت",
+   "value": null,
+   "effective_from": null,
+   "effective_to": null,
+   "law": "UAQ Law No. (1) of 2006 on landlords and tenants (title known from the recital of Law 3/2006; text not obtained)",
+   "sources": [],
+   "checked": "2026-12-17",
+   "confidence": "low",
+   "level": "emirate",
+   "emirate": "umm_al_quwain",
+   "note": "not found in an official source. Tried: ld.uaq.ae Laws page (only 5 PDFs: brokerage law, Law 3/2006, Law 1/2009, Resolution 7/2008, Decree 6/2014; no tenancy law); uaq.ae, uaq.gov.ae, legal.uaq.ae, uaqmunicipality.ae, uaqmun.ae (no response); uaqejari.gov.ae (connection failed; firecrawl once: tunnel error); uaelegislation.gov.ae local legislation (403 to scripts); web search for the UAQ tenancy law on official domains (none). Pointers only (not sources): Law 3/2006 recites \"Law No. (1) of 2006 regulating the relationship between landlords and tenants in UAQ\"; press/indexes name amendments Law 1/2007, Law 3/2008 and Law 2/2011. Secondary claims conflict (max 10% a year with notice vs. no fixed cap); none verified."
+  },
+  {
+   "id": "umm_al_quwain.rent.registration",
+   "topic": "rent.registration",
+   "status": "gap",
+   "summary_en": "Not found in an official source: no reachable official page on lease registration or its fee",
+   "summary_ar": "لم يُعثر عليه في مصدر رسمي: لا توجد صفحة رسمية متاحة عن تسجيل عقود الإيجار أو رسومه",
+   "value": null,
+   "effective_from": null,
+   "effective_to": null,
+   "law": "UAQ Law No. (1) of 2006 on landlords and tenants (title known from the recital of Law 3/2006; text not obtained)",
+   "sources": [],
+   "checked": "2026-12-17",
+   "confidence": "low",
+   "level": "emirate",
+   "emirate": "umm_al_quwain",
+   "note": "not found in an official source. Tried: ld.uaq.ae Laws page (only 5 PDFs: brokerage law, Law 3/2006, Law 1/2009, Resolution 7/2008, Decree 6/2014; no tenancy law); uaq.ae, uaq.gov.ae, legal.uaq.ae, uaqmunicipality.ae, uaqmun.ae (no response); uaqejari.gov.ae (connection failed; firecrawl once: tunnel error); uaelegislation.gov.ae local legislation (403 to scripts); web search for the UAQ tenancy law on official domains (none). Pointers only (not sources): Law 3/2006 recites \"Law No. (1) of 2006 regulating the relationship between landlords and tenants in UAQ\"; press/indexes name amendments Law 1/2007, Law 3/2008 and Law 2/2011. Secondary claims conflict (max 10% a year with notice vs. no fixed cap); none verified. A UAQ e-lease platform exists at uaqejari.gov.ae (name from a search result) but could not be opened."
+  },
+  {
+   "id": "umm_al_quwain.body.register",
+   "topic": "body.register",
+   "status": "current",
+   "summary_en": "Land and Property Department, Umm Al Quwain",
+   "summary_ar": "دائرة الأراضي والأملاك في أم القيوين",
+   "value": {
+    "name_en": "Land and Property Department, Umm Al Quwain",
+    "name_ar": "دائرة الأراضي والأملاك",
+    "website": "https://ld.uaq.ae/"
+   },
+   "conditions": "Keeps the real estate register (Decree 6/2014 definitions; Law 3/2006 Art. 1 \"الدائرة\"). Established by Amiri Decree No. 1 of 2001 (recited in Decree 6/2014).",
+   "effective_from": null,
+   "effective_from_basis": "not determined",
+   "effective_to": null,
+   "law": "Law No. (3) of 2006 Art. 1; Decree No. (6) of 2014 recitals",
+   "article": "Art. 1",
+   "sources": [
+    {
+     "id": "uaq_decree6_2014",
+     "where": "page 1 recitals and definitions"
+    },
+    {
+     "id": "uaq_ld_home",
+     "where": "header"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "high",
+   "level": "emirate",
+   "emirate": "umm_al_quwain",
+   "note": "English names vary: \"Land and Property Department\" (u.ae), \"Lands and Property Department\" (fee table letterhead). Contact e-mail on the site uses the domain ld.uaqgov.ae."
+  },
+  {
+   "id": "umm_al_quwain.body.disputes",
+   "topic": "body.disputes",
+   "status": "gap",
+   "summary_en": "Not found in an official source: the federal portal only says to contact the local municipality",
+   "summary_ar": "لم يُعثر عليه في مصدر رسمي: تكتفي البوابة الاتحادية بالإحالة إلى البلدية المحلية",
+   "value": null,
+   "effective_from": null,
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "uaq_uae_portal_leasing",
+     "where": "Rental disputes"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "low",
+   "level": "emirate",
+   "emirate": "umm_al_quwain",
+   "note": "No official page naming the UAQ rent disputes body found. u.ae only says to refer to local municipalities; UAQ municipality sites did not respond. not found in an official source. Tried: ld.uaq.ae Laws page (only 5 PDFs: brokerage law, Law 3/2006, Law 1/2009, Resolution 7/2008, Decree 6/2014; no tenancy law); uaq.ae, uaq.gov.ae, legal.uaq.ae, uaqmunicipality.ae, uaqmun.ae (no response); uaqejari.gov.ae (connection failed; firecrawl once: tunnel error); uaelegislation.gov.ae local legislation (403 to scripts); web search for the UAQ tenancy law on official domains (none). Pointers only (not sources): Law 3/2006 recites \"Law No. (1) of 2006 regulating the relationship between landlords and tenants in UAQ\"; press/indexes name amendments Law 1/2007, Law 3/2008 and Law 2/2011. Secondary claims conflict (max 10% a year with notice vs. no fixed cap); none verified."
+  }
+ ]
+}

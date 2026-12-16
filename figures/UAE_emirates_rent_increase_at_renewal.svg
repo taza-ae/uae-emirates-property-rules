@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570" font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, sans-serif" fill="#202122">
+<title>How far rent may rise when a lease is renewed</title>
+<desc>Largest rent increase allowed at the renewal of a lease, and the notice a landlord must give to change the rent, in the seven emirates of the UAE, as set by each emirate's own rules read in December 2026. Data: Taza (taza.ae), uae-emirates-property-rules, CC BY 4.0.</desc>
+<rect width="1000" height="570" fill="#ffffff"/>
+<text x="24" y="36" font-size="22" font-weight="bold">How far rent may rise when a lease is renewed</text>
+<text x="24" y="62" font-size="14" fill="#54595d">Largest rise allowed by each emirate's rules, and the notice to change the rent · rules read in December 2026</text>
+<text x="190" y="120" font-size="13" font-weight="bold">Largest rise at renewal</text>
+<text x="790" y="120" font-size="13" font-weight="bold">Notice to change the rent</text>
+<line x1="190.0" x2="190.0" y1="138" y2="486" stroke="#dcdcdc"/>
+<text x="190.0" y="504" font-size="12" text-anchor="middle" fill="#54595d">0%</text>
+<line x1="255.0" x2="255.0" y1="138" y2="486" stroke="#dcdcdc"/>
+<text x="255.0" y="504" font-size="12" text-anchor="middle" fill="#54595d">5%</text>
+<line x1="320.0" x2="320.0" y1="138" y2="486" stroke="#dcdcdc"/>
+<text x="320.0" y="504" font-size="12" text-anchor="middle" fill="#54595d">10%</text>
+<line x1="385.0" x2="385.0" y1="138" y2="486" stroke="#dcdcdc"/>
+<text x="385.0" y="504" font-size="12" text-anchor="middle" fill="#54595d">15%</text>
+<line x1="450.0" x2="450.0" y1="138" y2="486" stroke="#dcdcdc"/>
+<text x="450.0" y="504" font-size="12" text-anchor="middle" fill="#54595d">20%</text>
+<text x="176" y="178" font-size="14" text-anchor="end">Abu Dhabi</text>
+<rect x="188" y="160" width="5" height="28" fill="#257de0"/>
+<text x="200.0" y="178" font-size="12.5">0%: frozen since 3 June 2026, until further notice</text>
+<text x="790" y="178" font-size="13">2 months (homes)</text>
+<text x="176" y="226" font-size="14" text-anchor="end">Fujairah</text>
+<rect x="190" y="208" width="65.0" height="28" fill="#257de0"/>
+<text x="265.0" y="226" font-size="12.5">up to 5% of the last rent</text>
+<text x="790" y="226" font-size="13">2 months</text>
+<text x="176" y="274" font-size="14" text-anchor="end">Dubai</text>
+<rect x="190" y="256" width="260.0" height="28" fill="#257de0"/>
+<text x="460.0" y="274" font-size="12.5">0 to 20%, by the gap to the rent index</text>
+<text x="790" y="274" font-size="13">90 days</text>
+<text x="176" y="322" font-size="14" text-anchor="end">Ajman</text>
+<rect x="190" y="304" width="260.0" height="28" fill="#257de0"/>
+<text x="460.0" y="322" font-size="12.5">none in the first 3 years, then up to 20%</text>
+<text x="790" y="322" font-size="13">2 months</text>
+<text x="176" y="370" font-size="14" text-anchor="end">Sharjah</text>
+<rect x="190" y="356" width="260" height="20" fill="#c8ced6" opacity="0.35"/>
+<text x="198" y="370" font-size="12.5" fill="#54595d">none in the first 3 years, then up to market rent</text>
+<text x="790" y="370" font-size="13">none set</text>
+<text x="176" y="418" font-size="14" text-anchor="end">Ras Al Khaimah</text>
+<rect x="190" y="404" width="260" height="20" fill="#c8ced6" opacity="0.35"/>
+<text x="198" y="418" font-size="12.5" fill="#54595d">no cap in law found</text>
+<text x="790" y="418" font-size="13">2 months (standard lease)</text>
+<text x="176" y="466" font-size="14" text-anchor="end">Umm Al Quwain</text>
+<rect x="190" y="452" width="260" height="20" fill="#c8ced6" opacity="0.35"/>
+<text x="198" y="466" font-size="12.5" fill="#54595d">not found in an official source</text>
+<text x="790" y="466" font-size="13">not found</text>
+<text x="24" y="536" font-size="11.5" fill="#54595d">Dubai's 20% applies only when the rent is more than 40% below the official index. Each rule links to its law or official page in the repository.</text>
+<text x="988" y="558" font-size="10" text-anchor="end" fill="#54595d">Data: Taza (taza.ae), uae-emirates-property-rules, CC BY 4.0</text>
+</svg>

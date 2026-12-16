@@ -1,0 +1,503 @@
+{
+ "emirate": "sharjah",
+ "records": [
+  {
+   "id": "sharjah.own.foreigners.before",
+   "topic": "own.foreigners",
+   "status": "replaced",
+   "summary_en": "Only UAE and GCC nationals could own; other foreigners could hold usufruct of up to 100 years",
+   "summary_ar": "كان التملك مقصوراً على مواطني الدولة ودول الخليج؛ ولغيرهم حق انتفاع حتى 100 عام",
+   "value": "ownership limited to UAE and GCC nationals and companies wholly owned by them; exceptions only by Ruler's approval, inheritance or transfer to first-degree relative; foreigners could hold usufruct up to 100 years (ECR 26/2014)",
+   "effective_from": null,
+   "effective_to": "2022-10-27",
+   "replaced_by": "sharjah.own.foreigners",
+   "law": "Law No. (5) of 2010 on Real Estate Registration, original art. 4",
+   "sources": [
+    {
+     "id": "shj_law5_2010",
+     "where": "Article 4 (original text)",
+     "quote_ar": "يقتصر حق تملك العقارات في الإمارة على مواطني الدولة ودول مجلس التعاون لدول الخليج العربية وعلى الشركات والهيئات المملوكة لهم بالكامل"
+    }
+   ],
+   "checked": "2026-12-17",
+   "level": "emirate",
+   "emirate": "sharjah"
+  },
+  {
+   "id": "sharjah.own.foreigners",
+   "topic": "own.foreigners",
+   "status": "current",
+   "summary_en": "UAE and GCC nationals anywhere; since Nov 2022 other nationalities may own freehold in approved development areas and projects, up to 50% of units",
+   "summary_ar": "مواطنو الدولة ودول الخليج في كل مكان؛ ومنذ نوفمبر 2022 يجوز لغيرهم التملك الحر في مناطق ومشاريع التطوير المعتمدة بما لا يتجاوز 50% من الوحدات",
+   "value": {
+    "uae_gcc_nationals": "may own anywhere (Law 5/2010 art. 4)",
+    "other_foreigners_freehold": "full ownership not limited in time, of all property types, only in approved real estate development areas and projects; non-UAE/GCC ownership capped at 50% of the units of a project or area",
+    "other_routes": [
+     "ownership with the Ruler's approval",
+     "inheritance",
+     "transfer from owner to a first-degree relative"
+    ],
+    "usufruct": "up to 100 years, for persons not entitled to own, in areas set by the government; natural persons need a valid UAE residence (ECR 26/2014 arts. 3(2), 6)",
+    "designated_areas_list": null
+   },
+   "unit": "form of right / years",
+   "conditions": "Law 2/2022 replaced art. 4 of Law 5/2010 and opened ownership in development areas and projects 'under controls set by the Executive Council'; ECR 30/2022 set those controls. No list of approved areas/projects is in either instrument: approval is by a committee at the Real Estate Registration Department (ECR 30/2022 arts. 3-4).",
+   "effective_from": "2022-11-01",
+   "effective_from_basis": "ECR 30/2022 dated 1 Nov 2022, in force from issue (art. 5); Law 2/2022 dated 27 Oct 2022 in gazette header, in force from issue (art. 3)",
+   "effective_to": null,
+   "law": "Law No. (5) of 2010 on Real Estate Registration, art. 4 as replaced by Law No. (2) of 2022; Executive Council Resolution No. (30) of 2022 on ownership of real estate by non-UAE and non-GCC nationals; ECR No. (26) of 2014 on usufruct",
+   "article": "Law 2/2022 art. 1 (new art. 4 of Law 5/2010); ECR 30/2022 art. 1; ECR 26/2014 arts. 3, 6",
+   "sources": [
+    {
+     "id": "shj_law2_2022",
+     "where": "Article 1 (new art. 4, item 4)",
+     "quote_ar": "التمليك في مناطق ومشاريع التطوير العقاري وفق الضوابط التي يُحددها المجلس."
+    },
+    {
+     "id": "shj_ecr30_2022",
+     "where": "Article 1",
+     "quote_ar": "يجوز للشخص الطبيعي أو الاعتباري من غير مواطني دولة الإمارات العربية المتحدة أو مواطني دول مجلس التعاون الخليجي، تملك العقارات بكافة أنواعها واستخداماتها ملكية مطلقة غير مقيدة بزمن، وفقاً للضوابط الآتية :"
+    },
+    {
+     "id": "shj_ecr26_2014",
+     "where": "Article 3(2)",
+     "quote_ar": "تكون مدة الانتفاع بحد أقصى (100) مائة عام من تاريخ التوقيع على عقد الانتفاع لدى الدائرة."
+    },
+    {
+     "id": "shj_ec_news_2022",
+     "where": "news of 01 Nov 2022"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "high",
+   "level": "emirate",
+   "emirate": "sharjah",
+   "note": "Law 5/2010 is the real estate REGISTRATION law, not an 'ownership law' as some secondary sources call it. Law 2/2022 also replaced art. 7 (companies owning property). Companies: ECR 9/2022 (og.shj.ae I=1753287) regulates ownership/usufruct by companies. The federal u.ae page still describes only usufruct for foreigners (see other_findings). EC news of 1 Nov 2022 says Law 2/2022 was issued 'yesterday' (31 Oct) while the gazette header dates it 27-10-2022."
+  },
+  {
+   "id": "sharjah.fee.sale_registration.before",
+   "topic": "fee.sale_registration",
+   "status": "replaced",
+   "summary_en": "2% of the property value plus AED 500 for the deed (original 2010 fee table)",
+   "summary_ar": "2% من قيمة العقار و500 درهم للسند (جدول رسوم 2010 الأصلي)",
+   "value": "2% of property value + AED 500 deed (sale)",
+   "effective_from": null,
+   "effective_to": "2015-11-10",
+   "replaced_by": "sharjah.fee.sale_registration",
+   "law": "ECR No. (29) of 2010, original fee table (later replaced via ECR 3/2013, then ECR 39/2015)",
+   "sources": [
+    {
+     "id": "shj_ecr29_2010",
+     "where": "attached fee table, first row",
+     "quote_ar": "2% من قيمة العقار + 500 درهم إصدار سند"
+    }
+   ],
+   "checked": "2026-12-17",
+   "level": "emirate",
+   "emirate": "sharjah",
+   "note": "the gazette page of ECR 29/2010 shows the original table; ECR 3/2013 (not fetched) was an intermediate amendment"
+  },
+  {
+   "id": "sharjah.fee.sale_registration",
+   "topic": "fee.sale_registration",
+   "status": "current",
+   "summary_en": "Seller 1%; buyer 2% (UAE/GCC) or 4% (other nationalities) of the value, plus AED 500 deed; a separate 2% ownership fee for foreigners also exists",
+   "summary_ar": "البائع 1%؛ والمشتري 2% (مواطنو الدولة والخليج) أو 4% (الجنسيات الأخرى) من القيمة، و500 درهم للسند؛ وهناك رسم تمليك 2% لغير المواطنين والخليجيين",
+   "value": {
+    "seller_pct": 1,
+    "buyer_pct_uae_gcc": 2,
+    "buyer_pct_other_nationalities": 4,
+    "title_deed_fee_aed": 500,
+    "non_national_ownership_fee_pct": 2,
+    "initial_sale_contract_attestation_aed": 1000
+   },
+   "unit": "% of property value; AED",
+   "formula": "seller 1% of value; buyer 2% (UAE/GCC) or 4% (other nationalities) of value + AED 500 title deed; ECR 30/2022 adds an 'ownership fee' (رسم تمليك) of 2% of the sale contract value for non-UAE/non-GCC buyers",
+   "conditions": "Fee table attached to ECR 39/2015 (replacing the 2013 table of ECR 29/2010). Whether the ECR 30/2022 2% ownership fee is charged on top of the 4% buyer sale fee, or is the whole charge, is not said in the text; art. 2(2) says a buyer who already holds the unit by attested usufruct pays only the ownership fee and is exempt from the sale fee. Late registration fine: AED 2,000 / 4,000 / 8,000 by contract value bands (<=500k / 500k-1M / >1M), item 35. Agency sale between unrelated parties: extra 2% from the agent-seller (item 24).",
+   "effective_from": "2015-11-10",
+   "effective_from_basis": "ECR 39/2015 dated 10 Nov 2015, in force from issue (art. 2); ECR 30/2022 from 1 Nov 2022",
+   "effective_to": null,
+   "law": "ECR No. (29) of 2010 (Executive Regulation of Law 5/2010) fee table as replaced by ECR No. (39) of 2015; ECR No. (30) of 2022 art. 2",
+   "article": "ECR 39/2015 table item 1 (sale); ECR 30/2022 art. 2",
+   "sources": [
+    {
+     "id": "shj_ecr39_2015",
+     "where": "attached fee table, item 1 'البيع'",
+     "quote_ar": "4% من قيمة العقار إذا كان المشتري من غير مواطني الدولة أو دول مجلس التعاون الخليجي + 500 درهم رسوم إصدار سند ملكية."
+    },
+    {
+     "id": "shj_ecr30_2022",
+     "where": "Article 2(1)",
+     "quote_ar": "يُستوفى رسم تمليك العقار لغير المواطنين والخليجيين بنسبة (2%) من قيمة عقد البيع."
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "medium",
+   "level": "emirate",
+   "emirate": "sharjah",
+   "note": "The gazette page of ECR 39/2015 carries a wrong table caption ('Table 3 attached to ECR 36/2015 on violations and fines of hotel establishments and car rental offices') above the real estate fee rows: a gazette labelling error. ECR 52/2026 (6 Oct 2026) amends ECR 29/2010 but only art. 17 (capacity of parties), not fees. The SRERD site, which may carry a current fee list, blocks scripts. Later fee changes between 2015 and today were searched on og.shj.ae and the Executive Council legislation list (2024-2026) and none was found, but the gazette search engine was not queried exhaustively."
+  },
+  {
+   "id": "sharjah.fee.mortgage_registration",
+   "topic": "fee.mortgage_registration",
+   "status": "current",
+   "summary_en": "0.05% of the mortgage amount plus AED 500; release AED 1,000",
+   "summary_ar": "0.05% من قيمة الرهن و500 درهم؛ وفك الرهن 1,000 درهم",
+   "value": {
+    "pct_of_mortgage_value": 0.05,
+    "title_fee_aed": 500,
+    "release_aed": 1000,
+    "release_cap_aed": 100000
+   },
+   "unit": "% of mortgage amount; AED",
+   "formula": "0.05% of mortgage value + AED 500 deed; increase of mortgage 0.05% of the increase + AED 500; release AED 1,000 per transaction (max AED 100,000); transfer to another lender 0.05% of property value + AED 500 if more than 3/4 of the term has passed (treated as new mortgage), else AED 5,000",
+   "conditions": "Mortgagee must be a bank or licensed finance entity, a housing-support body, or an employer lending to staff (ECR 29/2022 art. 4). Fee rates from the ECR 39/2015 table; ECR 29/2022 refers to 'prescribed fees' without amounts.",
+   "effective_from": "2015-11-10",
+   "effective_from_basis": "ECR 39/2015 in force from issue",
+   "effective_to": null,
+   "law": "ECR No. (39) of 2015 fee table; ECR No. (29) of 2022 on insurance mortgage (الرهن التأميني) of real estate",
+   "article": "ECR 39/2015 table items 3, 4, 26, 27; ECR 29/2022 art. 4",
+   "sources": [
+    {
+     "id": "shj_ecr39_2015",
+     "where": "attached fee table, item 3 'الرهن'",
+     "quote_ar": "05% من قيمة الرهن"
+    },
+    {
+     "id": "shj_ecr29_2022",
+     "where": "Article 4",
+     "quote_ar": "أن يكون المرتهن مصرفاً أو جهة تمويل مرخصة لمزاولة نشاط التمويل في الدولة أو أحد جهات الدعم السكني في الدولة أو المؤسسات التي تمنح قروضاً للعاملين لديها."
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "medium",
+   "level": "emirate",
+   "emirate": "sharjah",
+   "note": "Same caveat as fee.sale_registration on possible later fee changes; '0.05%' as printed (the table writes 0,05% for item 27)."
+  },
+  {
+   "id": "sharjah.rent.increase.before",
+   "topic": "rent.increase",
+   "status": "replaced",
+   "summary_en": "No rise for any reason for 3 years from signing, then 2 years between rises, up to the market rent",
+   "summary_ar": "لا زيادة لأي سبب قبل 3 سنوات من التوقيع، ثم سنتان بين كل زيادة، وبحد أجرة المثل",
+   "value": {
+    "freeze_years_from_signing": 3,
+    "between_increases_years": 2,
+    "after_freeze": "market rent (قيمة المثل)"
+   },
+   "conditions": "no increase 'for any reason' before 3 years from signing; no agreement exception in the text",
+   "effective_from": "2007-06-05",
+   "effective_to": "2024-09-19",
+   "replaced_by": "sharjah.rent.increase",
+   "law": "Law No. (2) of 2007 (repealed by Law 5/2024 art. 23)",
+   "article": "Article 13",
+   "sources": [
+    {
+     "id": "shj_law2_2007",
+     "where": "Article 13(a)",
+     "quote_ar": "لا يجوز للمؤجر - ولأي سبب من الأسباب - زيادة بدل الإيجار المتفق عليه قبل انقضاء ثلاث سنوات من تاريخ توقيع عقد الإيجار."
+    }
+   ],
+   "checked": "2026-12-17",
+   "level": "emirate",
+   "emirate": "sharjah",
+   "note": "gazette page shows the original 2007 text; any later amendments of Law 2/2007 were not checked"
+  },
+  {
+   "id": "sharjah.rent.increase",
+   "topic": "rent.increase",
+   "status": "current",
+   "summary_en": "No rise for 3 years from the start of the tenancy unless both agree; after that the rent may go up to the market rent of similar property",
+   "summary_ar": "لا زيادة قبل 3 سنوات من بداية العلاقة الإيجارية إلا باتفاق الطرفين؛ وبعدها يجوز رفعها إلى أجرة المثل",
+   "value": {
+    "freeze_years_from_start_of_tenancy": 3,
+    "after_agreed_early_increase_freeze_years": 2,
+    "after_freeze": "increase to the market rent of similar property (أجرة المثل)"
+   },
+   "unit": "years",
+   "formula": "no increase before 3 years from the start of the tenancy relationship unless the parties agree; if the tenant accepts an increase within the 3 years, no further increase until 2 years after it; afterwards the rent may be raised to the 'rent of the like', set by the Rental Disputes Centre on dispute using ECR 43/2024 art. 6 criteria",
+   "conditions": "All leases under Law 5/2024 (residential, commercial, industrial, professional); free zones with their own rent tribunals, hotel units, employer-provided free housing, agricultural land and government-granted housing excluded (art. 2). The Executive Council may change the periods (art. 16(3)). New owner cannot raise rent except under the law (art. 17). No percentage cap or rent index found.",
+   "effective_from": "2024-09-19",
+   "effective_from_basis": "Law 5/2024 dated 19 Sep 2024, in force from issue (art. 24)",
+   "effective_to": null,
+   "law": "Law No. (5) of 2024 on Leasing of Real Estate in the Emirate of Sharjah; ECR No. (43) of 2024 (Executive Regulation)",
+   "article": "Law 5/2024 art. 16; ECR 43/2024 art. 6",
+   "sources": [
+    {
+     "id": "shj_law5_2024",
+     "where": "Article 16(1)",
+     "quote_ar": "لا يجوز للمؤجر زيادة بدل الإيجار المتفق عليه قبل انقضاء (3) سنوات من تاريخ بداية العلاقة الإيجارية، ما لم يتفق أطراف عقد الإيجار على غير ذلك، وفي حال قبِل المستأجر بزيادة بدل الإيجار قبل انقضاء الثلاث سنوات، فلا يجوز للمؤجر زيادتها مرة"
+    },
+    {
+     "id": "shj_ecr43_2024",
+     "where": "Article 6",
+     "quote_ar": "أن يكون القياس لتحديد أجرة المثل على عين مماثلة للعين المؤجرة."
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "high",
+   "level": "emirate",
+   "emirate": "sharjah",
+   "note": "ECR 43/2024 art. 8(2)-(3): leases made before the law apply its rules once the art. 16 protection period ends. Official English text not found."
+  },
+  {
+   "id": "sharjah.rent.change_notice",
+   "topic": "rent.change_notice",
+   "status": "gap",
+   "summary_en": "Not found in an official source: the 2024 lease law and its regulation set no notice period for changing rent at renewal",
+   "summary_ar": "لم يُعثر عليه في مصدر رسمي: لا يحدد قانون الإيجار لسنة 2024 ولائحته مدة إخطار لتعديل الأجرة عند التجديد",
+   "value": null,
+   "unit": "days",
+   "conditions": "Neither Law 5/2024 nor its Executive Regulation (ECR 43/2024) sets a notice period for a landlord to change rent or terms at renewal; Law 5/2024 only defines how notices (الإخطار) may be served (notary, registered mail, e-mail, SMS, etc., art. 1). The repealed Law 2/2007 had no such period either (checked arts. 12-16).",
+   "effective_from": null,
+   "effective_to": null,
+   "law": "Law No. (5) of 2024; ECR No. (43) of 2024",
+   "sources": [
+    {
+     "id": "shj_law5_2024",
+     "where": "Article 1, definition of الإخطار",
+     "quote_ar": "كافة المراسلات بين طرفي عقد الإيجار طبقاً لأحكام هذا القانون ولائحته التنفيذية، ويجوز أن يتم عن طريق الكاتب العدل أو البريد المسجل بعلم الوصول أو البريد الالكتروني أو الرسائل النصية الهاتفية أو ما يقوم مقامها من وسائل التقنية الحديثة"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "medium",
+   "level": "emirate",
+   "emirate": "sharjah",
+   "note": "not found in an official source: no specific renewal-change notice in the law or regulation (unlike Dubai's 90 days). A contract term may set one. Federal Civil Transactions law not checked."
+  },
+  {
+   "id": "sharjah.rent.eviction_notice.before",
+   "topic": "rent.eviction_notice",
+   "status": "replaced",
+   "summary_en": "3-year protection from the contract date for all uses; own use or demolition with 3 months' notice",
+   "summary_ar": "حماية 3 سنوات من تاريخ العقد لكل الاستعمالات؛ وللاستعمال الشخصي أو الهدم إخطار 3 أشهر",
+   "value": {
+    "protection_period_years": 3,
+    "own_use_or_demolition_notice_months": 3,
+    "non_payment_days": "15 residential / 30 commercial",
+    "breach_cure_days": 15
+   },
+   "conditions": "3-year protection from the date of the contract for all uses; own use by landlord or adult children only",
+   "effective_from": "2007-06-05",
+   "effective_to": "2024-09-19",
+   "replaced_by": "sharjah.rent.eviction_notice",
+   "law": "Law No. (2) of 2007",
+   "article": "Article 12",
+   "sources": [
+    {
+     "id": "shj_law2_2007",
+     "where": "Article 12, paragraph (a) after item 6",
+     "quote_ar": "إخطار المستأجر بالإخلاء خلال مدة لا تقل عن ثلاثة أشهر سابقة على التاريخ المحدد لإنهاء عقد الإيجار."
+    }
+   ],
+   "checked": "2026-12-17",
+   "level": "emirate",
+   "emirate": "sharjah"
+  },
+  {
+   "id": "sharjah.rent.eviction_notice",
+   "topic": "rent.eviction_notice",
+   "status": "current",
+   "summary_en": "First 3 years (residential) or 5 (other uses) only on listed grounds; own use or demolition needs at least 3 months' notice",
+   "summary_ar": "خلال أول 3 سنوات (سكني) أو 5 (غير سكني) لا إخلاء إلا لأسباب محددة؛ وللاستعمال الشخصي أو الهدم إخطار لا يقل عن 3 أشهر",
+   "value": {
+    "protection_period_years_residential": 3,
+    "protection_period_years_commercial_industrial_professional": 5,
+    "own_use_notice_months": 3,
+    "demolition_rebuild_major_maintenance_notice_months": 3,
+    "non_payment_days": 15,
+    "breach_cure_days": 30
+   },
+   "unit": "years / months / days",
+   "conditions": "Before 3 years (residential) or 5 years (commercial, industrial, professional) from the start of the tenancy the landlord may seek eviction only on listed grounds: unpaid rent 15 days after due; breach not cured 30 days after notice; unlawful assignment/sublease; misuse; demolition, rebuilding or comprehensive maintenance (licences + notice >= 3 months, no re-letting until works are done, ECR 43/2024 art. 4); own residential use by landlord or adult first-degree relative (no other suitable home in the municipality, notice >= 3 months before the eviction date, occupy within 2 months for at least 1 year). Tenant can claim damages if conditions are breached. The law does not state a notice for ending a lease once the protection period has passed; sale of the property does not end the lease (art. 17).",
+   "effective_from": "2024-09-19",
+   "effective_from_basis": "Law 5/2024 in force from issue (art. 24); ECR 43/2024 dated 26 Nov 2024",
+   "effective_to": null,
+   "law": "Law No. (5) of 2024; ECR No. (43) of 2024",
+   "article": "Law 5/2024 art. 13; ECR 43/2024 art. 4",
+   "sources": [
+    {
+     "id": "shj_law5_2024",
+     "where": "Article 13 (opening)",
+     "quote_ar": "لا يجوز للمؤجر أن يطلب إخلاء المستأجر للعين المؤجرة قبل انقضاء (3) سنوات من تاريخ بداية العلاقة الإيجارية لغرض الاستخدام السكني و (5) سنوات لأغراض الاستخدام التجاري أو الصناعي أو المهني، إلا إذا توافر أحد الأسباب الآتية:"
+    },
+    {
+     "id": "shj_ecr43_2024",
+     "where": "Article 4(2)",
+     "quote_ar": "إخطار المستأجر بطلب الإخلاء خلال مدة لا تقل عن (3) أشهر عن الموعد المُحدد للإخلاء."
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "high",
+   "level": "emirate",
+   "emirate": "sharjah",
+   "note": "Tenant early termination: only on proof of exceptional unforeseen circumstances, Centre decides, compensation at least 30% of rent for the remaining term unless agreed otherwise (art. 19)."
+  },
+  {
+   "id": "sharjah.rent.registration.before",
+   "topic": "rent.registration",
+   "status": "replaced",
+   "summary_en": "Attestation fee 2% of annual rent, min AED 200 for residential leases (2007 fee resolution)",
+   "summary_ar": "رسم التصديق 2% من الأجرة السنوية بحد أدنى 200 درهم للسكني (قرار رسوم 2007)",
+   "value": {
+    "fee": "2% of annual rent, min AED 200 (residential and renewals); investment 1%, min AED 500",
+    "fine": "three times the attestation fee",
+    "deadline_days": 15,
+    "who": "landlord unless agreed otherwise"
+   },
+   "effective_from": "2007-07-10",
+   "effective_to": null,
+   "replaced_by": "sharjah.rent.registration",
+   "law": "ECR No. (14) of 2007 fee table; Law No. (2) of 2007 art. 3",
+   "sources": [
+    {
+     "id": "shj_ecr14_2007",
+     "where": "fee table item 1",
+     "quote_ar": "2% من بدل الإيجار السنوي بحد أدنى 200 درهم"
+    }
+   ],
+   "checked": "2026-12-17",
+   "level": "emirate",
+   "emirate": "sharjah",
+   "note": "date the 2% was raised to 4% not found; a municipality news item of 16 Nov 2020 says the residential fee was cut from 4% to 2% until 31 Mar 2021 (temporary COVID relief), so 4% applied before Nov 2020"
+  },
+  {
+   "id": "sharjah.rent.registration",
+   "topic": "rent.registration",
+   "status": "current",
+   "summary_en": "Landlord attests the lease at the municipality within 15 days; residential fee 4% of annual rent, min AED 500 (municipality page)",
+   "summary_ar": "يصدق المؤجر العقد لدى البلدية خلال 15 يوماً؛ والرسم للسكني 4% من الأجرة السنوية بحد أدنى 500 درهم (صفحة البلدية)",
+   "value": {
+    "who": "landlord",
+    "deadline_days": 15,
+    "registrar": "the municipality where the property lies (or entities it authorises)",
+    "fee_residential": "4% of annual rent, min AED 500",
+    "fee_commercial": "5% of annual rent, min AED 500",
+    "fee_investment": "3% of annual rent, min AED 1,000",
+    "extra": "AED 100 per extra year of a multi-year lease; AED 100 if more than one housing unit; service fee AED 150 at the municipality or AED 50 at Tas'heel centres + AED 10 scientific research + AED 10.5 collection",
+    "fine_unattested": "double the attestation fee plus the fee",
+    "system_name": null
+   },
+   "unit": "% of annual rent; AED; days",
+   "conditions": "Attestation (تصديق) of every lease and renewal within 15 days of signing; attested leases are enforceable titles for eviction for non-payment (art. 5); government bodies (except the Centre) refuse unattested leases (art. 4(5)); exempt if a party is a federal or local government body (art. 6). Fee figures are from the Sharjah CITY Municipality service directory; other municipalities of the emirate not checked. The instrument that sets the 4/5/3% rates was not located (probably the municipal fees ECR 5/2013 and its amendments, not fetched). Amnesty: ECR 53/2025 gave 50% off attestation fees and a full fine waiver for unattested leases that ended before 19 Sep 2024, 1 Nov-31 Dec 2025.",
+   "effective_from": "2024-09-19",
+   "effective_from_basis": "duty and 15-day deadline: Law 5/2024 art. 4; fine: ECR 43/2024 art. 2(4) of 26 Nov 2024; fee: service page read 2026-12-17 (no date on page)",
+   "effective_to": null,
+   "law": "Law No. (5) of 2024 art. 4; ECR No. (43) of 2024 arts. 2, 8",
+   "article": "Law 5/2024 art. 4; ECR 43/2024 art. 2(4)",
+   "sources": [
+    {
+     "id": "shj_law5_2024",
+     "where": "Article 4(1)",
+     "quote_ar": "يلتزم المؤجر بتصديق عقد الإيجار أو أي تجديد لمدته ودفع الرسوم المستحقة لدى البلدية أو الجهات التي تفوّضها خلال ( 15 ) يوم من تاريخ تحريره."
+    },
+    {
+     "id": "shj_ecr43_2024",
+     "where": "Article 2(4)",
+     "quote_ar": "في حال عدم تصديق عقد الإيجار وأي تجديد له لدى البلدية أو الجهات التي تُفوّضها، تُفرض غرامة إدارية على المؤجر تُعادل قيمتها ضعف قيمة رسم تصديق عقد الإيجار بالإضافة إلى رسوم التصديق المستحقة."
+    },
+    {
+     "id": "shj_mun_lease_service",
+     "where": "Fees tab (Arabic, culture cookie ar-AE)",
+     "quote_ar": "4% من قيمة الإيجار السنوي بحد أدنى 500 درهم للعقود السكنية"
+    },
+    {
+     "id": "shj_mun_lease_service",
+     "where": "Fees tab (English default)"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "medium",
+   "level": "emirate",
+   "emirate": "sharjah",
+   "note": "The English version of the same service page drops the residential percentage ('From the annual rent value of a minimum of 500 dirhams for residential contracts'); Arabic shows 4%. No branded system name (like Ejari/Tawtheeq) found in official texts."
+  },
+  {
+   "id": "sharjah.body.register",
+   "topic": "body.register",
+   "status": "current",
+   "summary_en": "Sharjah Real Estate Registration Department",
+   "summary_ar": "دائرة التسجيل العقاري في الشارقة",
+   "value": {
+    "name_en": "Sharjah Real Estate Registration Department",
+    "name_ar": "دائرة التسجيل العقاري",
+    "website": "https://www.shjrerd.gov.ae"
+   },
+   "conditions": "Established by Amiri Decree No. (29) of 2008; registers ownership, usufruct and mortgages under Law 5/2010; unregistered dispositions do not create real rights (Law 5/2010).",
+   "effective_from": null,
+   "effective_to": null,
+   "law": "Law No. (5) of 2010 on Real Estate Registration; Amiri Decree No. (29) of 2008",
+   "article": "Law 5/2010 art. 1 (definitions)",
+   "sources": [
+    {
+     "id": "shj_law5_2010",
+     "where": "Article 1, definition",
+     "quote_ar": "الدائرة: دائرة التسجيل العقاري ومكاتبها الفرعية."
+    },
+    {
+     "id": "shj_uae_portal_buying",
+     "where": "Buying property in Sharjah"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "high",
+   "level": "emirate",
+   "emirate": "sharjah",
+   "note": "Website domain taken from u.ae links; shjrerd.gov.ae answers scripts with a WAF block page, so its content was not read."
+  },
+  {
+   "id": "sharjah.body.disputes.before",
+   "topic": "body.disputes",
+   "status": "replaced",
+   "summary_en": "Rental disputes settlement committees and appeal committees",
+   "summary_ar": "لجان فض المنازعات الإيجارية ولجان الاستئناف",
+   "value": "Rental Disputes Settlement Committees (لجان فض المنازعات الإيجارية) and Appeal Committees",
+   "effective_from": null,
+   "effective_to": "2024-09-19",
+   "replaced_by": "sharjah.body.disputes",
+   "law": "Law No. (2) of 2007, part 8",
+   "sources": [
+    {
+     "id": "shj_law2_2007",
+     "where": "Part 8, committees",
+     "quote_ar": "تنشأ لجنة أو أكثر تسمى لجنة فض المنازعات الإيجارية تشكل برئاسة قاض يندبه وزير العدل وعضوية اثنين من ذوي الخبرة والاختصاص في أي من المجالات القانونية أو الهندسية أو المحاسبية أو رجال الأعمال أو الاقتصاد أو كبار الإداريين ويصدر بتسميتهم قرار"
+    }
+   ],
+   "checked": "2026-12-17",
+   "level": "emirate",
+   "emirate": "sharjah"
+  },
+  {
+   "id": "sharjah.body.disputes",
+   "topic": "body.disputes",
+   "status": "current",
+   "summary_en": "Rental Disputes Centre, part of Sharjah City Municipality (since September 2024)",
+   "summary_ar": "مركز المنازعات الإيجارية التابع لبلدية مدينة الشارقة (منذ سبتمبر 2024)",
+   "value": {
+    "name_en": "Rental Disputes Centre in the Emirate of Sharjah (our translation)",
+    "name_ar": "مركز المنازعات الإيجارية في إمارة الشارقة",
+    "website": null,
+    "affiliation": "Sharjah City Municipality"
+   },
+   "conditions": "Judicial centre with legal personality, part of Sharjah City Municipality; hears disputes arising from leases, bounced cheques, compensation and related brokerage, including in free zones without their own rent tribunals; has first-instance and appeal circuits and enforcement (Law 6/2024 art. 6; ECR 40/2024). It took over all cases pending before the former Rental Disputes Settlement Committees.",
+   "effective_from": "2024-09-19",
+   "effective_from_basis": "Law 6/2024 dated 19 Sep 2024, in force from issue",
+   "effective_to": null,
+   "law": "Law No. (6) of 2024 on Establishing and Regulating the Rental Disputes Centre in the Emirate of Sharjah",
+   "article": "Articles 2, 5",
+   "sources": [
+    {
+     "id": "shj_law6_2024",
+     "where": "Article 2",
+     "quote_ar": "يتمتع بالشخصية الاعتبارية والأهلية القانونية اللازمة لتحقيق أهدافه ومباشرة اختصاصاته، ويتبع بلدية مدينة الشارقة."
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "high",
+   "level": "emirate",
+   "emirate": "sharjah",
+   "note": "Name differs slightly between instruments: Law 5/2024 art. 1 defines 'مركز فض المنازعات الإيجارية', Law 6/2024 and ECR 43/2024 use 'مركز المنازعات الإيجارية'. Own website not identified on an official source."
+  }
+ ]
+}

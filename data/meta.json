@@ -1,0 +1,119 @@
+{
+ "emirates": [
+  {
+   "id": "abu_dhabi",
+   "iso": "AE-AZ",
+   "name_en": "Abu Dhabi",
+   "name_ar": "أبوظبي"
+  },
+  {
+   "id": "dubai",
+   "iso": "AE-DU",
+   "name_en": "Dubai",
+   "name_ar": "دبي"
+  },
+  {
+   "id": "sharjah",
+   "iso": "AE-SH",
+   "name_en": "Sharjah",
+   "name_ar": "الشارقة"
+  },
+  {
+   "id": "ajman",
+   "iso": "AE-AJ",
+   "name_en": "Ajman",
+   "name_ar": "عجمان"
+  },
+  {
+   "id": "umm_al_quwain",
+   "iso": "AE-UQ",
+   "name_en": "Umm Al Quwain",
+   "name_ar": "أم القيوين"
+  },
+  {
+   "id": "ras_al_khaimah",
+   "iso": "AE-RK",
+   "name_en": "Ras Al Khaimah",
+   "name_ar": "رأس الخيمة"
+  },
+  {
+   "id": "fujairah",
+   "iso": "AE-FU",
+   "name_en": "Fujairah",
+   "name_ar": "الفجيرة"
+  }
+ ],
+ "topics": [
+  {
+   "id": "own.foreigners",
+   "title_en": "Who may own, and where",
+   "title_ar": "من يحق له التملك وأين",
+   "question_en": "Can a foreigner own a home here, and in which areas?"
+  },
+  {
+   "id": "fee.sale_registration",
+   "title_en": "Fee to register a sale",
+   "title_ar": "رسم تسجيل البيع",
+   "question_en": "What does the land registry charge to register a purchase?"
+  },
+  {
+   "id": "fee.mortgage_registration",
+   "title_en": "Fee to register a mortgage",
+   "title_ar": "رسم تسجيل الرهن",
+   "question_en": "What does it charge to register a mortgage?"
+  },
+  {
+   "id": "rent.increase",
+   "title_en": "Rent increase at renewal",
+   "title_ar": "زيادة الإيجار عند التجديد",
+   "question_en": "How far may a landlord raise the rent?"
+  },
+  {
+   "id": "rent.change_notice",
+   "title_en": "Notice to change the rent or terms",
+   "title_ar": "مهلة الإخطار بتعديل الإيجار أو الشروط",
+   "question_en": "How early must a change be announced?"
+  },
+  {
+   "id": "rent.eviction_notice",
+   "title_en": "Notice to end a lease for the owner's reasons",
+   "title_ar": "مهلة الإخطار بالإخلاء عند انتهاء العقد",
+   "question_en": "How early must a tenant be told to leave for sale, own use or demolition?"
+  },
+  {
+   "id": "rent.registration",
+   "title_en": "Registering a tenancy contract",
+   "title_ar": "تسجيل عقد الإيجار",
+   "question_en": "Where is a lease registered, and for what fee?"
+  },
+  {
+   "id": "body.register",
+   "title_en": "Property register",
+   "title_ar": "جهة تسجيل العقارات",
+   "question_en": "Which authority keeps the property register?"
+  },
+  {
+   "id": "body.disputes",
+   "title_en": "Rent disputes go to",
+   "title_ar": "جهة فض المنازعات الإيجارية",
+   "question_en": "Where does a landlord or tenant file a rent dispute?"
+  }
+ ],
+ "federal_topics": [
+  {
+   "id": "fed.ownership_by_emirate",
+   "title_en": "Ownership is an emirate matter",
+   "title_ar": "التملك شأن محلي لكل إمارة"
+  },
+  {
+   "id": "fed.mortgage_ltv",
+   "title_en": "Mortgage loan caps",
+   "title_ar": "حدود التمويل العقاري"
+  },
+  {
+   "id": "fed.golden_visa",
+   "title_en": "Residence through property",
+   "title_ar": "الإقامة عبر العقار"
+  }
+ ]
+}

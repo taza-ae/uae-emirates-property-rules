@@ -1,0 +1,361 @@
+{
+ "emirate": "ras_al_khaimah",
+ "records": [
+  {
+   "id": "ras_al_khaimah.own.foreigners",
+   "topic": "own.foreigners",
+   "status": "current",
+   "summary_en": "Non-UAE/GCC persons may not acquire property except by inheritance or in areas the Ruler designates; leases capped at 99 years",
+   "summary_ar": "لا يجوز لغير مواطني الدولة والخليج كسب العقار إلا بالإرث أو في المناطق التي يحددها الحاكم؛ وأقصى مدة للإيجار 99 عاماً",
+   "value": {
+    "general_rule": "Non-UAE/non-GCC persons (natural or legal) may not acquire built property or land in RAK by any means except inheritance; the ban covers full ownership, bare ownership (raqaba) and usufruct, and a lease longer than 50 years counts as ownership.",
+    "company_test": "A company is treated as foreign unless UAE/GCC nationals own at least 51% of its capital.",
+    "exceptions": [
+     "areas designated by the Ruler for foreign ownership",
+     "property of a foreign government for its embassy/consulate or head-of-mission residence (reciprocity), or of international organisations"
+    ],
+    "freehold_areas_listed_by_municipality": [
+     "Al Hamra Village",
+     "Mina Al Arab",
+     "Al Marjan Island",
+     "RAK Central",
+     "Julphar Towers",
+     "Al Maareedh (plots) [AR: دفان المعيريض]",
+     "Beach District (announced, upcoming)"
+    ],
+    "forms_of_right": {
+     "freehold": "in designated areas (Ruler's approval)",
+     "leasehold": "long-term lease/investment contract over 20 years recognised as 'non-freehold ownership' (Lease Hold Agreement) in government-classified investment areas, mortgageable (Emiri Decree 15/2006)",
+     "lease_max_years": 99,
+     "musataha": "municipality mortgage service mentions musataha contracts up to 50 years (service page, not law)"
+    }
+   },
+   "conditions": "Applies emirate-wide. Designated-area list is not in the law itself: Law 11/2021 Art 13 leaves it to the Ruler; the only list found is on the RAK Municipality (Sanad) service FAQ. A project-specific decree (Emiri Decree 17/2007) makes the Saraya Islands/Julphar island project area a free zone for freehold by non-nationals; Emiri Decree 19/2016 lets certain 51%-UAE/GCC-owned real estate portfolios own freehold inside and outside investment areas.",
+   "effective_from": "2021-09-21",
+   "effective_from_basis": "Law 11/2021 Art 48: in force from issue; issue date 14 Safar 1443 = 21 Sep 2021 stated in the text",
+   "effective_to": null,
+   "law": "RAK Law No. (11) of 2021 on the Real Estate Register, as amended by Law No. (6) of 2026",
+   "article": "Articles 12-13 (ownership); Article 24 (99-year lease cap)",
+   "sources": [
+    {
+     "id": "rak_law11_2021",
+     "where": "Article (12)",
+     "quote_ar": "يحظر على الأجانب من غير مواطني الدولة ومواطني دول مجلس التعاون الخليجي سواء أكانوا أشخاصاً طبيعيين أم اعتباريين اكتساب ملكية العقارات المبنية أو الأراضي الفضاء في الإمارة، أيًّا كان سبب اكتساب الملكية، عدا الميراث."
+    },
+    {
+     "id": "rak_law11_2021",
+     "where": "Article (13) item 1",
+     "quote_ar": "موافقة الحاكم على تملك الأجانب في مناطق يحددها."
+    },
+    {
+     "id": "rak_sanad_sale_ar",
+     "where": "FAQ: ماهي مناطق التملك الحر في رأس الخيمة"
+    },
+    {
+     "id": "rak_decree15_2006",
+     "where": "Article 1 (definition) and Article 3",
+     "quote_ar": "عقد التملك غير الحر: هو عقد الإيجار والاستثمار للعقار طويل الأمد التي تزيد مدته على عشرين عاماً."
+    },
+    {
+     "id": "rak_sanad_sale_en",
+     "where": "FAQ / How Much Will You Pay"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "high",
+   "level": "emirate",
+   "emirate": "ras_al_khaimah",
+   "note": "Instrument designating the freehold areas not found: Emiri Decree 19/2016 cites 'Decision No. 20 of 2005 on freehold in investment projects', 'Decision No. 7 of 2006' and 'Decision No. 12 of 2007' (Lexis Middle East titles the last one 'On Freehold Property to Non-Citizens'), but none of the three is on the RAK legislation portal (~480 titles, see rak_legportal_title_list.txt). Area list therefore comes from a municipality FAQ only (medium). The EN version of the same FAQ renders 'دفان المعيريض' as 'Al Maareedh (Plots)'."
+  },
+  {
+   "id": "ras_al_khaimah.fee.sale_registration",
+   "topic": "fee.sale_registration",
+   "status": "current",
+   "summary_en": "4% of the value: 2% from the buyer and 2% from the seller, plus AED 200 plan and AED 200 deed",
+   "summary_ar": "4% من القيمة: 2% من المشتري و2% من البائع، و200 درهم للمخطط و200 درهم للسند",
+   "value": {
+    "buyer_pct": 2,
+    "seller_pct": 2,
+    "total_pct": 4,
+    "plan_issue_fee_aed": 200,
+    "title_deed_issue_fee_aed": 200,
+    "farmland": "18 fils per sq ft (service page)",
+    "warehouses_and_stores": "exempt (Executive Council Decision 6/2020)"
+   },
+   "unit": "% of property value (value recorded in the Lands & Properties Sector, or an assessed value if the recorded one is not the real value)",
+   "formula": "fee = 2% x value (buyer) + 2% x value (seller)",
+   "conditions": "Sales registered at RAK Municipality's Lands & Properties Sector, land empty or built; table covers industrial, commercial, residential-commercial, residential-investment and residential-tourist land. Warehouses and stores exempt since 7 Jul 2020.",
+   "effective_from": "2017-04-18",
+   "effective_from_basis": "Decision No. 8 of 2017 Art 5: in force from issue; issued 18 Apr 2017 (text). Decision No. 10 of 2017 (22 May 2017) repeats 2%+2% for residential property sales.",
+   "effective_to": null,
+   "law": "Crown Prince Decision No. (8) of 2017 on special fees on sales of immovable property; Decision No. (10) of 2017 on fees for sales of residential immovable property; Executive Council Decision No. (6) of 2020 (warehouses exemption)",
+   "article": "Decision 8/2017 Art 1-3 and attached table; Decision 10/2017 Art 1",
+   "sources": [
+    {
+     "id": "rak_decision10_2017",
+     "where": "Article (1) (OCR of scanned PDF)",
+     "quote_ar": "تستوفي البلدية رسوم على البيوع التي يتم انجازها في قطاع الاراضي والاملاك بشأن معاملات تسجيل الاموال غير منقولة السكنية وذلك بمقدار 2% من المشتري و2% من البائع من قيمة المال غير المنقول."
+    },
+    {
+     "id": "rak_decision8_2017",
+     "where": "Article (1) + table page 2"
+    },
+    {
+     "id": "rak_ecd6_2020",
+     "where": "Article (1)",
+     "quote_ar": "تعفى جميع المستودعات والمخازن من رسوم التسجيل المفروضة بالقرار رقم 8 لسنة 2017 بشأن الرسوم الخاصة على"
+    },
+    {
+     "id": "rak_sanad_sale_ar",
+     "where": "كم تبلغ رسوم الخدمة؟ table"
+    },
+    {
+     "id": "rak_sanad_sale_en",
+     "where": "FAQ / How Much Will You Pay"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "high",
+   "level": "emirate",
+   "emirate": "ras_al_khaimah",
+   "note": "Decision texts are OCR of scanned PDFs (Arabic read directly). Service page says 'market value'; decisions say value recorded in the sector's records or an assessed value. Both decisions were issued by the Crown Prince; Decision 6/2020 calls Decision 8/2017 the fee instrument. Law 11/2021 Art 45 says a fee table is to be issued by the Executive Council - no newer table found, so the 2017 decisions are taken as current."
+  },
+  {
+   "id": "ras_al_khaimah.fee.mortgage_registration",
+   "topic": "fee.mortgage_registration",
+   "status": "current",
+   "summary_en": "0.1% of the mortgage value (municipality service page; the fee instrument was not found)",
+   "summary_ar": "0.1% من قيمة الرهن (صفحة خدمة البلدية؛ لم يُعثر على أداة الرسم)",
+   "value": {
+    "registration_pct": 0.1,
+    "amendment": "AED 200 + 0.1% of the increase over the previous contract",
+    "release_aed": 200,
+    "musataha_contract_pct": 2
+   },
+   "unit": "% of the mortgage contract value",
+   "conditions": "Mortgage (ta'mini or hiyazi) on land, buildings or units at RAK Municipality; musataha contracts (up to 50 years per the page) 2% of total musataha contract value.",
+   "effective_from": null,
+   "effective_from_basis": "service page updated 2026-11-17; underlying fee instrument not found",
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "rak_sanad_mortgage",
+     "where": "كم تبلغ رسوم الخدمة؟ table"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "medium",
+   "level": "emirate",
+   "emirate": "ras_al_khaimah",
+   "note": "Value from the authority's service page only; the fee instrument was not found on the RAK legislation portal. 0.001 = 0.1%."
+  },
+  {
+   "id": "ras_al_khaimah.rent.increase",
+   "topic": "rent.increase",
+   "status": "current",
+   "summary_en": "No statutory cap found; the municipality's standard lease bars a rise until at least a year after the first term",
+   "summary_ar": "لم يُعثر على حد قانوني؛ ويمنع عقد البلدية الموحد الزيادة قبل مرور سنة على الأقل بعد المدة الأولى",
+   "value": {
+    "cap_pct": null,
+    "freeze": "No rent increase until at least one year has passed after the end of the first lease term (clause 13 of the Municipality's standard lease terms)."
+   },
+   "conditions": "Clause of the RAK Municipality standard lease form; Emiri Decree 19/2021 Art 2 requires leases to be written on the Municipality's form. No percentage cap found in any official RAK instrument.",
+   "effective_from": null,
+   "effective_from_basis": "terms page published 2025-08-04 on Sanad; date the clause entered the form unknown",
+   "effective_to": null,
+   "law": "RAK Municipality standard lease contract terms (form required by Emiri Decree No. (19) of 2021, Art 2)",
+   "article": "Clause 13",
+   "sources": [
+    {
+     "id": "rak_sanad_lease_terms",
+     "where": "clause 13",
+     "quote_ar": "لا يجوز زيادة قيمة الإيجار إلا بعد انقضاء سنة واحدة على الأقل من تاريخ انتهاء عقد الإيجار الأول."
+    },
+    {
+     "id": "rak_decree19_2021",
+     "where": "Article (2)",
+     "quote_ar": "يحرر عقد إيجار الأماكن على النموذج المعد لذلك من الدائرة ويصدق عليه وعلى تجديده منها، ولا يعتد بالعقد أو تجديده في المعاملات الرسمية ما لم يكن مصدقاً عليه."
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "low",
+   "level": "emirate",
+   "emirate": "ras_al_khaimah",
+   "note": "No official instrument with a rent cap was found. A RAK rent law was reported issued in Nov 2006 (WAM article 'حاكم راس الخيمة يصدر قانون الايجارات', blocked; Al Etihad 29 Nov 2006 pointer) but it is not on the RAK legislation portal. Law-firm claims of a 5% cap and a tenant-tool claim of '15% with 90 days under RAK Law 8/2008' are NOT supported: the portal's 2008 laws list has no Law 8/2008, and RAK Law 8/2021 is about occupancy (shared/labour housing) with no rent rule. The only 15% figure found in RAK law is the 1981 Municipality Law's municipal rent fee on banks/certain companies, unrelated to rent increases. Clause 13 wording is ambiguous ('one year after the END of the first lease' - may mean no increase at first renewal)."
+  },
+  {
+   "id": "ras_al_khaimah.rent.change_notice",
+   "topic": "rent.change_notice",
+   "status": "current",
+   "summary_en": "Standard municipal lease: 2 months' notice if a party does not want to renew (no statutory period found)",
+   "summary_ar": "العقد الموحد للبلدية: إخطار شهرين لعدم الرغبة في التجديد (لم يُعثر على مدة قانونية)",
+   "value": {
+    "non_renewal_notice_months": 2
+   },
+   "unit": "months before expiry, in writing",
+   "conditions": "Standard lease terms: the contract renews for a similar period unless either party notifies the other in writing of non-renewal at least two months before expiry; staying on without landlord objection counts as renewal. No separate rule for notice of a rent/terms change was found.",
+   "effective_from": null,
+   "effective_from_basis": "terms page published 2025-08-04",
+   "effective_to": null,
+   "law": "RAK Municipality standard lease contract terms",
+   "article": "Clause 7",
+   "sources": [
+    {
+     "id": "rak_sanad_lease_terms",
+     "where": "clause 7",
+     "quote_ar": "يتجدد العقد لفترة مماثلة حسب ما يتفق عليه الطرفان ما لم يخطر أحد الطرفين الطرف الآخر كتابياً برغبته في عدم التجديد قبل انتهاء العقد بشهرين على الأقل."
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "low",
+   "level": "emirate",
+   "emirate": "ras_al_khaimah",
+   "note": "Contract-form term, not a statute. Clause 14: tenant may end early with 3 months' written notice and pays rent for the notice period."
+  },
+  {
+   "id": "ras_al_khaimah.rent.eviction_notice",
+   "topic": "rent.eviction_notice",
+   "status": "gap",
+   "summary_en": "Not found in an official source: the rent law and the disputes committee decree are not published online",
+   "summary_ar": "لم يُعثر عليه في مصدر رسمي: قانون الإيجار ومرسوم لجنة المنازعات غير منشورين على الإنترنت",
+   "value": null,
+   "conditions": "No statutory eviction-notice period (owner's use, sale, demolition) found. Standard lease terms: non-renewal by written notice at least 2 months before expiry (clause 7); termination grounds in clause 6 (non-payment after notice, immoral use, bankruptcy). Law 8/2021 Art 6: 30-day municipal notice to vacate unlawful shared/collective/labour housing (special case). Decree 19/2021 Art 7: landlord must notify the Municipality within 30 days after a unit is vacated.",
+   "effective_from": null,
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "rak_law8_2021",
+     "where": "Article (6)"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "low",
+   "level": "emirate",
+   "emirate": "ras_al_khaimah",
+   "note": "not found in an official source (tried: RAK legislation portal keyword searches المؤجر, الأجرة, زيادة, القيمة الإيجارية, عقود الإيجار, المنازعات الإيجارية; Sanad rent FAQ and lease terms). The 2006 rent law, if still in force, may contain this rule but its text was not found on any official site."
+  },
+  {
+   "id": "ras_al_khaimah.rent.registration",
+   "topic": "rent.registration",
+   "status": "current",
+   "summary_en": "Lease attested by RAK Municipality; fee 5% of the rent, min AED 200 residential or AED 500 other",
+   "summary_ar": "يصدق العقد لدى بلدية رأس الخيمة؛ والرسم 5% من الأجرة بحد أدنى 200 درهم للسكني و500 لغيره",
+   "value": {
+    "system": "RAK Digital (rakdigital.rak.ae) lease attestation service ZL41 (new) / ZL43 (renewal), RAK Municipality",
+    "who": "lease written on Municipality form and attested by the Municipality; landlord collects the fee from the tenant and remits it (tenant may pay directly)",
+    "deadline": "fee collected at signing and each renewal (and at the start of each lease year for multi-year leases), remitted by the 7th of the following month",
+    "fee_pct": 5,
+    "fee_min_aed": {
+     "residential": 200,
+     "non_residential": 500
+    },
+    "application_fee_aed": {
+     "residential": 50,
+     "commercial_investment": 100
+    },
+    "penalty": "fine = twice the fee for not remitting on time, doubled on repeat (Art 8)"
+   },
+   "unit": "% of annual rent in the contract",
+   "conditions": "Unattested leases and renewals are not recognised in official transactions. Since 2025-2026 the residential 5% fee is billed in 12 monthly instalments on the Etihad Water & Electricity bill; leases not renewed are auto-renewed from the last registered data (page published 2026-12-07).",
+   "effective_from": "2021-10-24",
+   "effective_from_basis": "Decree text: in force from issue; issued 18 Rabi I 1443 = 24 Oct 2021",
+   "effective_to": null,
+   "law": "Emiri Decree No. (19) of 2021 on attestation of lease contracts",
+   "article": "Articles 2-4, 8",
+   "sources": [
+    {
+     "id": "rak_decree19_2021",
+     "where": "Article (3)",
+     "quote_ar": "يحصل رسم عن واقعة التصديق على العقد بواقع 5 % من الأجرة المحددة بالعقد بحد أدنى قدره مائتا درهم بالنسبة للعقود السكنية وخمسمائة درهم بالنسبة للعقود غير السكنية."
+    },
+    {
+     "id": "rak_decree19_2021",
+     "where": "Article (4)",
+     "quote_ar": "يجب على المؤجر تحصيل الرسم من المستأجر عند إبرام العقد وتجديده، وفي العقود التي تزيد مدتها على سنة، يحصل الرسم سنويًّا عند بداية كل سنة إيجارية تالية، وعلى المؤجر توريد الرسم المستحق إلى الدائرة في موعد لا يجاوز اليوم السابع من الشهر"
+    },
+    {
+     "id": "rak_sanad_new_lease",
+     "where": "كم تبلغ رسوم الخدمة؟"
+    },
+    {
+     "id": "rak_sanad_lease_faq",
+     "where": "FAQ on 5% fee via EtihadWE bill"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "high",
+   "level": "emirate",
+   "emirate": "ras_al_khaimah",
+   "note": "Decree has two commencement articles (11 and 12) saying the same. Sanad pages say the fee is paid by the tenant and 'no VAT'. The auto-renewal page cites 'Article (2) of Emiri Decree No. (19) of 2021' correctly."
+  },
+  {
+   "id": "ras_al_khaimah.body.register",
+   "topic": "body.register",
+   "status": "current",
+   "summary_en": "RAK Municipality, Lands and Properties Sector (real estate register)",
+   "summary_ar": "دائرة بلدية رأس الخيمة، قطاع الأراضي والأملاك (السجل العقاري)",
+   "value": {
+    "name_en": "Ras Al Khaimah Municipality Department - Lands & Properties Sector (Registration Administration)",
+    "name_ar": "دائرة بلدية رأس الخيمة - قطاع الأراضي والأملاك (إدارة التسجيل)",
+    "website": "https://mun.rak.ae/",
+    "register_name_ar": "السجل العقاري"
+   },
+   "conditions": "Law 11/2021 creates the Real Estate Register within the Lands & Properties Sector of the Municipality Department. Off-plan/developer matters: Real Estate Regulatory Administration (RERA-RAK), also within the Municipality.",
+   "effective_from": "2021-09-21",
+   "effective_from_basis": "Law 11/2021 issue date",
+   "effective_to": null,
+   "law": "Law No. (11) of 2021 on the Real Estate Register",
+   "article": "Articles 1-2",
+   "sources": [
+    {
+     "id": "rak_law11_2021",
+     "where": "Article (2)",
+     "quote_ar": "ينشأ لدى القطاع سجل يسمى السجل العقاري يتكون من مجموعة من الصحائف العقارية المحررة ورقيا أو إلكترونيا تبين أوصاف كل عقار وموقعه والحقوق المتعلقة به والتصرفات الواقعة عليه، والتعديلات التي تطرأ عليه تباعاً."
+    },
+    {
+     "id": "rak_mun_lands_sector",
+     "where": "page"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "high",
+   "level": "emirate",
+   "emirate": "ras_al_khaimah",
+   "note": "Older instruments (Law 3/2013, Emiri Decree 15/2006) refer to a separate 'Lands and Properties Department' (دائرة الأراضي والأملاك); now a sector of the Municipality. The u.ae-supplied link mun.rak.ae/en/Pages/landandpropertysector.aspx returns 404 (stale)."
+  },
+  {
+   "id": "ras_al_khaimah.body.disputes",
+   "topic": "body.disputes",
+   "status": "current",
+   "summary_en": "Real Estate and Rental Disputes Settlement Committee (Emiri Decree 2/2012)",
+   "summary_ar": "لجنة فض المنازعات العقارية والإيجارية (المرسوم الأميري 2 لسنة 2012)",
+   "value": {
+    "name_en": "Real Estate and Rental Disputes Settlement Committee, Ras Al Khaimah",
+    "name_ar": "لجنة فض المنازعات العقارية والإيجارية برأس الخيمة",
+    "website": null,
+    "constituted_by": "Emiri Decree No. (2) of 2012 forming a special judicial committee for real estate and rental disputes, as amended"
+   },
+   "conditions": "Name per Law 8/2021 Art 1; Emiri Decree 19/2021 calls it 'لجنة فض المنازعات الإيجارية برأس الخيمة'; the Municipality's standard lease terms (clause 16) give it jurisdiction over lease disputes. Its execution judge enforces unpaid attestation fees (Decree 19/2021 Art 9).",
+   "effective_from": null,
+   "effective_from_basis": "Emiri Decree 2/2012 text not found",
+   "effective_to": null,
+   "law": "Emiri Decree No. (2) of 2012 (cited in Law 8/2021 preamble)",
+   "sources": [
+    {
+     "id": "rak_law8_2021",
+     "where": "preamble",
+     "quote_ar": "وعلى المرسوم الأميري رقم (2) لسنة 2012 بشأن تشكيل لجنة قضائية خاصة في المنازعات العقارية والإيجارية في إمارة رأس الخيمة، وتعديلاته"
+    },
+    {
+     "id": "rak_sanad_lease_terms",
+     "where": "clause 16"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "medium",
+   "level": "emirate",
+   "emirate": "ras_al_khaimah",
+   "note": "Decree 2/2012 and Emiri Decree 17/2019 (procedure before the committee, per a RAK Courts Facebook post) are not on the RAK legislation portal; no committee website found. Name varies between instruments."
+  }
+ ]
+}

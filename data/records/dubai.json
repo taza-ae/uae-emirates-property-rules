@@ -1,0 +1,310 @@
+{
+ "emirate": "dubai",
+ "records": [
+  {
+   "id": "dubai.own.foreigners",
+   "topic": "own.foreigners",
+   "status": "current",
+   "summary_en": "UAE and GCC nationals anywhere; other foreigners only in areas set by the Ruler: freehold, or usufruct/lease up to 99 years",
+   "value": {
+    "anywhere": [
+     "UAE nationals",
+     "GCC nationals",
+     "companies wholly owned by them",
+     "public joint stock companies"
+    ],
+    "non_nationals": {
+     "where": "areas determined by the Ruler (Regulation No. 3 of 2006 and the resolutions that add land to it)",
+     "rights": [
+      "freehold without time limit",
+      "usufruct or leasehold up to 99 years"
+     ]
+    }
+   },
+   "unit": null,
+   "conditions": "Ownership by non-nationals needs the Ruler's approval and is limited to the designated areas.",
+   "effective_from": "2006-03-13",
+   "effective_from_basis": "date of issue of Law No. (7) of 2006; art. 4 has not been amended (Law No. (7) of 2019 replaced art. 9 only)",
+   "effective_to": null,
+   "law": "Dubai Law No. (7) of 2006 Concerning Real Property Registration",
+   "article": "Article 4",
+   "sources": [
+    {
+     "id": "dxb_law7_2006_ar",
+     "where": "المادة (4)",
+     "quote_ar": "يقتصر حق تملك العقارات في الإمارة على مواطني الدولة ومواطني دول مجلس التعاون لدول الخليج العربية وعلى الشركات المملوكة لهم بالكامل وكذلك على الشركات المساهمة العامة"
+    },
+    {
+     "id": "dxb_law7_2006_en",
+     "where": "Article (4)"
+    }
+   ],
+   "checked": "2026-12-17",
+   "level": "emirate",
+   "emirate": "dubai",
+   "summary_ar": "مواطنو الدولة ودول الخليج في كل مكان؛ وغيرهم في المناطق التي يحددها الحاكم فقط: تملك حر أو انتفاع أو إيجار حتى 99 عاماً"
+  },
+  {
+   "id": "dubai.fee.sale_registration",
+   "topic": "fee.sale_registration",
+   "status": "current",
+   "summary_en": "4% of the price, shared equally by seller and buyer unless they agree otherwise; plus AED 250 title deed and trustee fees",
+   "value": 0.04,
+   "unit": "share of the sale price",
+   "formula": "price × 4%; the DLD page shows seller 2% + buyer 2%",
+   "conditions": "Registration of a sale of land or property in the Dubai Land Department register. Trustee (service partner) fees and AED 10 knowledge + AED 10 innovation fees come on top.",
+   "effective_from": "2013",
+   "effective_from_basis": "Executive Council Resolution No. (30) of 2013 (issued 18.09.2013); exact start not restated on the DLD page",
+   "effective_to": null,
+   "law": "Dubai Executive Council Resolution No. (30) of 2013 Approving Fees of the Land Department",
+   "article": "Schedule, item 1; Article 3(1)",
+   "sources": [
+    {
+     "id": "dxb_ecr30_2013",
+     "where": "fee schedule, item 1"
+    },
+    {
+     "id": "dxb_dld_sale",
+     "where": "Fees"
+    }
+   ],
+   "checked": "2026-12-17",
+   "level": "emirate",
+   "emirate": "dubai",
+   "summary_ar": "4% من الثمن مناصفة بين البائع والمشتري ما لم يتفقا على غير ذلك؛ و250 درهماً لسند الملكية ورسوم أمين التسجيل"
+  },
+  {
+   "id": "dubai.fee.mortgage_registration",
+   "topic": "fee.mortgage_registration",
+   "status": "current",
+   "summary_en": "0.25% of the loan, plus trustee and title deed fees",
+   "value": 0.0025,
+   "unit": "share of the mortgage (debt) amount",
+   "conditions": "Registration of a mortgage with the Dubai Land Department.",
+   "effective_from": "2013",
+   "effective_from_basis": "Executive Council Resolution No. (30) of 2013",
+   "effective_to": null,
+   "law": "Dubai Executive Council Resolution No. (30) of 2013",
+   "article": "Schedule, item 10",
+   "sources": [
+    {
+     "id": "dxb_ecr30_2013",
+     "where": "fee schedule, mortgage"
+    },
+    {
+     "id": "dxb_dld_mortgage",
+     "where": "Fees"
+    }
+   ],
+   "checked": "2026-12-17",
+   "level": "emirate",
+   "emirate": "dubai",
+   "summary_ar": "0.25% من قيمة الرهن"
+  },
+  {
+   "id": "dubai.rent.increase",
+   "topic": "rent.increase",
+   "status": "current",
+   "summary_en": "Tied to the official rent index: 0% if the rent is under 10% below the average for similar homes, then 5, 10, 15 or 20%",
+   "value": [
+    {
+     "gap_max": 10,
+     "max_increase": 0
+    },
+    {
+     "gap_min": 11,
+     "gap_max": 20,
+     "max_increase": 5
+    },
+    {
+     "gap_min": 21,
+     "gap_max": 30,
+     "max_increase": 10
+    },
+    {
+     "gap_min": 31,
+     "gap_max": 40,
+     "max_increase": 15
+    },
+    {
+     "gap_gt": 40,
+     "max_increase": 20
+    }
+   ],
+   "unit": "gap below the index average and the largest increase, both in percent",
+   "formula": "gap = (index average − current rent) / index average × 100; the band of the gap gives the largest increase at renewal",
+   "conditions": "Renewal of any lease in Dubai, including special development zones and free zones such as the DIFC (art. 2). The average is the RERA rent index (today the DLD Rental Index calculator).",
+   "effective_from": "2013-12-18",
+   "effective_from_basis": "in force on the day of issue (art. 4)",
+   "effective_to": null,
+   "law": "Dubai Decree No. (43) of 2013 Determining Rent Increase for Real Property",
+   "article": "Articles 1–4",
+   "sources": [
+    {
+     "id": "dxb_decree43_2013_ar",
+     "where": "المادة (1)",
+     "quote_ar": "تتحدد نسبة الزيادة القصوى في بدل إيجار العقارات في إمارة دبي عند تجديد عقود إيجار العقارات، على النحو التالي"
+    },
+    {
+     "id": "dxb_decree43_2013_en",
+     "where": "Articles (1) to (4)"
+    }
+   ],
+   "checked": "2026-12-17",
+   "level": "emirate",
+   "emirate": "dubai",
+   "summary_ar": "لا زيادة إذا كانت الأجرة أقل من متوسط المثل بأقل من 10%؛ ثم 5% و10% و15% و20% بحسب الفارق عن المؤشر"
+  },
+  {
+   "id": "dubai.rent.change_notice",
+   "topic": "rent.change_notice",
+   "status": "current",
+   "summary_en": "90 days before the lease ends, unless the parties agreed otherwise",
+   "value": 90,
+   "unit": "days before expiry",
+   "conditions": "Either party that wants to change any term of the lease at renewal, the rent included.",
+   "effective_from": "2008-12-01",
+   "effective_from_basis": "date of issue of Law No. (33) of 2008, which replaced art. 14",
+   "effective_to": null,
+   "law": "Dubai Law No. (26) of 2007 as amended by Law No. (33) of 2008",
+   "article": "Article 14",
+   "sources": [
+    {
+     "id": "dxb_law33_2008_ar",
+     "where": "المادة (14)",
+     "quote_ar": "فعليه إخطار الطرف الآخر بذلك قبل مدة لا تقل عن تسعين يوماً من انتهاء العقد"
+    },
+    {
+     "id": "dxb_law33_2008_en",
+     "where": "art. 14 as replaced"
+    }
+   ],
+   "checked": "2026-12-17",
+   "level": "emirate",
+   "emirate": "dubai",
+   "summary_ar": "إخطار قبل 90 يوماً على الأقل من انتهاء العقد لتعديل الأجرة أو أي شرط"
+  },
+  {
+   "id": "dubai.rent.eviction_notice",
+   "topic": "rent.eviction_notice",
+   "status": "current",
+   "summary_en": "12 months' notice, by notary or registered mail, for demolition, major repair, own use or sale",
+   "value": 12,
+   "unit": "months before the eviction date",
+   "conditions": "Eviction at the end of the lease on the grounds of art. 25(2): demolition or rebuilding, renovation that cannot be done with the tenant inside, the owner's own use or use by a first-degree relative, or sale.",
+   "effective_from": "2008-12-01",
+   "effective_from_basis": "date of issue of Law No. (33) of 2008, which replaced art. 25",
+   "effective_to": null,
+   "law": "Dubai Law No. (26) of 2007 as amended by Law No. (33) of 2008",
+   "article": "Article 25(2)",
+   "sources": [
+    {
+     "id": "dxb_law33_2008_ar",
+     "where": "المادة (25) البند (2)",
+     "quote_ar": "يجب أن يقوم المؤجِّر بإخطار المستأجر بأسباب إخلاء العقار قبل اثني عشر شهراً على الأقل"
+    },
+    {
+     "id": "dxb_law33_2008_en",
+     "where": "art. 25(2) as replaced"
+    }
+   ],
+   "checked": "2026-12-17",
+   "level": "emirate",
+   "emirate": "dubai",
+   "summary_ar": "12 شهراً بإخطار عن طريق الكاتب العدل أو البريد المسجل عند انتهاء العقد للبيع أو الاستعمال الشخصي أو الهدم أو التجديد"
+  },
+  {
+   "id": "dubai.rent.registration",
+   "topic": "rent.registration",
+   "status": "current",
+   "summary_en": "Every lease is registered with RERA (Ejari): AED 177.75 online, AED 220 at a trustee centre",
+   "value": {
+    "online_total": 177.75,
+    "trustee_centre_total": 220
+   },
+   "unit": "AED per contract",
+   "conditions": "Art. 4(2): all leases of property under the law and their amendments are registered with RERA. The fee is the DLD e-service fee: AED 100 registration + AED 10 knowledge + AED 10 innovation + service partner fee and VAT.",
+   "effective_from": null,
+   "effective_from_basis": "the obligation dates from Law No. (26) of 2007; the fee page gives no start date (in force when read)",
+   "effective_to": null,
+   "law": "Dubai Law No. (26) of 2007",
+   "article": "Article 4(2)",
+   "sources": [
+    {
+     "id": "dxb_law26_2007_ar",
+     "where": "المادة (4) البند (2)",
+     "quote_ar": "تسجل لدى المؤسسة كافة عقود الإيجار المتعلقة بالعقارات الخاضعة لأحكام هذا القانون وأية تعديلات تطرأ على تلك العقود"
+    },
+    {
+     "id": "dxb_dld_ejari",
+     "where": "Fees"
+    }
+   ],
+   "checked": "2026-12-17",
+   "level": "emirate",
+   "emirate": "dubai",
+   "summary_ar": "تسجيل العقد في نظام إيجاري لدى دائرة الأراضي والأملاك"
+  },
+  {
+   "id": "dubai.body.register",
+   "topic": "body.register",
+   "status": "current",
+   "summary_en": "Dubai Land Department (DLD), the only body allowed to register property rights",
+   "value": {
+    "name_en": "Dubai Land Department",
+    "name_ar": "دائرة الأراضي والأملاك",
+    "url": "https://dubailand.gov.ae/"
+   },
+   "unit": null,
+   "conditions": "Registers property rights and long leases of art. 4; RERA, part of the DLD, registers tenancy contracts.",
+   "effective_from": "2006-03-13",
+   "effective_from_basis": "Law No. (7) of 2006",
+   "effective_to": null,
+   "law": "Dubai Law No. (7) of 2006",
+   "article": "Article 6",
+   "sources": [
+    {
+     "id": "dxb_law7_2006_en",
+     "where": "Article (6)"
+    }
+   ],
+   "checked": "2026-12-17",
+   "level": "emirate",
+   "emirate": "dubai",
+   "summary_ar": "دائرة الأراضي والأملاك في دبي"
+  },
+  {
+   "id": "dubai.body.disputes",
+   "topic": "body.disputes",
+   "status": "current",
+   "summary_en": "Rental Dispute Settlement Centre (RDC) at the DLD, free zones included unless they have their own tribunal",
+   "value": {
+    "name_en": "Rental Dispute Settlement Centre",
+    "name_ar": "مركز فض المنازعات الإيجارية",
+    "url": "https://rdc.gov.ae/"
+   },
+   "unit": null,
+   "conditions": "Exclusive jurisdiction over rent disputes in the emirate, free zones included (art. 6(a)); not for free zones with their own tribunals (such as the DIFC), lease-finance contracts or long leases under Law No. (7) of 2006 (art. 6(b)).",
+   "effective_from": "2013-09-18",
+   "effective_from_basis": "Decree No. (26) of 2013, issued 18.09.2013",
+   "effective_to": null,
+   "law": "Dubai Decree No. (26) of 2013 Concerning the Rent Disputes Settlement Centre",
+   "article": "Article 6",
+   "sources": [
+    {
+     "id": "dxb_decree26_2013_ar",
+     "where": "المادة (6)",
+     "quote_ar": "الفصل في جميع المنازعات الإيجارية التي تنشأ بين مؤجري ومستأجري العقارات الواقعة في الإمارة أو في المناطق الحرة"
+    },
+    {
+     "id": "dxb_decree26_2013_en",
+     "where": "Article (6)"
+    }
+   ],
+   "checked": "2026-12-17",
+   "level": "emirate",
+   "emirate": "dubai",
+   "summary_ar": "مركز فض المنازعات الإيجارية في دائرة الأراضي والأملاك"
+  }
+ ]
+}

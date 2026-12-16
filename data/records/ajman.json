@@ -1,0 +1,315 @@
+{
+ "emirate": "ajman",
+ "records": [
+  {
+   "id": "ajman.own.foreigners",
+   "topic": "own.foreigners",
+   "status": "current",
+   "summary_en": "Nationals and those treated as such anywhere; others only in areas set by Amiri Decree; leases up to 99 years, usufruct up to 50",
+   "summary_ar": "المواطنون ومن في حكمهم في كل مكان؛ وغيرهم في المناطق المحددة بمرسوم أميري فقط؛ والإيجار الطويل حتى 99 عاماً والانتفاع حتى 50",
+   "value": {
+    "general_rule": "Ownership of real property in Ajman is limited to UAE nationals and those treated as such, companies wholly owned by them, and public joint-stock companies.",
+    "non_nationals": "May own only in areas, and for a period, set by an Amiri Decree of the Ruler (the investment / real estate development areas). Law 3/2023 recites Amiri Decree No. 3 of 2022 on determining real estate development areas and lands, and its amendments; that decree was not found on an official site, so the list of areas is not given here.",
+    "rights": {
+     "long_lease_max_years": 99,
+     "usufruct_max_years": 50,
+     "usufruct_note": "unless the instrument creating it says otherwise",
+     "musataha_max_years": 50,
+     "disposal": "Holder of a long lease, usufruct or musataha of more than 10 years may dispose of it, including mortgaging it, without the owner's consent, unless agreed otherwise (Art. 21)."
+    },
+    "title_documents": "Unit ownership certificate (شهادة ملكية وحدة عقارية) issued for completed units in real estate development areas."
+   },
+   "conditions": "Applies to property in the emirate including free zones (Art. 2). GCC nationals are not named in Art. 4 (contrast the fee table, which treats GCC nationals like UAE nationals).",
+   "effective_from": "2023-11-17",
+   "effective_from_basis": "Art. 43: in force 30 days after issue; issued 18 Oct 2023 (signature line); published in Ajman Official Gazette No. 10/2023 on 01.11.2023",
+   "effective_to": null,
+   "law": "Ajman Law No. (3) of 2023 on Real Estate Registration in the Emirate of Ajman",
+   "article": "Art. 4 (ownership), Art. 18-21 (long lease, usufruct, musataha)",
+   "sources": [
+    {
+     "id": "ajm_law3_2023",
+     "where": "page 4, Art. 4; page 8, Arts. 18-21",
+     "quote_ar": "يقتصر حق تملك العقارات في الإمارة على المواطنين ومن في حكمهم وعلى الشركات المملوكة لهم بالكامل وكذلك على الشركات المساهمة العامة."
+    },
+    {
+     "id": "ajm_gazette_2023_10",
+     "where": "index + Art. 43"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "high",
+   "level": "emirate",
+   "emirate": "ajman",
+   "note": "PDF is a scan; years (99/50/50) read from the page image, OCR garbles them. Article 18 number inferred from sequence (heading on previous page). List of non-national areas: gap (Decree 3/2022 not found on ajmanlegal.gov.ae or ajmanre.gov.ae).",
+   "replaced_note": "Amiri Decree No. 7 of 2008 on acquiring and registering land ownership in Ajman; Amiri Decree No. 8 of 2008 on jointly owned property repealed by Law 3/2023 Art. 40(a); old texts not fetched"
+  },
+  {
+   "id": "ajman.fee.sale_registration",
+   "topic": "fee.sale_registration",
+   "status": "current",
+   "summary_en": "2% (UAE/GCC buyer, min AED 2,500) or 3% of the valuation paid by a non-national buyer (min AED 3,000) plus an ownership fee",
+   "summary_ar": "2% (مشتري مواطن أو خليجي، بحد أدنى 2,500 درهم) أو 3% من التقييم يتحملها المشتري غير المواطن (بحد أدنى 3,000) مع رسوم التمليك",
+   "value": {
+    "uae_gcc_buyer_pct": 2,
+    "uae_gcc_min_aed": 2500,
+    "non_national_buyer_pct": 3,
+    "non_national_min_aed": 3000,
+    "non_national_extra": "plus \"Tamleek\" (ownership) fees (رسوم التمليك)",
+    "base": "value of the sale (GCC) / valuation of the property (non-national) as worded in the table",
+    "warehouse_sale": "no fee if conditions met (industrial area, land ≤600 m², building ≥80% of plot, buyer UAE/GCC national)",
+    "govt_housing_programme": 2000
+   },
+   "unit": "percent of value; AED minimum",
+   "formula": "mixed nationalities: 2% on the UAE/GCC owners' share (min 2,500) + 3% on the other owners' share (min 3,000)",
+   "conditions": "Item 1 of Table 1: sale of real estate other than warehouses. Payer: the table says the 3% is borne by the buyer; the ARRA service page says \"ownership fees to be borne by the buyer\". The table does not set a separate seller share for item 1; the service page lists \"Seller's Fee - 1\" without explanation. Unit sales in development projects (item ~66 \"تسجيل بيع وحدة عقارية\") carry 2% of the unit valuation on the buyer, min 2,500 per OCR; not verified on the page image.",
+   "effective_from": "2025-07-28",
+   "effective_from_basis": "Art. 4: in force 60 days after issue; issued 29 May 2025 (signature line). Computed date.",
+   "effective_to": null,
+   "law": "Amiri Decision No. (9) of 2025 on service fees, violations and fines applied by the Department of Land and Real Estate Regulation in Ajman",
+   "article": "Table 1, items 1-3",
+   "sources": [
+    {
+     "id": "ajm_decision9_2025",
+     "where": "page 3, Table 1 item 1"
+    },
+    {
+     "id": "ajm_arra_sale_service",
+     "where": "Service fees"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "high",
+   "level": "emirate",
+   "emirate": "ajman",
+   "note": "Tamleek fee amount is not in the table; the service page says non-resident land ownership fee depends on land area and use, minimum AED 10,000, via a scripted calculator (not read). Decision signed by the Crown Prince (Ammar bin Humaid).",
+   "replaced_note": "Amiri Decree No. (1) of 2017 on ARRA service fees and fines repealed by Amiri Decree No. 1 of 2025 (recited in Decision 9/2025); old values not fetched"
+  },
+  {
+   "id": "ajman.fee.mortgage_registration",
+   "topic": "fee.mortgage_registration",
+   "status": "current",
+   "summary_en": "0.5% of the mortgage value, min AED 1,000",
+   "summary_ar": "0.5% من قيمة الرهن بحد أدنى 1,000 درهم",
+   "value": {
+    "pct": 0.5,
+    "min_aed": 1000,
+    "base": "mortgage value"
+   },
+   "unit": "percent; AED minimum",
+   "conditions": "Item 44: registration of mortgage of a property or unit. Increase of mortgage amount: 0.5% of the increase, min 1,000 (item 46); extension of term 500 (item 45); transfer between financiers 1,000 (item 48).",
+   "effective_from": "2025-07-28",
+   "effective_from_basis": "as fee.sale_registration",
+   "effective_to": null,
+   "law": "Amiri Decision No. (9) of 2025",
+   "article": "Table 1, items 44-49",
+   "sources": [
+    {
+     "id": "ajm_decision9_2025",
+     "where": "page 6, Table 1 item 44",
+     "quote_ar": "من قيمة الرهن وبحد أدني 1000 درهم"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "high",
+   "level": "emirate",
+   "emirate": "ajman",
+   "note": "Payer not stated for item 44."
+  },
+  {
+   "id": "ajman.rent.increase",
+   "topic": "rent.increase",
+   "status": "current",
+   "summary_en": "No rise in the first 3 years; then up to 20% with notice; more than 20% only through the disputes body",
+   "summary_ar": "لا زيادة في أول 3 سنوات؛ ثم حتى 20% بإخطار؛ وما زاد على 20% عن طريق جهة فض المنازعات فقط",
+   "value": {
+    "freeze_years": 3,
+    "cap_pct": 20,
+    "above_cap": "only via the disputes body, after at least 1 year, with proof of costly improvements or market/cost rises, and 3 months' written notice"
+   },
+   "unit": "years; percent of current rent",
+   "formula": "No increase until 3 full years from the start of the lease or from the last increase (whichever later); after that, up to 20% of the current rent with 2 months' written notice before the end of the lease.",
+   "conditions": "Residential, commercial, industrial and professional leases covered by the decree; excludes e.g. agricultural land, guard housing, leases of 8+ years for investment building (Art. 3(2)).",
+   "effective_from": "2017-01-15",
+   "effective_from_basis": "Art. 1 of the decree: in force from 15 January 2017; issued 12 Jan 2017",
+   "effective_to": null,
+   "law": "Amiri Decree No. (2) of 2017 issuing the Real Estate Rent Law in the Emirate of Ajman",
+   "article": "Art. 6(6), 6(7), 6(8)",
+   "sources": [
+    {
+     "id": "ajm_decree2_2017",
+     "where": "page 8, Art. 6(6)-(8)"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "high",
+   "level": "emirate",
+   "emirate": "ajman",
+   "note": "Settles the conflicting secondary claims: the current instrument is Amiri Decree 2/2017 (3-year freeze, then max 20%, 2 months' notice). The \"Law 2/2008, 10%, 90 days\" claim matches no instrument found on official sites. Law 1/2026 repealed only Arts. 15-19 (disputes committee) of Decree 2/2017; Art. 6 still stands as far as found. Cross-references inside Art. 6 are misnumbered in the official text (e.g. \"المادة (٦٦)\" for 6(6)).",
+   "replaced_note": "Amiri Decree No. (3) of 2009 issuing the amended Real Estate Rent Law of Ajman, amended by Amiri Decrees No. 8 of 2014 and No. 3 of 2016 repealed by Decree 2/2017 Art. 22; its rent-increase rule was not read (text not fetched)"
+  },
+  {
+   "id": "ajman.rent.change_notice",
+   "topic": "rent.change_notice",
+   "status": "current",
+   "summary_en": "Written notice at least 2 months before the lease ends (3 months for a rise above 20%)",
+   "summary_ar": "إخطار خطي قبل شهرين على الأقل من نهاية العقد (3 أشهر للزيادة فوق 20%)",
+   "value": {
+    "increase_within_cap_months": 2,
+    "increase_above_cap_months": 3,
+    "tenant_objection_days": 7
+   },
+   "unit": "months before end of lease; days",
+   "conditions": "Up to 20%: written notice delivered at least 2 months before the end of the current lease. Above 20% via the disputes body: written notice 3 months before the end of the lease; tenant may object in writing within 7 days and must file a claim.",
+   "effective_from": "2017-01-15",
+   "effective_from_basis": "Art. 1",
+   "effective_to": null,
+   "law": "Amiri Decree No. (2) of 2017",
+   "article": "Art. 6(7), 6(8)(c)",
+   "sources": [
+    {
+     "id": "ajm_decree2_2017",
+     "where": "page 8, Art. 6(7) clause (1)"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "high",
+   "level": "emirate",
+   "emirate": "ajman",
+   "note": "Notice for changing other terms not found as a separate rule; Art. 12(1)(a) lets the landlord seek eviction if the tenant refuses to sign the new contract offered in the last month, unless the refusal is due to an unlawful increase."
+  },
+  {
+   "id": "ajman.rent.eviction_notice",
+   "topic": "rent.eviction_notice",
+   "status": "current",
+   "summary_en": "Own or family use, demolition or major renovation: written notice at least 3 months before filing",
+   "summary_ar": "للاستعمال الشخصي أو العائلي أو الهدم أو التجديد الجوهري: إخطار خطي قبل 3 أشهر على الأقل من رفع الدعوى",
+   "value": {
+    "owner_or_family_use_months": 3,
+    "demolition_or_major_renovation_months": 3,
+    "government_public_interest_months": 3
+   },
+   "unit": "months",
+   "conditions": "Even at the end of the lease, eviction only on listed grounds. Owner/relative (1st and 2nd degree) use: written notice at least 3 months before filing the claim. Demolition (unsafe/end of life) or major renovation/change of use: Municipality certificate + permit and 3 months' written notice from the permit date, plus an undertaking under Art. 13. Government-owned property for public interest: written notice of not less than 3 months. Other grounds: non-payment within 2 weeks of due date; breach not cured within 3 weeks of written demand; damage; vacant 4 months; illegal use; unauthorised sublet.",
+   "effective_from": "2017-01-15",
+   "effective_from_basis": "Art. 1",
+   "effective_to": null,
+   "law": "Amiri Decree No. (2) of 2017",
+   "article": "Art. 12(1)(a)-(i)",
+   "sources": [
+    {
+     "id": "ajm_decree2_2017",
+     "where": "pages 13-15, Art. 12"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "medium",
+   "level": "emirate",
+   "emirate": "ajman",
+   "note": "Read from the PDF text layer, which scrambles word order across lines; numbers checked in context but not on the page image. No quote copied for that reason. Sale of the property is not an eviction ground; Art. 5(4) says a new owner may not evict or raise rent except under the decree."
+  },
+  {
+   "id": "ajman.rent.registration",
+   "topic": "rent.registration",
+   "status": "current",
+   "summary_en": "Lease attested at Ajman Municipality within 21 days; residential: free for nationals, 2% of rent for expats, min AED 400",
+   "summary_ar": "يصدق العقد لدى بلدية عجمان خلال 21 يوماً؛ السكني مجاني للمواطنين و2% من الأجرة للوافدين بحد أدنى 400 درهم",
+   "value": {
+    "system": "Ajman Municipality lease attestation (تصديق عقد الإيجار)",
+    "who": "landlord (or ensure the tenant does it)",
+    "deadline_days": 21,
+    "fee": "residential: free for UAE nationals; 2% of the rent value for expatriates, minimum AED 400 (service page)",
+    "penalty": "3x the attestation fee for an unattested lease; 4x if no written lease (Decision 2/2026 Table 2)",
+    "renewal": "each renewal is a new contract to be attested"
+   },
+   "conditions": "Lease must be on the Municipality form. Fee from the Municipality service page for residential leases; commercial/investment/warehouse leases have separate service pages (not read).",
+   "effective_from": "2017-01-15",
+   "effective_from_basis": "Art. 1 of Decree 2/2017 for the duty; fee page has no date",
+   "effective_to": null,
+   "law": "Amiri Decree No. (2) of 2017, Art. 4(1); Amiri Decision No. (2) of 2026, Table 2",
+   "article": "Art. 4(1)",
+   "sources": [
+    {
+     "id": "ajm_decree2_2017",
+     "where": "page 5, Art. 4(1)"
+    },
+    {
+     "id": "ajm_mun_lease_service",
+     "where": "الرسوم",
+     "quote_ar": "رسوم تصديق عقد السكن: مجانًا للمواطنين، و 2% من القيمة الإيجارية للوحدة العقارية للوافدين، وفقًا للحاسبة الإيجارية، وبحد أدنى 400 درهم"
+    },
+    {
+     "id": "ajm_decision2_2026",
+     "where": "page 9, Table 2 items 1-2"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "high",
+   "level": "emirate",
+   "emirate": "ajman",
+   "note": "The instrument fixing the attestation fee (fee regulation under Decree 2/2017 Art. 21(b)) was not found; fee is from the service page only. \"2% of rent value\" — whether annual rent is meant is not said."
+  },
+  {
+   "id": "ajman.body.register",
+   "topic": "body.register",
+   "status": "current",
+   "summary_en": "Department of Land and Real Estate Regulation, Ajman (ARRA)",
+   "summary_ar": "دائرة الأراضي والتنظيم العقاري في عجمان",
+   "value": {
+    "name_en": "Department of Land and Real Estate Regulation, Ajman (ARRA)",
+    "name_ar": "دائرة الأراضي والتنظيم العقاري في عجمان",
+    "website": "https://ajmanre.gov.ae/"
+   },
+   "conditions": "Keeps the real estate register (السجل العقاري) under Law 3/2023; established by Amiri Decree No. 7 of 2017 (recited).",
+   "effective_from": null,
+   "effective_from_basis": "not determined",
+   "effective_to": null,
+   "law": "Law No. (3) of 2023, definitions; Amiri Decree No. (7) of 2017 (not fetched)",
+   "article": "Art. 1 definitions",
+   "sources": [
+    {
+     "id": "ajm_law3_2023",
+     "where": "page 2, definitions (الدائرة)"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "high",
+   "level": "emirate",
+   "emirate": "ajman"
+  },
+  {
+   "id": "ajman.body.disputes",
+   "topic": "body.disputes",
+   "status": "current",
+   "summary_en": "Rental Disputes Settlement Centre, since 1 February 2026",
+   "summary_ar": "مركز فض المنازعات الإيجارية، منذ 1 فبراير 2026",
+   "value": {
+    "name_en": "Rental Disputes Settlement Centre in the Emirate of Ajman",
+    "name_ar": "مركز فض المنازعات الإيجارية في إمارة عجمان",
+    "website": null,
+    "structure": "judicial sector under the Centre head; administrative sector under the Municipality & Planning Department; first-instance and appeal rental committees"
+   },
+   "conditions": "Hears all rental claims on property in the emirate, including free zones (Art. 6). Replaces the Rental Disputes Committee under Decree 2/2017 (Art. 2(b)).",
+   "effective_from": "2026-02-01",
+   "effective_from_basis": "Law 1/2026 Art. 42: in force from 1 February 2026; issued 8 Jan 2026",
+   "effective_to": null,
+   "law": "Ajman Law No. (1) of 2026 on the Rental Disputes Settlement Centre",
+   "article": "Arts. 2, 5, 6, 41, 42",
+   "sources": [
+    {
+     "id": "ajm_law1_2026",
+     "where": "page 2, Art. 2; page 14, Arts. 41-42"
+    },
+    {
+     "id": "ajm_decision2_2026",
+     "where": "Arts. 1-6; in force 1 March 2026"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "high",
+   "level": "emirate",
+   "emirate": "ajman",
+   "note": "No separate website for the Centre found. Fees: Decision 2/2026 (appeal deposit AED 1,000; review petition deposit AED 2,000; table of filing fees).",
+   "replaced_note": "Arts. 15-19 of Decree 2/2017 and Decision 14/2018 repealed by Law 1/2026 Art. 41"
+  }
+ ]
+}

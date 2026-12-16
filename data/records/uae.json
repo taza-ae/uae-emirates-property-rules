@@ -1,0 +1,92 @@
+{
+ "emirate": "uae",
+ "records": [
+  {
+   "id": "uae.ownership_by_emirate",
+   "emirate": "uae",
+   "level": "federal",
+   "topic": "fed.ownership_by_emirate",
+   "status": "current",
+   "summary_en": "No single UAE-wide rule on who may own property: each emirate sets its own, so Dubai's rules do not carry over",
+   "summary_ar": "لا توجد قاعدة اتحادية واحدة لتملك العقارات: كل إمارة تضع قواعدها، فلا تنطبق قواعد دبي على غيرها",
+   "value": null,
+   "unit": null,
+   "conditions": "Ownership, registration and tenancy are set by each emirate's own laws and authorities.",
+   "effective_from": null,
+   "effective_from_basis": "statement on the federal portal; in force when read",
+   "effective_to": null,
+   "law": null,
+   "article": null,
+   "sources": [
+    {
+     "id": "uae_buying_page",
+     "where": "opening paragraph"
+    }
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "uae.mortgage_ltv",
+   "emirate": "uae",
+   "level": "federal",
+   "topic": "fed.mortgage_ltv",
+   "status": "current",
+   "summary_en": "Bank loan caps are federal (Central Bank): expatriate first home up to 80% of value (70% above AED 5M), second home 60%, off-plan 50%",
+   "summary_ar": "حدود التمويل العقاري اتحادية (المصرف المركزي): للوافد حتى 80% من قيمة المسكن الأول (70% فوق 5 ملايين درهم)، و60% للثاني، و50% لما على الخريطة",
+   "value": {
+    "expatriate": {
+     "first_home_upto_5m": 0.8,
+     "first_home_above_5m": 0.7,
+     "further_homes": 0.6
+    },
+    "national": {
+     "first_home_upto_5m": 0.85,
+     "first_home_above_5m": 0.75,
+     "further_homes": 0.65
+    },
+    "off_plan_any_buyer": 0.5
+   },
+   "unit": "largest loan as a share of the property value",
+   "conditions": "Applies to mortgage loans by banks licensed by the Central Bank of the UAE, whatever the emirate.",
+   "effective_from": "2020-04-08",
+   "effective_from_basis": "current version of the consolidated regulations (see taza-ae/dubai-property-rules, cbuae.ltv)",
+   "effective_to": null,
+   "law": "CBUAE Regulations Regarding Mortgage Loans",
+   "article": "Article 3",
+   "sources": [
+    {
+     "id": "uae_cbuae_mortgage",
+     "where": "Article 3(2)"
+    }
+   ],
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "uae.golden_visa_property",
+   "emirate": "uae",
+   "level": "federal",
+   "topic": "fed.golden_visa",
+   "status": "current",
+   "summary_en": "Residence through property is a federal route: at least AED 2 million; u.ae lists it as 5 years, while the DLD and GDRFA pages say 10",
+   "summary_ar": "الإقامة عبر العقار مسار اتحادي: مليونا درهم على الأقل؛ تذكر بوابة الحكومة 5 سنوات بينما تذكر صفحات دبي 10 سنوات",
+   "value": {
+    "min_value_aed": 2000000
+   },
+   "unit": "AED",
+   "conditions": "Real estate investors; the visa itself is issued federally (and by the GDRFA in Dubai).",
+   "effective_from": null,
+   "effective_from_basis": "in force when read",
+   "effective_to": null,
+   "law": null,
+   "article": null,
+   "sources": [
+    {
+     "id": "uae_golden_visa",
+     "where": "table of categories, real estate investments"
+    }
+   ],
+   "checked": "2026-12-17",
+   "note": "Validity differs between official pages: u.ae says 5 years for real estate investments; the DLD and GDRFA pages say 10 years (see taza-ae/dubai-property-rules, golden_visa.validity)."
+  }
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "emirate": "fujairah",
+ "records": [
+  {
+   "id": "fujairah.own.foreigners",
+   "topic": "own.foreigners",
+   "status": "gap",
+   "summary_en": "Not found in an official source: no Fujairah ownership law or decree for foreigners is published online",
+   "summary_ar": "لم يُعثر عليه في مصدر رسمي: لا يوجد قانون أو مرسوم منشور عن تملك الأجانب في الفجيرة",
+   "value": null,
+   "conditions": "No Fujairah instrument on ownership by non-nationals or freehold areas found. Related: Law No. (1) of 2017 bars any disposal or mortgage of residential grant land and government housing (citizen grants); the same news item cites 'Local Order No. (2) of 2007 on land registration' (text not found).",
+   "effective_from": null,
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "fuj_portal_news_law1_2017",
+     "where": "paragraph 2 (preamble list)"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "low",
+   "level": "emirate",
+   "emirate": "fujairah",
+   "note": "not found in an official source. Tried: fujmun.gov.ae laws page (only rent laws listed), circulars page, land e-services catalogue (26 service cards: no nationality rule stated), fujairah.ae portal, web search for Fujairah ownership/registration law (only a 2006 Al Etihad report of a draft land registration law allowing freehold for some nationals - not official). uaelegislation.gov.ae is 403 to scripts. Federal Civil Transactions Law applies in absence of local rules (not researched here)."
+  },
+  {
+   "id": "fujairah.fee.sale_registration",
+   "topic": "fee.sale_registration",
+   "status": "gap",
+   "summary_en": "Not found in an official source: the municipality service card shows no sale fee rate",
+   "summary_ar": "لم يُعثر عليه في مصدر رسمي: بطاقة خدمة البلدية لا تذكر نسبة رسم البيع",
+   "value": null,
+   "conditions": "Fujairah Municipality e-service 'Issue ownership (sale contract)' states fees are calculated by area and land-use type; no percentage published. Buyer and seller must attend to sign.",
+   "effective_from": null,
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "fuj_mun_sale_service",
+     "where": "رسوم الخدمة",
+     "quote_ar": "حسب المساحة ونوع النشاط"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "low",
+   "level": "emirate",
+   "emirate": "fujairah",
+   "note": "not found in an official source as a rate; the authority's page gives only the basis (area and activity type). No fee table or decision found."
+  },
+  {
+   "id": "fujairah.fee.mortgage_registration",
+   "topic": "fee.mortgage_registration",
+   "status": "gap",
+   "summary_en": "Not found in an official source: the municipality service card shows no mortgage fee rate",
+   "summary_ar": "لم يُعثر عليه في مصدر رسمي: بطاقة خدمة البلدية لا تذكر نسبة رسم الرهن",
+   "value": null,
+   "conditions": "Municipality e-service 'Mortgage request' (mortgage and release certificate) gives fee as 'depends on the service'.",
+   "effective_from": null,
+   "effective_to": null,
+   "sources": [
+    {
+     "id": "fuj_mun_mortgage_service",
+     "where": "رسوم الخدمة",
+     "quote_ar": "يعتمد على الخدمة"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "low",
+   "level": "emirate",
+   "emirate": "fujairah",
+   "note": "not found in an official source as a figure."
+  },
+  {
+   "id": "fujairah.rent.increase",
+   "topic": "rent.increase",
+   "status": "current",
+   "summary_en": "At renewal at most 5% of the last rent, notified through the Rental Disputes Committee",
+   "summary_ar": "عند التجديد بحد أقصى 5% من آخر أجرة، بإخطار عن طريق لجنة فض المنازعات الإيجارية",
+   "value": {
+    "cap_pct": 5,
+    "base": "last rent in the expired contract",
+    "when": "at renewal, after notice through the Rental Disputes Committee at least 2 months before expiry",
+    "tacit_acceptance": "tenant who receives notice and stays without written objection to the Committee at least 1 month before expiry is deemed to accept; refusing the notice also counts as acceptance",
+    "committee_powers": "on tacit renewal the Committee may raise rent up to 5% at landlord's request (Art 5(4)); for Committee-extended years up to 5% per year (Art 6(6)); tenant can ask the Committee to cut an increase above 5% (Art 7(5)); for pre-2011 non-residential leases of 3+ years the Committee may extend 3x1 year at +5% a year, or more to reach market rent (Art 5(6))"
+   },
+   "unit": "% of last annual rent",
+   "conditions": "Applies to property let for residential, commercial, industrial, professional or craft use; excludes farmland, guards' housing, temporary event structures, hotels/hotel apartments/furnished flats, and government investment/finance leases (except small investment projects under AED 200,000/yr).",
+   "effective_from": "2011-01-30",
+   "effective_from_basis": "Law text: in force from issue; issued 26 Safar 1432 = 30 Jan 2011",
+   "effective_to": null,
+   "law": "Fujairah Law No. (1) of 2011 on leasing of places in the Emirate of Fujairah, as amended (latest found: Law No. (1) of 2021)",
+   "article": "Article 7(3) and 7(5) (numbers inferred, see note); also 5(4), 5(6), 6(6)",
+   "sources": [
+    {
+     "id": "fuj_law1_2011",
+     "where": "page 9, 'القيمة الإيجارية', item 3",
+     "quote_ar": "ويجب ألا تزيد نسبة الزيادة عن ٥٪ من قيمة آخر أجرة في العقد المنتهى."
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "medium",
+   "level": "emirate",
+   "emirate": "fujairah",
+   "note": "Arabic read from OCR of the scanned PDF served by Fujairah Municipality; article numbers on several pages were lost in OCR and are inferred from order (Art 1 definitions, 2 scope, 3 definition, 4 writing/registration, 5 term, 6 extension, 7 rent value, 8-9 landlord, 10 tenant, 11 termination, 12-13 committee, 14 complaint), consistent with the article numbers cited by the 2021 amendment. The 2021 amendment (Law 1/2021) does not touch Art 7. Law 1/2021 calls Law 1/2011 'وتعديلاته' (and its amendments), so other amendments may exist that we did not find - the cap should be re-checked against any amendment between 2011 and 2021 or after 2021. Third-party claims of 'once every two years after three years' (propdirect) are not in the 2011 text.",
+   "replaced_note": "Fujairah Law No. (2) of 2007 on leasing of places repealed and replaced by Law 1/2011 (final provisions); its rent rule not found"
+  },
+  {
+   "id": "fujairah.rent.change_notice",
+   "topic": "rent.change_notice",
+   "status": "current",
+   "summary_en": "At least 2 months before the lease ends, through the Rental Disputes Committee",
+   "summary_ar": "قبل شهرين على الأقل من انتهاء العقد، عن طريق لجنة فض المنازعات الإيجارية",
+   "value": {
+    "notice_months": 2,
+    "channel": "through the Rental Disputes Committee (notices outside the Committee have no legal effect unless acknowledged)"
+   },
+   "unit": "months before end of term",
+   "conditions": "Rent increase notice: at least 2 months before expiry (Art 7(3)). Non-renewal notice by either party: through the Committee at least 2 months before end of the original or renewed term (Art 5(2)); no landlord notice 2 months before expiry = tacit renewal on same terms (Art 5(3)).",
+   "effective_from": "2011-01-30",
+   "effective_from_basis": "issue date in text",
+   "effective_to": null,
+   "law": "Fujairah Law No. (1) of 2011 on leasing of places in the Emirate of Fujairah, as amended (latest found: Law No. (1) of 2021)",
+   "article": "Article 7(3); Article 5(2)-(3); final provisions (notices via Committee)",
+   "sources": [
+    {
+     "id": "fuj_law1_2011",
+     "where": "page 9, item 3",
+     "quote_ar": "إذا رغب المؤجر في زيادة القيمة الإيجارية وجب عليه إخطار المستأجر عن طريق اللجنة قبل شهرين على الأقل من تاريخ انتهاء مدة التعاقد ."
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "medium",
+   "level": "emirate",
+   "emirate": "fujairah",
+   "note": "Arabic read from OCR of the scanned PDF served by Fujairah Municipality; article numbers on several pages were lost in OCR and are inferred from order (Art 1 definitions, 2 scope, 3 definition, 4 writing/registration, 5 term, 6 extension, 7 rent value, 8-9 landlord, 10 tenant, 11 termination, 12-13 committee, 14 complaint), consistent with the article numbers cited by the 2021 amendment."
+  },
+  {
+   "id": "fujairah.rent.eviction_notice",
+   "topic": "rent.eviction_notice",
+   "status": "current",
+   "summary_en": "Own or adult child's use, or demolition: 5 months' notice; residential tenants protected for 4 years except on listed grounds",
+   "summary_ar": "للسكن الشخصي أو لأحد الأبناء البالغين أو للهدم: إخطار 5 أشهر؛ وحماية المستأجر السكني 4 سنوات إلا لأسباب محددة",
+   "value": {
+    "owner_or_adult_child_use_residential": "notice 5 months before end of term; owner/child must not own another suitable home, must move in within 2 months and stay at least 1 year (else fine AED 3,000-25,000)",
+    "demolition_or_rebuild": "after Municipality demolition permit, notice via the Committee; eviction not before 5 months from notice",
+    "security_of_tenure": "landlord may not seek eviction of a residential tenant before 4 years following the last contract term (6 years for commercial/industrial/professional) except on a statutory ground",
+    "sale": "sale does not end the lease; new owner steps into the landlord's rights and obligations"
+   },
+   "unit": "months",
+   "conditions": "All notices go through the Rental Disputes Committee. Other grounds: rent unpaid >2 months after a one-month demand via the Committee (Art 11(1); the 2021 amendment of Art 10(1) lets the Committee end the lease if the tenant does not pay after warning, removing the earlier 'twice in a row' condition), subletting, damage, illegal use, abandonment, destruction/expropriation.",
+   "effective_from": "2011-01-30",
+   "effective_from_basis": "issue date in text; Art 10(1) and 11(8) replaced by Law 1/2021 of 30 Mar 2021",
+   "effective_to": null,
+   "law": "Fujairah Law No. (1) of 2011 on leasing of places in the Emirate of Fujairah, as amended (latest found: Law No. (1) of 2021)",
+   "article": "Article 11(10)-(11); Article 6(2)-(4); Law 1/2021 Art 1",
+   "sources": [
+    {
+     "id": "fuj_law1_2011",
+     "where": "page 13, item 11",
+     "quote_ar": "إذا رغب المؤجر في شغل العين المؤجرة المخصصة للسكني بنفسه أو أن يشغلها أحد أبنائه البالغين شريطة إلا يكون أيهما مالكاً أو حائز لعقار آخر مناسب للسكني، وأن يتم إخطار المستأجر قبل خمسة أشهر من تاريخ انتهاء مدة التعاقد ، وأن يشغل المؤجر أو أحد"
+    },
+    {
+     "id": "fuj_law1_2021",
+     "where": "Article 1, replacing Art 10(1), 11(8), 14(2), 15(2), 17"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "medium",
+   "level": "emirate",
+   "emirate": "fujairah",
+   "note": "Arabic read from OCR of the scanned PDF served by Fujairah Municipality; article numbers on several pages were lost in OCR and are inferred from order (Art 1 definitions, 2 scope, 3 definition, 4 writing/registration, 5 term, 6 extension, 7 rent value, 8-9 landlord, 10 tenant, 11 termination, 12-13 committee, 14 complaint), consistent with the article numbers cited by the 2021 amendment. The quoted sentence spans several OCR lines; 'إلا' is as printed (likely ألا)."
+  },
+  {
+   "id": "fujairah.rent.registration",
+   "topic": "rent.registration",
+   "status": "current",
+   "summary_en": "Lease registered at Fujairah Municipality; service card fee 2% residential and commercial (base not stated)",
+   "summary_ar": "يسجل العقد لدى بلدية الفجيرة؛ رسم بطاقة الخدمة 2% للسكني والتجاري (دون بيان الأساس)",
+   "value": {
+    "system": "Fujairah Municipality lease attestation (توثيق عقد ايجار) via portal.fujmun.gov.ae / smartFujairah app; 'Ejaar' lease system at ejaar.fujmun.gov.ae",
+    "who": "landlord registers the lease, or tenant has its date certified, in the Municipality register; renewals too",
+    "deadline": "none in the law for new leases; leases existing in 2011 had 3 months (fine = double the fee)",
+    "fee": "2% for residential and commercial, 12% for industrial (service page; base not stated, presumably annual rent)"
+   },
+   "unit": "% (base not stated on the page)",
+   "conditions": "Lease must follow the Municipality model form; unregistered leases are not accepted by local or federal bodies in the emirate. The 'Municipality' is whichever municipality covers the property (Fujairah or Dibba Al Fujairah).",
+   "effective_from": "2011-01-30",
+   "effective_from_basis": "Law 1/2011 issue date",
+   "effective_to": null,
+   "law": "Fujairah Law No. (1) of 2011 on leasing of places in the Emirate of Fujairah, as amended (latest found: Law No. (1) of 2021)",
+   "article": "Article 4(3)-(4) (number inferred); penalties chapter item 1",
+   "sources": [
+    {
+     "id": "fuj_law1_2011",
+     "where": "page 6, item 3",
+     "quote_ar": "ويجب تسجيل عقود إيجار العقارات من قبل المؤجر أو إثبات تاريخها من قبل المستأجر في السجل المعد لذلك في البلدية ."
+    },
+    {
+     "id": "fuj_mun_lease_service",
+     "where": "رسوم الخدمة",
+     "quote_ar": "2% للسكنية والتجارية ، 12% الصناعية"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "medium",
+   "level": "emirate",
+   "emirate": "fujairah",
+   "note": "Fee figure from the service page only (no fee decision found; Law 1/2011 leaves fees to Crown Prince regulations). 12% for industrial looks unusual but is what the page says. Arabic read from OCR of the scanned PDF served by Fujairah Municipality; article numbers on several pages were lost in OCR and are inferred from order (Art 1 definitions, 2 scope, 3 definition, 4 writing/registration, 5 term, 6 extension, 7 rent value, 8-9 landlord, 10 tenant, 11 termination, 12-13 committee, 14 complaint), consistent with the article numbers cited by the 2021 amendment."
+  },
+  {
+   "id": "fujairah.body.register",
+   "topic": "body.register",
+   "status": "current",
+   "summary_en": "Fujairah Municipality, Land and Property Management Department",
+   "summary_ar": "بلدية الفجيرة، إدارة الأراضي والأملاك",
+   "value": {
+    "name_en": "Fujairah Municipality - Land and Property Management Department",
+    "name_ar": "بلدية الفجيرة - إدارة الأراضي والأملاك",
+    "website": "https://www.fujmun.gov.ae/",
+    "also": "Dibba Al Fujairah Municipality for its area (named in Law 1/2017 news)"
+   },
+   "conditions": "Department sections: Land Services, Government Property Management, Housing, Compensation. Title-deed issuance (sale, assignment, inheritance) and mortgage services are Municipality land e-services.",
+   "effective_from": null,
+   "effective_to": null,
+   "law": "Local Order No. (2) of 2007 on land registration (cited; text not found)",
+   "sources": [
+    {
+     "id": "fuj_mun_departments",
+     "where": "Land and property management Department"
+    },
+    {
+     "id": "fuj_mun_land_services",
+     "where": "service list"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "medium",
+   "level": "emirate",
+   "emirate": "fujairah",
+   "note": "The register instrument itself was not found."
+  },
+  {
+   "id": "fujairah.body.disputes",
+   "topic": "body.disputes",
+   "status": "current",
+   "summary_en": "Rental Disputes Settlement Committee (Law 1/2011)",
+   "summary_ar": "لجنة فض المنازعات الإيجارية (القانون 1 لسنة 2011)",
+   "value": {
+    "name_en": "Rental Disputes Settlement Committee (Fujairah)",
+    "name_ar": "لجنة فض المنازعات الإيجارية",
+    "website": null,
+    "constituted_by": "Law 1/2011 (Ruler's decision names chair, members, seats); sub-committees possible; appeal ('تظلم' after 2021 renaming) committee; execution judge within the committees (2021 amendment)"
+   },
+   "conditions": "Hears all landlord-tenant disputes urgently, including interim requests; all statutory notices go through it. Law 1/2021 renamed 'claims' to 'complaints' (شكاوى) and 'appeal' to 'grievance' (تظلم), added reconsideration petitions (Art 19 bis, AED 500 deposit).",
+   "effective_from": "2011-01-30",
+   "effective_from_basis": "Law 1/2011 issue date",
+   "effective_to": null,
+   "law": "Fujairah Law No. (1) of 2011 on leasing of places in the Emirate of Fujairah, as amended (latest found: Law No. (1) of 2021)",
+   "article": "Chapter 5 (Articles 12-13, inferred)",
+   "sources": [
+    {
+     "id": "fuj_law1_2011",
+     "where": "page 14, 'تشكيل اللجنة'",
+     "quote_ar": "تنشأ بموجب هذا القانون لجنة تسمى ( لجنة فض المنازعات الإيجارية ' ويصدر بتشكيلها قرار"
+    }
+   ],
+   "checked": "2026-12-17",
+   "confidence": "medium",
+   "level": "emirate",
+   "emirate": "fujairah",
+   "note": "No website for the committee found. Arabic read from OCR of the scanned PDF served by Fujairah Municipality; article numbers on several pages were lost in OCR and are inferred from order (Art 1 definitions, 2 scope, 3 definition, 4 writing/registration, 5 term, 6 extension, 7 rent value, 8-9 landlord, 10 tenant, 11 termination, 12-13 committee, 14 complaint), consistent with the article numbers cited by the 2021 amendment."
+  }
+ ]
+}
