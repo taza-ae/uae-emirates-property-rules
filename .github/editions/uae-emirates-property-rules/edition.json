@@ -2,23 +2,71 @@
   "name": "uae-emirates-property-rules",
   "github": "taza-ae/uae-emirates-property-rules",
   "doi": "",
-  "title": "UAE Property Rules by Emirate with Official Sources",
+  "title": "Property Rules of the Seven UAE Emirates",
   "subtitle": "Ownership, fees, rent caps and notices in all seven emirates, cited",
   "pretty_name": "Property rules of the seven emirates",
   "licence": {
-    "hf": {"license": "cc-by-4.0"},
+    "hf": {
+      "license": "cc-by-4.0"
+    },
     "kaggle": "CC-BY-4.0",
     "kaggle_fallback": "other"
   },
-  "files": ["rules.csv", "data/records/*.json", "data/sources.json", "data/meta.json", "TABLE.md", "TABLE.ar.md", "DUBAI-ONLY.md", "GAPS.md", "SOURCES.md", "FACTS.md", "DATA-DICTIONARY.md", "LICENSE.md", "NOTICE", "CHANGELOG.md", "CITATION.cff", "llms.txt"],
+  "files": [
+    "rules.csv",
+    "data/records/*.json",
+    "data/sources.json",
+    "data/meta.json",
+    "TABLE.md",
+    "TABLE.ar.md",
+    "DUBAI-ONLY.md",
+    "GAPS.md",
+    "SOURCES.md",
+    "FACTS.md",
+    "DATA-DICTIONARY.md",
+    "LICENSE.md",
+    "NOTICE",
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "llms.txt"
+  ],
   "hf_images": [],
   "cover": ".github/social-preview.png",
-  "hf_tags": ["uae", "dubai", "abu-dhabi", "sharjah", "real-estate", "rent", "legal", "regulations", "fees", "arabic", "open-data", "tabular"],
+  "hf_tags": [
+    "uae",
+    "dubai",
+    "abu-dhabi",
+    "sharjah",
+    "real-estate",
+    "rent",
+    "legal",
+    "regulations",
+    "fees",
+    "arabic",
+    "open-data",
+    "tabular"
+  ],
   "hf_size": "n<1K",
   "hf_configs": [
-    {"config_name": "rules", "data_files": "rules.csv", "default": true}
+    {
+      "config_name": "rules",
+      "data_files": "rules.csv",
+      "default": true
+    }
   ],
-  "kaggle_keywords": ["real estate", "law", "housing", "tabular", "asia"],
-  "notebook_title": "Property rules of the seven UAE emirates: starter notebook",
-  "credit_line": "Source: Taza (https://taza.ae), uae-emirates-property-rules"
+  "kaggle_keywords": [
+    "real estate",
+    "law",
+    "housing",
+    "tabular",
+    "asia"
+  ],
+  "notebook_title": "UAE emirates property rules: starter",
+  "credit_line": "Source: Taza (https://taza.ae), uae-emirates-property-rules",
+  "notebook_tags": [
+    "housing",
+    "asia",
+    "beginner",
+    "pandas"
+  ]
 }

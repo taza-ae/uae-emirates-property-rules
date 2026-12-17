@@ -1,5 +1,5 @@
 # Once a month: opens every official source and lists pages that moved or no longer show the phrase we read.
-# A person then reads the page; nothing is changed automatically.
+# Findings become one GitHub issue for a person to read; the run itself stays green. Nothing is changed automatically.
 name: check sources
 on:
   schedule:
@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  issues: write
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -15,4 +16,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python3 tools/check_sources.py
+      - run: python3 tools/check_sources.py --report report.md
+      - name: Open or update the issue
+        if: hashFiles('report.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -s report.md ]; then echo "nothing to report"; exit 0; fi
+          title="Monthly source check: pages to read again"
+          num=$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number')
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --body-file report.md
+          else
+            gh issue create --title "$title" --body-file report.md
+          fi

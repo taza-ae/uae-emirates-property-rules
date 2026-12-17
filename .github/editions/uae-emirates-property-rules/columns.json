@@ -1,0 +1,91 @@
+{
+ "rules.csv": {
+  "description": "All records as one table: one row per emirate and question, plus federal and replaced rules, each with its law, article, start date and source links.",
+  "columns": {
+   "id": "Record id: <emirate>.<topic>; .before marks a replaced rule; uae. a federal rule",
+   "emirate": "abu_dhabi, dubai, sharjah, ajman, umm_al_quwain, ras_al_khaimah, fujairah, or uae for a federal rule",
+   "level": "emirate (the emirate's own law or authority) or federal (UAE-wide)",
+   "topic": "One of nine questions, e.g. rent.increase or fee.sale_registration, or a fed. topic for a federal rule",
+   "status": "current (in force when read), gap (no readable official source found) or replaced (no longer in force)",
+   "summary_en": "The rule in one line, in our own words (at most 160 characters)",
+   "value": "The rule as data: a number or a JSON object with rates, minimums, periods and who pays; empty for a gap",
+   "unit": "Unit of value where it is a single number",
+   "formula": "How the fee is worked out, where the source gives one",
+   "conditions": "Who and what the rule applies to, exceptions, and where official pages differ",
+   "effective_from": "First day the rule applies (YYYY-MM-DD, or YYYY when only the year is known); empty if the source gives no date",
+   "effective_to": "Last day of a replaced rule, where known",
+   "law": "The law, decree, resolution or official page that sets the rule",
+   "article": "Article, item or section within it",
+   "source_ids": "Ids of the official sources in sources.json, space-separated",
+   "source_urls": "Links to those sources, space-separated, same order",
+   "checked": "Day the source was last read for this record",
+   "note": "What else to know: disagreements between official pages, scans read from the page image, what was not found"
+  }
+ },
+ "abu_dhabi.json": {
+  "description": "Abu Dhabi: the full records as JSON, with Arabic summaries (not yet reviewed), short Arabic quotes from the source and the basis of each start date."
+ },
+ "ajman.json": {
+  "description": "Ajman: the full records as JSON, with Arabic summaries (not yet reviewed), short Arabic quotes from the source and the basis of each start date."
+ },
+ "dubai.json": {
+  "description": "Dubai: the full records as JSON, with Arabic summaries (not yet reviewed), short Arabic quotes from the source and the basis of each start date."
+ },
+ "fujairah.json": {
+  "description": "Fujairah: the full records as JSON, with Arabic summaries (not yet reviewed), short Arabic quotes from the source and the basis of each start date."
+ },
+ "ras_al_khaimah.json": {
+  "description": "Ras Al Khaimah: the full records as JSON, with Arabic summaries (not yet reviewed), short Arabic quotes from the source and the basis of each start date."
+ },
+ "sharjah.json": {
+  "description": "Sharjah: the full records as JSON, with Arabic summaries (not yet reviewed), short Arabic quotes from the source and the basis of each start date."
+ },
+ "umm_al_quwain.json": {
+  "description": "Umm Al Quwain: the full records as JSON, with Arabic summaries (not yet reviewed), short Arabic quotes from the source and the basis of each start date."
+ },
+ "uae.json": {
+  "description": "Federal (UAE-wide) rules as JSON: Central Bank mortgage caps, the property route to the Golden Visa, and the fact that ownership rules are set by each emirate."
+ },
+ "sources.json": {
+  "description": "The official sources: title, publisher, link, language, document date, date read, and how to open pages that need a search."
+ },
+ "meta.json": {
+  "description": "The seven emirates and nine questions with their English and Arabic names, used by the tables and the interactive page."
+ },
+ "TABLE.md": {
+  "description": "The comparison table, emirate by question, with links to every source."
+ },
+ "TABLE.ar.md": {
+  "description": "The comparison table in Arabic, not yet reviewed by a native speaker."
+ },
+ "DUBAI-ONLY.md": {
+  "description": "Dubai rules often said as if they were UAE-wide, and what the other emirates do instead."
+ },
+ "GAPS.md": {
+  "description": "Cells with no readable official source, and where we looked."
+ },
+ "SOURCES.md": {
+  "description": "The official sources as a readable list."
+ },
+ "FACTS.md": {
+  "description": "Ten one-line facts to quote, each with its period and source."
+ },
+ "DATA-DICTIONARY.md": {
+  "description": "Every column and field explained."
+ },
+ "LICENSE.md": {
+  "description": "Licence: records and text CC BY 4.0, code MIT, emirate outlines ODbL."
+ },
+ "NOTICE": {
+  "description": "Credit line and the release this edition was built from."
+ },
+ "CHANGELOG.md": {
+  "description": "Changes between releases."
+ },
+ "CITATION.cff": {
+  "description": "How to cite this dataset."
+ },
+ "llms.txt": {
+  "description": "Short guide for AI assistants: what the files hold and how to credit them."
+ }
+}
