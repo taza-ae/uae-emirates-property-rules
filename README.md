@@ -128,15 +128,20 @@ own page and the Arabic text of the law prevail.
 
 ## Also on
 
-The data is ready for Hugging Face and Kaggle editions (`.github/editions/`), synced from each release.
+[Hugging Face](https://huggingface.co/datasets/taza-ae/uae-emirates-property-rules) ·
+[Kaggle](https://www.kaggle.com/datasets/tazaae/uae-emirates-property-rules)
 
 ## More open data from Taza
 
-- [dubai-property-rules](https://github.com/taza-ae/dubai-property-rules): Dubai purchase, mortgage and rent rules in detail, with Python and JavaScript libraries
-- [dubai-property-law-timeline](https://github.com/taza-ae/dubai-property-law-timeline): Dubai property laws, decrees and fee changes since 2006
-- [dubai-property-glossary](https://github.com/taza-ae/dubai-property-glossary): English–Arabic glossary of Dubai property and tenancy terms
-- [dubai-property-qa](https://github.com/taza-ae/dubai-property-qa): an English and Arabic test set of property and tenancy rules for language models
-- The whole library: [github.com/taza-ae](https://github.com/taza-ae)
+- [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
+  increases, Ejari and the Golden Visa as data, each with its official source
+- [Dubai property law timeline](https://github.com/taza-ae/dubai-property-law-timeline): property laws, decrees and
+  resolutions since 2006, with what each one changed
+- [Buying a home in Dubai, compared](https://github.com/taza-ae/buying-in-dubai-compared): taxes and fees to buy,
+  hold, let and sell in Dubai and eight other places, with a calculator
+- [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in
+  English and Arabic, as the laws write them
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 Buying in Dubai in plain words: [taza.ae/buy](https://taza.ae/buy/) · letting and managing a Dubai home:
 [taza.ae/management](https://taza.ae/management/) · the Golden Visa through property:
