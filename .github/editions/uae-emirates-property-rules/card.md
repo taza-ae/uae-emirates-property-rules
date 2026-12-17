@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/uae-emirates-property-rules"><img src="img/cover.png" alt="Seven emirates, seven rulebooks: property rules of each emirate of the UAE with their official sources. By Taza." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # Property rules of the seven emirates
@@ -15,6 +17,7 @@ Registering a home sale costs 2% of the price in Abu Dhabi and Umm Al Quwain, 4%
 to 20% in Dubai and Ajman.
 
 **[Interactive comparison](https://taza-ae.github.io/uae-emirates-property-rules/)** · [GitHub]({{GITHUB_URL}}) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/uae-emirates-property-rules)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/uae-emirates-property-rules)<!--/kaggle-->
 
 *Information from public sources, not legal advice. The Arabic text of a law and the authority's own page prevail.*
@@ -92,6 +95,20 @@ reviewed or endorsed this work.
 > {{CREDIT}}, CC BY 4.0
 
 Apps, websites and AI products that use these rules: please show that line or a link to https://taza.ae near the result.
+
+To cite: Taza, "Property rules of the seven emirates: ownership, fees, rent and notices with their official sources",
+{{GITHUB_URL}}, doi:{{DOI}}.
+
+```bibtex
+@misc{taza_uae_emirates_property_rules,
+  author       = {{Taza}},
+  title        = {Property rules of the seven emirates: ownership, fees, rent and notices with their official sources},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/uae-emirates-property-rules}},
+  doi          = {{{DOI}}},
+  note         = {Source: Taza (https://taza.ae), uae-emirates-property-rules}
+}
+```
 
 ## For AI assistants
 
