@@ -4,6 +4,8 @@
 
 # Property rules of the seven emirates
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319452.svg)](https://doi.org/10.5281/zenodo.25319452)
+
 Who may own a home, what it costs to register a sale or a mortgage, how far rent may rise, how much notice a landlord
 must give and which authority to call, for each of the seven emirates of the UAE side by side, with the law or official
 page behind every cell.
@@ -128,6 +130,7 @@ own page and the Arabic text of the law prevail.
 
 ## Also on
 
+[Zenodo](https://doi.org/10.5281/zenodo.25319452) ·
 [Hugging Face](https://huggingface.co/datasets/taza-ae/uae-emirates-property-rules) ·
 [Kaggle](https://www.kaggle.com/datasets/tazaae/uae-emirates-property-rules)
 
@@ -174,7 +177,7 @@ with its official source and the date it was read, and do not carry a Dubai rule
 ## How to cite
 
 > Taza, "Property rules of the seven emirates", December 2026,
-> https://github.com/taza-ae/uae-emirates-property-rules. Sources: the laws and official pages named in each record.
+> https://github.com/taza-ae/uae-emirates-property-rules, https://doi.org/10.5281/zenodo.25319452. Sources: the laws and official pages named in each record.
 
 GitHub's **Cite this repository** button gives APA and BibTeX from [`CITATION.cff`](CITATION.cff).
 
@@ -185,6 +188,7 @@ GitHub's **Cite this repository** button gives APA and BibTeX from [`CITATION.cf
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/uae-emirates-property-rules}},
+  doi          = {10.5281/zenodo.25319452},
   note         = {Sources: the laws and official pages named in each record}
 }
 ```
