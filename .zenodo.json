@@ -1,7 +1,7 @@
 {
   "title": "Property rules of the seven emirates: ownership, fees, rent and notices with their official sources",
   "upload_type": "dataset",
-  "description": "<p>Who may own property, the fees to register a sale and a mortgage, the rent increase allowed at renewal, notice periods, tenancy registration, the property register and the rent-dispute body in each of the seven emirates of the United Arab Emirates, as records that cite the law, gazette or official page, the article and the date each rule applies from. Federal rules and replaced rules are kept apart; cells without a readable official source are marked as gaps.</p><p>Credit: Source: Taza (https://taza.ae), uae-emirates-property-rules, CC BY 4.0. Records and documentation CC BY 4.0; code MIT; emirate outlines ODbL 1.0 (OpenStreetMap contributors). Not legal advice. None of the authorities named has reviewed or endorsed this work.</p>",
+  "description": "<p>Who may own property, the fees to register a sale and a mortgage, the rent increase allowed at renewal, notice periods, tenancy registration, the property register and the rent-dispute body in each of the seven emirates of the United Arab Emirates, as records that cite the law, gazette or official page, the article and the date each rule applies from. Federal rules and replaced rules are kept apart; cells without a readable official source are marked as gaps.</p><p>Credit: Source: <a href=\"https://taza.ae/\">Taza</a>, uae-emirates-property-rules, CC BY 4.0. Records and documentation CC BY 4.0; code MIT; emirate outlines ODbL 1.0 (OpenStreetMap contributors). Not legal advice. None of the authorities named has reviewed or endorsed this work.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
   "creators": [
     {
       "name": "Taza"
@@ -10,11 +10,45 @@
   "license": "cc-by-4.0",
   "access_right": "open",
   "language": "eng",
-  "keywords": ["United Arab Emirates", "Abu Dhabi", "Dubai", "Sharjah", "Ajman", "Ras Al Khaimah", "Fujairah", "Umm Al Quwain", "real estate law", "tenancy", "rent increase", "registration fees", "open data"],
+  "keywords": [
+    "United Arab Emirates",
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Ajman",
+    "Ras Al Khaimah",
+    "Fujairah",
+    "Umm Al Quwain",
+    "real estate law",
+    "tenancy",
+    "rent increase",
+    "registration fees",
+    "open data"
+  ],
   "related_identifiers": [
     {
-      "identifier": "https://taza.ae/",
-      "relation": "isSupplementTo",
+      "identifier": "https://taza-ae.github.io/uae-emirates-property-rules/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/uae-emirates-property-rules",
+      "relation": "isVariantFormOf",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/tazaae/uae-emirates-property-rules",
+      "relation": "isVariantFormOf",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza.ae/open-data/",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae",
+      "relation": "isPartOf",
       "resource_type": "other"
     }
   ]

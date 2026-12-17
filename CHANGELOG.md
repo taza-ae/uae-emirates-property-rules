@@ -1,5 +1,9 @@
 # Changes
 
+## 1.0.1 (2026-12-17)
+
+- First release archived on Zenodo, with a DOI. No change in the data.
+
 ## 1.0.0 (2026-12-17)
 
 First release. 74 records: 63 cells (7 emirates × 9 questions, of which 10 are gaps), 3 UAE-wide rules and 8 replaced
