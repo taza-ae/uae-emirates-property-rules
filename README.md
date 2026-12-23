@@ -144,11 +144,11 @@ own page and the Arabic text of the law prevail.
   hold, let and sell in Dubai and eight other places, with a calculator
 - [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in
   English and Arabic, as the laws write them
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=uae-emirates-property-rules&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
-Buying in Dubai in plain words: [taza.ae/buy](https://taza.ae/buy/) · letting and managing a Dubai home:
-[taza.ae/management](https://taza.ae/management/) · the Golden Visa through property:
-[taza.ae/golden-visa](https://taza.ae/golden-visa/).
+Buying in Dubai in plain words: [taza.ae/buy](https://taza.ae/buy/?utm_source=github&utm_medium=referral&utm_campaign=uae-emirates-property-rules&utm_content=readme) · letting and managing a Dubai home:
+[taza.ae/management](https://taza.ae/management/?utm_source=github&utm_medium=referral&utm_campaign=uae-emirates-property-rules&utm_content=readme) · the Golden Visa through property:
+[taza.ae/golden-visa](https://taza.ae/golden-visa/?utm_source=github&utm_medium=referral&utm_campaign=uae-emirates-property-rules&utm_content=readme).
 
 ## ملخص بالعربية
 
