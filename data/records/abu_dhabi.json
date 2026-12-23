@@ -232,7 +232,7 @@
    "checked": "2026-12-17",
    "level": "emirate",
    "emirate": "abu_dhabi",
-   "note": "History is not clean: per WAM (state news agency) and press of 21-22 Nov 2013, an Executive Council (Chairman) decision cancelled the 5% annual increase and the extension of leases from 10 Nov 2013 (instrument number not found; WAM page is a JS shell and firecrawl failed). No official instrument was found that re-imposed 5% after 2013, yet the ADREC 2026 release calls 5% the rate in force before the freeze, and the law text (ADJD 2020, Dari 2023) still carries 5%. Treat the 2013-2026 period as unresolved."
+   "note": "History is not clean: per WAM (state news agency) and press of 21-22 Nov 2013, an Executive Council (Chairman) decision cancelled the 5% annual increase and the extension of leases from 10 Nov 2013 (instrument number not found; WAM page is built in the browser and could not be read). No official instrument was found that re-imposed 5% after 2013, yet the ADREC 2026 release calls 5% the rate in force before the freeze, and the law text (ADJD 2020, Dari 2023) still carries 5%. Treat the 2013-2026 period as unresolved."
   },
   {
    "id": "abu_dhabi.rent.increase",
