@@ -163,7 +163,7 @@ function render(){
   document.getElementById("h1").textContent=L().h1;
   document.getElementById("pickq").textContent=L().pick;
   document.getElementById("lang").textContent=st.ar?"English":"عربي";
-  document.getElementById("arbanner").innerHTML=st.ar?'<div class="banner ar">ترجمة آلية لم يراجعها بعد متحدث أصلي. النص العربي للقانون في مصدره الرسمي هو المرجع.</div>':"";
+  document.getElementById("arbanner").innerHTML=st.ar?'<div class="banner ar">ترجمة لم يراجعها بعد متحدث أصلي. النص العربي للقانون في مصدره الرسمي هو المرجع.</div>':"";
   Object.keys(paths).forEach(function(id){
     var on=st.em===id,gap=false;
     if(st.topic){var rs=recs(id,st.topic).filter(function(r){return r.status!=="replaced"});gap=!rs.length||rs[0].status==="gap"}
