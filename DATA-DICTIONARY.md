@@ -17,7 +17,7 @@ One row per record. Generated from `data/records/*.json` by `tools/build.py`.
 | `formula` | text | How the fee is worked out, where the source gives one |
 | `conditions` | text | Who and what the rule applies to, exceptions, and how sources differ |
 | `effective_from` | date | First day the rule applies (`YYYY-MM-DD`, or `YYYY` where only the year is known). Empty if the source gives no date: the rule was in force when read |
-| `effective_to` | date | Last day of a replaced rule, where known |
+| `effective_to` | date | Day a replaced rule stopped applying, where known: as a rule the day its replacement took effect |
 | `law` | text | The law, decree, resolution or page that sets the rule |
 | `article` | text | Article, item or section within it |
 | `source_ids` | text | Ids of the official sources in `data/sources.json`, space-separated |
@@ -34,7 +34,8 @@ The nine topics: `own.foreigners` (who may own, and where), `fee.sale_registrati
 The same records with three more fields: `summary_ar` (Arabic line, not yet reviewed by a native speaker),
 `effective_from_basis` (how the start date was worked out), `confidence` (`high`, `medium`, `low`: how directly the source
 states the rule), and for each source `where` (article, page or item) and `quote_ar` (at most one sentence of the Arabic
-text, as printed). Replaced records carry `replaced_by`.
+text, as printed). Replaced records carry `replaced_by`. Some current records carry `replaced_note`: the earlier law
+or rule they replaced, where it has no record of its own.
 
 ## data/sources.json
 
