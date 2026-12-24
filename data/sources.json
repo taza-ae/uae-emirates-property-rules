@@ -543,7 +543,8 @@
    "checked": "2026-12-17",
    "check": [
     "ينشأ لدى القطاع سجل يسمى السجل"
-   ]
+   ],
+   "how_to_open": "On that page choose the advanced search and the year 2021."
   },
   "rak_sanad_sale_ar": {
    "title": "ZL13 - تسجيل عقد البيع العقاري (FAQ)",
@@ -566,7 +567,7 @@
    "check": [
     "عقد التملك غير الحر: هو عقد"
    ],
-   "how_to_open": "POST advanced search year 2006"
+   "how_to_open": "On that page choose the advanced search and the year 2006."
   },
   "rak_sanad_sale_en": {
    "title": "ZL13 - Real Estate Sale Contract (EN)",
@@ -658,7 +659,7 @@
    "check": [
     "وعلى المرسوم الأميري رقم (2) لسنة"
    ],
-   "how_to_open": "POST keyword search 'المؤجر'"
+   "how_to_open": "On that page search for المؤجر."
   },
   "rak_sanad_new_lease": {
    "title": "ZL41 - عقد إيجار جديد",
@@ -737,7 +738,7 @@
     "إذا رغب المؤجر في شغل العين",
     "ويجب تسجيل عقود إيجار العقارات من"
    ],
-   "how_to_open": "file link 'قانون رقم (1) لسنة 2011 ب...', ASP.NET postback"
+   "how_to_open": "On that page open the file قانون رقم (1) لسنة 2011."
   },
   "fuj_law1_2021": {
    "title": "قانون رقم (1) لسنة 2021 بتعديل بعض أحكام القانون رقم (1) لسنة 2011",
@@ -748,7 +749,7 @@
    "doc_date": null,
    "checked": "2026-12-17",
    "check": [],
-   "how_to_open": "file link 'قانون رقم(1) لسنة 2021 بت...', ASP.NET postback"
+   "how_to_open": "On that page open the file قانون رقم (1) لسنة 2021."
   },
   "fuj_mun_lease_service": {
    "title": "طلب توثيق عقد ايجار",

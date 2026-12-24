@@ -86,6 +86,26 @@ class Records(unittest.TestCase):
             if "not found" in text_:
                 self.assertEqual(r["status"], "gap", rid)
 
+    def test_no_working_notes_in_published_files(self):
+        """The records say what the law is and what is not published, not which tool failed to open a page."""
+        import glob, re
+        working = re.compile(r"firecrawl|tunnel error|page-reading|\bWAF\b|\bOCR\b|\b40[34]\b(?! of)|to scripts|not fetched|"
+                             r"\bpostback\b|\w+_list\.txt|other_findings|search result|seen only in", re.I)
+        names = ["rules.csv", "README.md", "GAPS.md", "TABLE.md", "TABLE.ar.md", "SOURCES.md", "FACTS.md", "DUBAI-ONLY.md",
+                 "llms.txt", os.path.join("docs", "data.js"), os.path.join("data", "sources.json")]
+        names += [os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "data", "records", "*.json"))]
+        for name in names:
+            with open(os.path.join(ROOT, name), encoding="utf-8") as f:
+                text = re.sub(r"https?://\S+", "", f.read())
+            found = working.search(text)
+            self.assertIsNone(found, f"{name}: {found and text[max(0, found.start() - 60):found.end() + 60]}")
+
+    def test_source_check_asks_for_the_language_read(self):
+        import check_sources
+        for sid, s in self.sources.items():
+            asked = check_sources.headers_for(s)["Accept-Language"][:2]
+            self.assertEqual(asked, "ar" if s["language"].startswith("ar") else "en", sid)
+
     def test_readme_counts_match(self):
         readme = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
         self.assertIn(f"{len(self.records)} records", readme)

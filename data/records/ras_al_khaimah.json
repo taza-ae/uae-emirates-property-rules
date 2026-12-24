@@ -65,7 +65,7 @@
    "confidence": "high",
    "level": "emirate",
    "emirate": "ras_al_khaimah",
-   "note": "Instrument designating the freehold areas not found: Emiri Decree 19/2016 cites 'Decision No. 20 of 2005 on freehold in investment projects', 'Decision No. 7 of 2006' and 'Decision No. 12 of 2007' (Lexis Middle East titles the last one 'On Freehold Property to Non-Citizens'), but none of the three is on the RAK legislation portal (~480 titles, see rak_legportal_title_list.txt). Area list therefore comes from a municipality FAQ only (medium). The EN version of the same FAQ renders 'دفان المعيريض' as 'Al Maareedh (Plots)'."
+   "note": "Instrument designating the freehold areas not found: Emiri Decree 19/2016 cites 'Decision No. 20 of 2005 on freehold in investment projects', 'Decision No. 7 of 2006' and 'Decision No. 12 of 2007' (a legal database titles the last one 'On Freehold Property to Non-Citizens'), but none of the three is on the RAK legislation portal (about 480 titles). The list of areas therefore rests on a municipality FAQ alone. The EN version of the same FAQ renders 'دفان المعيريض' as 'Al Maareedh (Plots)'."
   },
   {
    "id": "ras_al_khaimah.fee.sale_registration",
@@ -93,7 +93,7 @@
    "sources": [
     {
      "id": "rak_decision10_2017",
-     "where": "Article (1) (OCR of scanned PDF)",
+     "where": "Article (1) (scanned PDF)",
      "quote_ar": "تستوفي البلدية رسوم على البيوع التي يتم انجازها في قطاع الاراضي والاملاك بشأن معاملات تسجيل الاموال غير منقولة السكنية وذلك بمقدار 2% من المشتري و2% من البائع من قيمة المال غير المنقول."
     },
     {
@@ -118,7 +118,7 @@
    "confidence": "high",
    "level": "emirate",
    "emirate": "ras_al_khaimah",
-   "note": "Decision texts are OCR of scanned PDFs (Arabic read directly). Service page says 'market value'; decisions say value recorded in the sector's records or an assessed value. Both decisions were issued by the Crown Prince; Decision 6/2020 calls Decision 8/2017 the fee instrument. Law 11/2021 Art 45 says a fee table is to be issued by the Executive Council - no newer table found, so the 2017 decisions are taken as current."
+   "note": "The decisions are scanned PDFs, read in Arabic. Service page says 'market value'; decisions say value recorded in the sector's records or an assessed value. Both decisions were issued by the Crown Prince; Decision 6/2020 calls Decision 8/2017 the fee instrument. Law 11/2021 Art 45 says a fee table is to be issued by the Executive Council - no newer table found, so the 2017 decisions are taken as current."
   },
   {
    "id": "ras_al_khaimah.fee.mortgage_registration",
@@ -181,7 +181,7 @@
    "confidence": "low",
    "level": "emirate",
    "emirate": "ras_al_khaimah",
-   "note": "No official instrument with a rent cap was found. A RAK rent law was reported issued in Nov 2006 (WAM article 'حاكم راس الخيمة يصدر قانون الايجارات', blocked; Al Etihad 29 Nov 2006 pointer) but it is not on the RAK legislation portal. Law-firm claims of a 5% cap and a tenant-tool claim of '15% with 90 days under RAK Law 8/2008' are NOT supported: the portal's 2008 laws list has no Law 8/2008, and RAK Law 8/2021 is about occupancy (shared/labour housing) with no rent rule. The only 15% figure found in RAK law is the 1981 Municipality Law's municipal rent fee on banks/certain companies, unrelated to rent increases. Clause 13 wording is ambiguous ('one year after the END of the first lease' - may mean no increase at first renewal)."
+   "note": "No official instrument with a rent cap was found. A RAK rent law was reported issued in Nov 2006 (state news agency WAM, 'حاكم راس الخيمة يصدر قانون الايجارات', and Al Etihad of 29 November 2006) but it is not on the RAK legislation portal. Two claims met online, a 5% cap and '15% with 90 days under RAK Law 8/2008', have no support in the law: the portal's 2008 laws list has no Law 8/2008, and RAK Law 8/2021 is about occupancy (shared/labour housing) with no rent rule. The only 15% figure found in RAK law is the 1981 Municipality Law's municipal rent fee on banks/certain companies, unrelated to rent increases. Clause 13 wording is ambiguous ('one year after the END of the first lease' - may mean no increase at first renewal)."
   },
   {
    "id": "ras_al_khaimah.rent.change_notice",
@@ -232,7 +232,7 @@
    "confidence": "low",
    "level": "emirate",
    "emirate": "ras_al_khaimah",
-   "note": "not found in an official source (tried: RAK legislation portal keyword searches المؤجر, الأجرة, زيادة, القيمة الإيجارية, عقود الإيجار, المنازعات الإيجارية; Sanad rent FAQ and lease terms). The 2006 rent law, if still in force, may contain this rule but its text was not found on any official site."
+   "note": "Not found in an official source. Looked at: the RAK legislation portal (searches for المؤجر, الأجرة, زيادة, القيمة الإيجارية, عقود الإيجار, المنازعات الإيجارية) and the rent FAQ and lease terms of the Sanad platform. The 2006 rent law, if still in force, may contain this rule but its text was not found on any official site."
   },
   {
    "id": "ras_al_khaimah.rent.registration",
@@ -321,7 +321,7 @@
    "confidence": "high",
    "level": "emirate",
    "emirate": "ras_al_khaimah",
-   "note": "Older instruments (Law 3/2013, Emiri Decree 15/2006) refer to a separate 'Lands and Properties Department' (دائرة الأراضي والأملاك); now a sector of the Municipality. The u.ae-supplied link mun.rak.ae/en/Pages/landandpropertysector.aspx returns 404 (stale)."
+   "note": "Older instruments (Law 3/2013, Emiri Decree 15/2006) refer to a separate 'Lands and Properties Department' (دائرة الأراضي والأملاك); now a sector of the Municipality. The address that u.ae gives for it, mun.rak.ae/en/Pages/landandpropertysector.aspx, no longer exists."
   },
   {
    "id": "ras_al_khaimah.body.disputes",

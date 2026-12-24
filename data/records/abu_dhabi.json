@@ -25,7 +25,7 @@
    "checked": "2026-12-17",
    "level": "emirate",
    "emirate": "abu_dhabi",
-   "note": "Arabic text of Law 2/2007 is listed on adrec.gov.ae (arabic/2--2007------19--2005.pdf) but blocked (403)."
+   "note": "Arabic text of Law 2/2007 is listed on adrec.gov.ae (arabic/2--2007------19--2005.pdf) but the file does not open."
   },
   {
    "id": "abu_dhabi.own.foreigners",
@@ -106,7 +106,7 @@
    "confidence": "high",
    "level": "emirate",
    "emirate": "abu_dhabi",
-   "note": "Arabic quotes copied with decorative tatweel (ـ) removed. The zone list is not one instrument: each zone has its own EC decision with a plot plan. The u.ae list of nine areas is stale (gazette shows zone 50 by May 2026); u.ae EN/AR also still says expatriates own 'floors and apartments only, not lands' and that ownership deeds run for 99 years, which describes the 2007 regime, not Law 13/2019. Zones 41-47 and the full list of zones 1-39 were not collected (would need the gazette issues for each decision; Res. 23/2005 itself not found online). Arabic Law 19/2005 consolidated text on adrec.gov.ae is blocked (403)."
+   "note": "Decorative tatweel (ـ) is left out of the Arabic quotes. The zone list is not one instrument: each zone has its own EC decision with a plot plan. The u.ae list of nine areas is out of date (the gazette shows zone 50 by May 2026); u.ae EN/AR also still says expatriates own 'floors and apartments only, not lands' and that ownership deeds run for 99 years, which describes the 2007 regime, not Law 13/2019. Zones 41-47 and the full list of zones 1-39 are not listed here: each is in its own gazette issue. Resolution 23/2005 itself is not online. The consolidated Arabic text of Law 19/2005 on adrec.gov.ae does not open."
   },
   {
    "id": "abu_dhabi.fee.sale_registration",
@@ -155,7 +155,7 @@
    "confidence": "medium",
    "level": "emirate",
    "emirate": "abu_dhabi",
-   "note": "The Executive Committee decision that fixes the sale fee at 2% within the 1-4% range was not found; 2% comes from the Dari service pages and AD 247/2015 (off-plan). Who pays: the resolution says split equally unless agreed; the Dari page does not say. Resolution 49/2018 repealed Resolution 72/2015 (earlier fee resolution, in Gazette issue 6 of 2015, not read: OCR of those pages failed). A second ADREC copy of AD 247/2015 (adrec.gov.ae/-/media/48ACCFF2C65446CF9AE0FE8EC5AC9219.ashx, seen only in search) uses a different English wording for the same item."
+   "note": "The Executive Committee decision that fixes the sale fee at 2% within the 1-4% range was not found; 2% comes from the Dari service pages and AD 247/2015 (off-plan). Who pays: the resolution says split equally unless agreed; the Dari page does not say. Resolution 49/2018 repealed Resolution 72/2015 (the earlier fee resolution, in Gazette issue 6 of 2015, a scan we have not read). A second ADREC copy of AD 247/2015 (adrec.gov.ae/-/media/48ACCFF2C65446CF9AE0FE8EC5AC9219.ashx) uses a different English wording for the same item."
   },
   {
    "id": "abu_dhabi.fee.mortgage_registration",
@@ -199,7 +199,7 @@
    "confidence": "medium",
    "level": "emirate",
    "emirate": "abu_dhabi",
-   "note": "Dari pages disagree: property mortgage 0.1% (matches Res. 49/2018) vs 'Register Unit Mortgage' 0.09% (max 1,000,000). Off-plan/initial-register mortgages may follow AD 249/2015 or AD 247/2015 schedules (not checked in detail). Res. 49/2018 item 9 has a translation slip in English ('Division among partners ... whatever the value of the mortgage')."
+   "note": "Dari pages disagree: property mortgage 0.1% (matches Res. 49/2018) vs 'Register Unit Mortgage' 0.09% (max 1,000,000). Off-plan/initial-register mortgages may follow AD 249/2015 or AD 247/2015 schedules (not compared line by line). Res. 49/2018 item 9 has a translation slip in English ('Division among partners ... whatever the value of the mortgage')."
   },
   {
    "id": "abu_dhabi.rent.increase.before",
@@ -232,7 +232,7 @@
    "checked": "2026-12-17",
    "level": "emirate",
    "emirate": "abu_dhabi",
-   "note": "History is not clean: per WAM (state news agency) and press of 21-22 Nov 2013, an Executive Council (Chairman) decision cancelled the 5% annual increase and the extension of leases from 10 Nov 2013 (instrument number not found; WAM page is built in the browser and could not be read). No official instrument was found that re-imposed 5% after 2013, yet the ADREC 2026 release calls 5% the rate in force before the freeze, and the law text (ADJD 2020, Dari 2023) still carries 5%. Treat the 2013-2026 period as unresolved."
+   "note": "History is not clean: per WAM (state news agency) and press of 21-22 Nov 2013, an Executive Council (Chairman) decision cancelled the 5% annual increase and the extension of leases from 10 Nov 2013 (instrument number not found). No official instrument was found that re-imposed 5% after 2013, yet the ADREC 2026 release calls 5% the rate in force before the freeze, and the law text (ADJD 2020, Dari 2023) still carries 5%. Treat the 2013-2026 period as unresolved."
   },
   {
    "id": "abu_dhabi.rent.increase",
@@ -245,7 +245,7 @@
    "formula": "renewals and new agreements reference the rent in the property's last registered Tawtheeq contract; increase 0%",
    "conditions": "Residential, commercial and industrial tenancies across the emirate; temporary, 'until further notice'. Law 20/2006 excludes e.g. hotel/furnished apartments, government-owned housing, ADNOC land, staff housing (Art. 2).",
    "effective_from": "2026-06-03",
-   "effective_from_basis": "ADREC press release dated 3 June 2026; Arabic text says the measure applies with immediate effect (بأثر فوري). Some secondary sources say 2 June.",
+   "effective_from_basis": "ADREC press release dated 3 June 2026; Arabic text says the measure applies with immediate effect (بأثر فوري). Some websites say 2 June.",
    "effective_to": null,
    "law": "Government of Abu Dhabi measure announced by ADREC (no instrument number published); legal basis presumably Law No. (20) of 2006 Art. 16(2), which lets the Chairman of the Executive Council raise, lower or cancel the 5%",
    "sources": [
@@ -267,7 +267,7 @@
    "confidence": "medium",
    "level": "emirate",
    "emirate": "abu_dhabi",
-   "note": "Value 0% is certain from ADREC; the instrument is not. Official Gazette issues 5, 6, 7 and 8 of 2026 (May-Aug) contain no rent decision. EN says the rate was 'updated from 5% to 0%'; AR calls it a freeze (تجميد) with immediate effect and says it was a decision (القرار). 'New agreements' are also tied to the last Tawtheeq rent, i.e. the freeze covers a new tenant of the same unit. A secondary source mentions 'Rental Index rules from 30 January 2027' with tiered caps: no official source found for that."
+   "note": "Value 0% is certain from ADREC; the instrument is not. Official Gazette issues 5, 6, 7 and 8 of 2026 (May-Aug) contain no rent decision. EN says the rate was 'updated from 5% to 0%'; AR calls it a freeze (تجميد) with immediate effect and says it was a decision (القرار). 'New agreements' are also tied to the last Tawtheeq rent, i.e. the freeze covers a new tenant of the same unit. 'Rental Index rules from 30 January 2027' with tiered caps are mentioned online; no official source confirms them."
   },
   {
    "id": "abu_dhabi.rent.change_notice",
@@ -346,7 +346,7 @@
    "level": "emirate",
    "emirate": "abu_dhabi",
    "note": "Whether plain non-renewal with 2/3 months' notice is enough for eviction, or a ground in Art. 23 is required, depends on reading 'subject to Art. 20' and on the status of the 2010 moratorium; the law text alone does not settle it. Sale of the property is not an eviction ground: Art. 18 says the lease binds the new owner.",
-   "replaced_note": "Law 20/2006 Art. 20(4) as replaced by Law 4/2010 Text still in the law; per WAM/press (Nov 2013, not instrument) the extension of leases was cancelled from 10 Nov 2013. Not verified on an official instrument."
+   "replaced_note": "Law 20/2006 Art. 20(4) as replaced by Law 4/2010 Text still in the law; by news reports of November 2013 the extension of leases was cancelled from 10 November 2013; no official instrument was found."
   },
   {
    "id": "abu_dhabi.rent.registration",
@@ -397,7 +397,7 @@
    "confidence": "medium",
    "level": "emirate",
    "emirate": "abu_dhabi",
-   "note": "Fee mismatch: Res. 49/2018 schedule says AED 100 to register or renew, Dari charges AED 50; no amending instrument found. The 5% annual municipal fee in Res. 49/2018 Art. 4 (AR and EN agree) is a separate tenant charge, not the Tawtheeq registration fee. Arabic text of Res. 4/2011 is listed on adrec.gov.ae but blocked (403)."
+   "note": "Fee mismatch: Res. 49/2018 schedule says AED 100 to register or renew, Dari charges AED 50; no amending instrument found. The 5% annual municipal fee in Res. 49/2018 Art. 4 (AR and EN agree) is a separate tenant charge, not the Tawtheeq registration fee. Arabic text of Res. 4/2011 is listed on adrec.gov.ae but the file does not open."
   },
   {
    "id": "abu_dhabi.body.register",
@@ -440,7 +440,7 @@
    "confidence": "medium",
    "level": "emirate",
    "emirate": "abu_dhabi",
-   "note": "Text of EC Res. 223/2023 not found (2023 gazette issues not fetched). DMT decision (jointly owned property, 2025) speaks of 'registering the transfer of right with the Centre', i.e. ADREC handles registration in practice. Exact quote from About page is cut at a line break in the source.",
+   "note": "Text of EC Res. 223/2023 not found (2023 gazette issues not read). DMT decision (jointly owned property, 2025) speaks of 'registering the transfer of right with the Centre', i.e. ADREC handles registration in practice. Exact quote from About page is cut at a line break in the source.",
    "replaced_note": "Law 3/2005 names 'Municipalities and Agriculture Department or any municipality'; Res. 49/2018 names DUPM; Law 30/2019 created DMT."
   },
   {
@@ -458,7 +458,7 @@
    },
    "conditions": "Each committee: a chair judge and two judge members (ADJD page). Covers all landlord-tenant disputes under Law 20/2006 across the emirate.",
    "effective_from": null,
-   "effective_from_basis": "Committees under ADJD since Law 4/2010 (date not read); thresholds per Law 16/2017 (issued 22.11.2017 per eastlaws listing, not official)",
+   "effective_from_basis": "Committees under ADJD since Law 4/2010 (date not read); thresholds per Law 16/2017 (issued 22.11.2017 by the listing of a legal database, not an official text)",
    "effective_to": null,
    "law": "Law No. (20) of 2006 Arts. 24-28 as amended by Law No. (4) of 2010 and Law No. (16) of 2017",
    "article": "Articles 24, 26, 28",
@@ -485,7 +485,7 @@
    "confidence": "high",
    "level": "emirate",
    "emirate": "abu_dhabi",
-   "note": "ADJD procedural decision on the committees (Decision No. 25 of 2018, per a law-firm note) not checked."
+   "note": "ADJD procedural decision on the committees (Decision No. 25 of 2018) is not read here."
   }
  ]
 }

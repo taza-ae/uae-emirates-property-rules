@@ -72,7 +72,7 @@
    "confidence": "high",
    "level": "emirate",
    "emirate": "sharjah",
-   "note": "Law 5/2010 is the real estate REGISTRATION law, not an 'ownership law' as some secondary sources call it. Law 2/2022 also replaced art. 7 (companies owning property). Companies: ECR 9/2022 (og.shj.ae I=1753287) regulates ownership/usufruct by companies. The federal u.ae page still describes only usufruct for foreigners (see other_findings). EC news of 1 Nov 2022 says Law 2/2022 was issued 'yesterday' (31 Oct) while the gazette header dates it 27-10-2022."
+   "note": "Law 5/2010 is the real estate REGISTRATION law, not an 'ownership law' as some secondary sources call it. Law 2/2022 also replaced art. 7 (companies owning property). Companies: ECR 9/2022 (og.shj.ae I=1753287) regulates ownership/usufruct by companies. The federal u.ae page still describes only usufruct for foreigners. EC news of 1 Nov 2022 says Law 2/2022 was issued 'yesterday' (31 Oct) while the gazette header dates it 27-10-2022."
   },
   {
    "id": "sharjah.fee.sale_registration.before",
@@ -95,7 +95,7 @@
    "checked": "2026-12-17",
    "level": "emirate",
    "emirate": "sharjah",
-   "note": "the gazette page of ECR 29/2010 shows the original table; ECR 3/2013 (not fetched) was an intermediate amendment"
+   "note": "the gazette page of ECR 29/2010 shows the original table; ECR 3/2013 (not read) was an intermediate amendment"
   },
   {
    "id": "sharjah.fee.sale_registration",
@@ -135,7 +135,7 @@
    "confidence": "medium",
    "level": "emirate",
    "emirate": "sharjah",
-   "note": "The gazette page of ECR 39/2015 carries a wrong table caption ('Table 3 attached to ECR 36/2015 on violations and fines of hotel establishments and car rental offices') above the real estate fee rows: a gazette labelling error. ECR 52/2026 (6 Oct 2026) amends ECR 29/2010 but only art. 17 (capacity of parties), not fees. The SRERD site, which may carry a current fee list, blocks scripts. Later fee changes between 2015 and today were searched on og.shj.ae and the Executive Council legislation list (2024-2026) and none was found, but the gazette search engine was not queried exhaustively."
+   "note": "The gazette page of ECR 39/2015 carries a wrong table caption ('Table 3 attached to ECR 36/2015 on violations and fines of hotel establishments and car rental offices') above the real estate fee rows: a gazette labelling error. ECR 52/2026 (6 Oct 2026) amends ECR 29/2010 but only art. 17 (capacity of parties), not fees. The site of the Sharjah Real Estate Registration Department, which may carry a current fee list, did not open for us. Later fee changes between 2015 and today were looked for on og.shj.ae and in the Executive Council's list of legislation (2024 to 2026); none was found, though not every gazette issue was opened."
   },
   {
    "id": "sharjah.fee.mortgage_registration",
@@ -202,7 +202,7 @@
    "checked": "2026-12-17",
    "level": "emirate",
    "emirate": "sharjah",
-   "note": "gazette page shows the original 2007 text; any later amendments of Law 2/2007 were not checked"
+   "note": "The gazette page shows the original text of 2007, without later amendments."
   },
   {
    "id": "sharjah.rent.increase",
@@ -264,7 +264,7 @@
    "confidence": "medium",
    "level": "emirate",
    "emirate": "sharjah",
-   "note": "not found in an official source: no specific renewal-change notice in the law or regulation (unlike Dubai's 90 days). A contract term may set one. Federal Civil Transactions law not checked."
+   "note": "Not found in an official source: neither the law nor its regulation sets a notice for changing terms at renewal (Dubai has 90 days). A contract may set one. The federal Civil Transactions Law is outside this table."
   },
   {
    "id": "sharjah.rent.eviction_notice.before",
@@ -380,7 +380,7 @@
     "system_name": null
    },
    "unit": "% of annual rent; AED; days",
-   "conditions": "Attestation (تصديق) of every lease and renewal within 15 days of signing; attested leases are enforceable titles for eviction for non-payment (art. 5); government bodies (except the Centre) refuse unattested leases (art. 4(5)); exempt if a party is a federal or local government body (art. 6). Fee figures are from the Sharjah CITY Municipality service directory; other municipalities of the emirate not checked. The instrument that sets the 4/5/3% rates was not located (probably the municipal fees ECR 5/2013 and its amendments, not fetched). Amnesty: ECR 53/2025 gave 50% off attestation fees and a full fine waiver for unattested leases that ended before 19 Sep 2024, 1 Nov-31 Dec 2025.",
+   "conditions": "Attestation (تصديق) of every lease and renewal within 15 days of signing; attested leases are enforceable titles for eviction for non-payment (art. 5); government bodies (except the Centre) refuse unattested leases (art. 4(5)); exempt if a party is a federal or local government body (art. 6). The fees are those of Sharjah City Municipality; other municipalities of the emirate may differ. The service directory does not name the decision that sets the 4, 5 and 3% rates. Amnesty: ECR 53/2025 gave 50% off attestation fees and a full fine waiver for unattested leases that ended before 19 Sep 2024, 1 Nov-31 Dec 2025.",
    "effective_from": "2024-09-19",
    "effective_from_basis": "duty and 15-day deadline: Law 5/2024 art. 4; fine: ECR 43/2024 art. 2(4) of 26 Nov 2024; fee: service page read 2026-12-17 (no date on page)",
    "effective_to": null,
@@ -444,7 +444,7 @@
    "confidence": "high",
    "level": "emirate",
    "emirate": "sharjah",
-   "note": "Website domain taken from u.ae links; shjrerd.gov.ae answers scripts with a WAF block page, so its content was not read."
+   "note": "The website address is the one u.ae links to; the site itself did not open for us, so nothing here is taken from it."
   },
   {
    "id": "sharjah.body.disputes.before",

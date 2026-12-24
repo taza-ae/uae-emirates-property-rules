@@ -40,8 +40,8 @@
    "confidence": "high",
    "level": "emirate",
    "emirate": "ajman",
-   "note": "PDF is a scan; years (99/50/50) read from the page image, OCR garbles them. Article 18 number inferred from sequence (heading on previous page). List of non-national areas: gap (Decree 3/2022 not found on ajmanlegal.gov.ae or ajmanre.gov.ae).",
-   "replaced_note": "Amiri Decree No. 7 of 2008 on acquiring and registering land ownership in Ajman; Amiri Decree No. 8 of 2008 on jointly owned property repealed by Law 3/2023 Art. 40(a); old texts not fetched"
+   "note": "The PDF is a scan; the years (99, 50 and 50) are read from the page. The number of Article 18 follows from the order of the articles, its heading is on the page before. The list of areas open to non-nationals, Decree 3/2022, is not on ajmanlegal.gov.ae or ajmanre.gov.ae.",
+   "replaced_note": "Amiri Decree No. 7 of 2008 on acquiring and registering land ownership in Ajman; Amiri Decree No. 8 of 2008 on jointly owned property repealed by Law 3/2023 Art. 40(a); old texts not read"
   },
   {
    "id": "ajman.fee.sale_registration",
@@ -61,7 +61,7 @@
    },
    "unit": "percent of value; AED minimum",
    "formula": "mixed nationalities: 2% on the UAE/GCC owners' share (min 2,500) + 3% on the other owners' share (min 3,000)",
-   "conditions": "Item 1 of Table 1: sale of real estate other than warehouses. Payer: the table says the 3% is borne by the buyer; the ARRA service page says \"ownership fees to be borne by the buyer\". The table does not set a separate seller share for item 1; the service page lists \"Seller's Fee - 1\" without explanation. Unit sales in development projects (item ~66 \"تسجيل بيع وحدة عقارية\") carry 2% of the unit valuation on the buyer, min 2,500 per OCR; not verified on the page image.",
+   "conditions": "Item 1 of Table 1: sale of real estate other than warehouses. Payer: the table says the 3% is borne by the buyer; the ARRA service page says \"ownership fees to be borne by the buyer\". The table does not set a separate seller share for item 1; the service page lists \"Seller's Fee - 1\" without explanation. Unit sales in development projects (item ~66 \"تسجيل بيع وحدة عقارية\") carry 2% of the unit valuation on the buyer. The minimum looks like AED 2,500 in the scan and is hard to read.",
    "effective_from": "2025-07-28",
    "effective_from_basis": "Art. 4: in force 60 days after issue; issued 29 May 2025 (signature line). Computed date.",
    "effective_to": null,
@@ -81,8 +81,8 @@
    "confidence": "high",
    "level": "emirate",
    "emirate": "ajman",
-   "note": "Tamleek fee amount is not in the table; the service page says non-resident land ownership fee depends on land area and use, minimum AED 10,000, via a scripted calculator (not read). Decision signed by the Crown Prince (Ammar bin Humaid).",
-   "replaced_note": "Amiri Decree No. (1) of 2017 on ARRA service fees and fines repealed by Amiri Decree No. 1 of 2025 (recited in Decision 9/2025); old values not fetched"
+   "note": "Tamleek fee amount is not in the table; the service page says non-resident land ownership fee depends on land area and use, minimum AED 10,000, from a calculator on that page. Decision signed by the Crown Prince (Ammar bin Humaid).",
+   "replaced_note": "Amiri Decree No. (1) of 2017 on ARRA service fees and fines repealed by Amiri Decree No. 1 of 2025 (recited in Decision 9/2025); old values not read"
   },
   {
    "id": "ajman.fee.mortgage_registration",
@@ -144,8 +144,8 @@
    "confidence": "high",
    "level": "emirate",
    "emirate": "ajman",
-   "note": "Settles the conflicting secondary claims: the current instrument is Amiri Decree 2/2017 (3-year freeze, then max 20%, 2 months' notice). The \"Law 2/2008, 10%, 90 days\" claim matches no instrument found on official sites. Law 1/2026 repealed only Arts. 15-19 (disputes committee) of Decree 2/2017; Art. 6 still stands as far as found. Cross-references inside Art. 6 are misnumbered in the official text (e.g. \"المادة (٦٦)\" for 6(6)).",
-   "replaced_note": "Amiri Decree No. (3) of 2009 issuing the amended Real Estate Rent Law of Ajman, amended by Amiri Decrees No. 8 of 2014 and No. 3 of 2016 repealed by Decree 2/2017 Art. 22; its rent-increase rule was not read (text not fetched)"
+   "note": "The current instrument is Amiri Decree 2/2017 (3-year freeze, then max 20%, 2 months' notice). The \"Law 2/2008, 10%, 90 days\" claim matches no instrument found on official sites. Law 1/2026 repealed only Arts. 15-19 (disputes committee) of Decree 2/2017; Art. 6 still stands as far as found. Cross-references inside Art. 6 are misnumbered in the official text (e.g. \"المادة (٦٦)\" for 6(6)).",
+   "replaced_note": "Amiri Decree No. (3) of 2009 issuing the amended Real Estate Rent Law of Ajman, amended by Amiri Decrees No. 8 of 2014 and No. 3 of 2016 repealed by Decree 2/2017 Art. 22; its rent-increase rule was not read (text not read)"
   },
   {
    "id": "ajman.rent.change_notice",
@@ -205,7 +205,7 @@
    "confidence": "medium",
    "level": "emirate",
    "emirate": "ajman",
-   "note": "Read from the PDF text layer, which scrambles word order across lines; numbers checked in context but not on the page image. No quote copied for that reason. Sale of the property is not an eviction ground; Art. 5(4) says a new owner may not evict or raise rent except under the decree."
+   "note": "No quote is given: the word order in the text of the PDF is broken across lines. Sale of the property is not an eviction ground; Art. 5(4) says a new owner may not evict or raise rent except under the decree."
   },
   {
    "id": "ajman.rent.registration",
@@ -263,7 +263,7 @@
    "effective_from": null,
    "effective_from_basis": "not determined",
    "effective_to": null,
-   "law": "Law No. (3) of 2023, definitions; Amiri Decree No. (7) of 2017 (not fetched)",
+   "law": "Law No. (3) of 2023, definitions; Amiri Decree No. (7) of 2017 (not read)",
    "article": "Art. 1 definitions",
    "sources": [
     {

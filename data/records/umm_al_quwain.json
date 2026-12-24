@@ -71,7 +71,7 @@
    "confidence": "medium",
    "level": "emirate",
    "emirate": "umm_al_quwain",
-   "note": "Current status unverified: no later UAQ fee instrument was found, but the LD site has not been updated since 2017. Usufruct/musataha contracts: 2% of contract value (item 2; Art. 3(2) amount garbled in OCR)."
+   "note": "Current status unverified: no later UAQ fee instrument was found, but the LD site has not been updated since 2017. Usufruct/musataha contracts: 2% of contract value (item 2; the amount in Art. 3(2) cannot be read in the scan)."
   },
   {
    "id": "umm_al_quwain.fee.mortgage_registration",
@@ -128,7 +128,7 @@
    "confidence": "low",
    "level": "emirate",
    "emirate": "umm_al_quwain",
-   "note": "not found in an official source. Tried: ld.uaq.ae Laws page (only 5 PDFs: brokerage law, Law 3/2006, Law 1/2009, Resolution 7/2008, Decree 6/2014; no tenancy law); uaq.ae, uaq.gov.ae, legal.uaq.ae, uaqmunicipality.ae, uaqmun.ae (no response); uaqejari.gov.ae (connection failed, also through a page-reading service); uaelegislation.gov.ae local legislation (403 to scripts); web search for the UAQ tenancy law on official domains (none). Pointers only (not sources): Law 3/2006 recites \"Law No. (1) of 2006 regulating the relationship between landlords and tenants in UAQ\"; press/indexes name amendments Law 1/2007, Law 3/2008 and Law 2/2011. Secondary claims conflict (max 10% a year with notice vs. no fixed cap); none verified."
+   "note": "Not found in an official source. Looked at: the Laws page of the UAQ Lands Department (five PDFs: the brokerage law, Law 3/2006, Law 1/2009, Resolution 7/2008 and Decree 6/2014; no tenancy law), the portal of the emirate and of its municipality (did not open) and the UAE legislation portal. Law 3/2006 names \"Law No. (1) of 2006 regulating the relationship between landlords and tenants in UAQ\"; press and indexes name amendments, Law 1/2007, Law 3/2008 and Law 2/2011. Property sites disagree (10% a year at most with notice, or no fixed cap); neither is confirmed by an official text."
   },
   {
    "id": "umm_al_quwain.rent.change_notice",
@@ -145,7 +145,7 @@
    "confidence": "low",
    "level": "emirate",
    "emirate": "umm_al_quwain",
-   "note": "not found in an official source. Tried: ld.uaq.ae Laws page (only 5 PDFs: brokerage law, Law 3/2006, Law 1/2009, Resolution 7/2008, Decree 6/2014; no tenancy law); uaq.ae, uaq.gov.ae, legal.uaq.ae, uaqmunicipality.ae, uaqmun.ae (no response); uaqejari.gov.ae (connection failed, also through a page-reading service); uaelegislation.gov.ae local legislation (403 to scripts); web search for the UAQ tenancy law on official domains (none). Pointers only (not sources): Law 3/2006 recites \"Law No. (1) of 2006 regulating the relationship between landlords and tenants in UAQ\"; press/indexes name amendments Law 1/2007, Law 3/2008 and Law 2/2011. Secondary claims conflict (max 10% a year with notice vs. no fixed cap); none verified."
+   "note": "Not found in an official source. Looked at: the Laws page of the UAQ Lands Department (five PDFs: the brokerage law, Law 3/2006, Law 1/2009, Resolution 7/2008 and Decree 6/2014; no tenancy law), the portal of the emirate and of its municipality (did not open) and the UAE legislation portal. Law 3/2006 names \"Law No. (1) of 2006 regulating the relationship between landlords and tenants in UAQ\"; press and indexes name amendments, Law 1/2007, Law 3/2008 and Law 2/2011. Property sites disagree (10% a year at most with notice, or no fixed cap); neither is confirmed by an official text."
   },
   {
    "id": "umm_al_quwain.rent.eviction_notice",
@@ -162,7 +162,7 @@
    "confidence": "low",
    "level": "emirate",
    "emirate": "umm_al_quwain",
-   "note": "not found in an official source. Tried: ld.uaq.ae Laws page (only 5 PDFs: brokerage law, Law 3/2006, Law 1/2009, Resolution 7/2008, Decree 6/2014; no tenancy law); uaq.ae, uaq.gov.ae, legal.uaq.ae, uaqmunicipality.ae, uaqmun.ae (no response); uaqejari.gov.ae (connection failed, also through a page-reading service); uaelegislation.gov.ae local legislation (403 to scripts); web search for the UAQ tenancy law on official domains (none). Pointers only (not sources): Law 3/2006 recites \"Law No. (1) of 2006 regulating the relationship between landlords and tenants in UAQ\"; press/indexes name amendments Law 1/2007, Law 3/2008 and Law 2/2011. Secondary claims conflict (max 10% a year with notice vs. no fixed cap); none verified."
+   "note": "Not found in an official source. Looked at: the Laws page of the UAQ Lands Department (five PDFs: the brokerage law, Law 3/2006, Law 1/2009, Resolution 7/2008 and Decree 6/2014; no tenancy law), the portal of the emirate and of its municipality (did not open) and the UAE legislation portal. Law 3/2006 names \"Law No. (1) of 2006 regulating the relationship between landlords and tenants in UAQ\"; press and indexes name amendments, Law 1/2007, Law 3/2008 and Law 2/2011. Property sites disagree (10% a year at most with notice, or no fixed cap); neither is confirmed by an official text."
   },
   {
    "id": "umm_al_quwain.rent.registration",
@@ -179,7 +179,7 @@
    "confidence": "low",
    "level": "emirate",
    "emirate": "umm_al_quwain",
-   "note": "not found in an official source. Tried: ld.uaq.ae Laws page (only 5 PDFs: brokerage law, Law 3/2006, Law 1/2009, Resolution 7/2008, Decree 6/2014; no tenancy law); uaq.ae, uaq.gov.ae, legal.uaq.ae, uaqmunicipality.ae, uaqmun.ae (no response); uaqejari.gov.ae (connection failed, also through a page-reading service); uaelegislation.gov.ae local legislation (403 to scripts); web search for the UAQ tenancy law on official domains (none). Pointers only (not sources): Law 3/2006 recites \"Law No. (1) of 2006 regulating the relationship between landlords and tenants in UAQ\"; press/indexes name amendments Law 1/2007, Law 3/2008 and Law 2/2011. Secondary claims conflict (max 10% a year with notice vs. no fixed cap); none verified. A UAQ e-lease platform exists at uaqejari.gov.ae (name from a search result) but could not be opened."
+   "note": "Not found in an official source. Looked at: the Laws page of the UAQ Lands Department (five PDFs: the brokerage law, Law 3/2006, Law 1/2009, Resolution 7/2008 and Decree 6/2014; no tenancy law), the portal of the emirate and of its municipality (did not open) and the UAE legislation portal. Law 3/2006 names \"Law No. (1) of 2006 regulating the relationship between landlords and tenants in UAQ\"; press and indexes name amendments, Law 1/2007, Law 3/2008 and Law 2/2011. Property sites disagree (10% a year at most with notice, or no fixed cap); neither is confirmed by an official text. A UAQ e-lease platform exists at uaqejari.gov.ae but did not open for us."
   },
   {
    "id": "umm_al_quwain.body.register",
@@ -233,7 +233,7 @@
    "confidence": "low",
    "level": "emirate",
    "emirate": "umm_al_quwain",
-   "note": "No official page naming the UAQ rent disputes body found. u.ae only says to refer to local municipalities; UAQ municipality sites did not respond. not found in an official source. Tried: ld.uaq.ae Laws page (only 5 PDFs: brokerage law, Law 3/2006, Law 1/2009, Resolution 7/2008, Decree 6/2014; no tenancy law); uaq.ae, uaq.gov.ae, legal.uaq.ae, uaqmunicipality.ae, uaqmun.ae (no response); uaqejari.gov.ae (connection failed, also through a page-reading service); uaelegislation.gov.ae local legislation (403 to scripts); web search for the UAQ tenancy law on official domains (none). Pointers only (not sources): Law 3/2006 recites \"Law No. (1) of 2006 regulating the relationship between landlords and tenants in UAQ\"; press/indexes name amendments Law 1/2007, Law 3/2008 and Law 2/2011. Secondary claims conflict (max 10% a year with notice vs. no fixed cap); none verified."
+   "note": "No official page names the body for rent disputes in UAQ; u.ae only says to ask the local municipality. Not found in an official source. Looked at: the Laws page of the UAQ Lands Department (five PDFs: the brokerage law, Law 3/2006, Law 1/2009, Resolution 7/2008 and Decree 6/2014; no tenancy law), the portal of the emirate and of its municipality (did not open) and the UAE legislation portal. Law 3/2006 names \"Law No. (1) of 2006 regulating the relationship between landlords and tenants in UAQ\"; press and indexes name amendments, Law 1/2007, Law 3/2008 and Law 2/2011. Property sites disagree (10% a year at most with notice, or no fixed cap); neither is confirmed by an official text."
   }
  ]
 }

@@ -21,7 +21,7 @@
    "confidence": "low",
    "level": "emirate",
    "emirate": "fujairah",
-   "note": "not found in an official source. Tried: fujmun.gov.ae laws page (only rent laws listed), circulars page, land e-services catalogue (26 service cards: no nationality rule stated), fujairah.ae portal, web search for Fujairah ownership/registration law (only a 2006 Al Etihad report of a draft land registration law allowing freehold for some nationals - not official). uaelegislation.gov.ae is 403 to scripts. Federal Civil Transactions Law applies in absence of local rules (not researched here)."
+   "note": "Not found in an official source. Looked at: the laws page of Fujairah Municipality (rent laws only), its circulars, its 26 land e-services (none states a nationality rule) and the fujairah.ae portal. A 2006 report in Al Etihad describes a draft land registration law with freehold for some nationals; a newspaper report of a draft is not a source for a rule. Where an emirate has no rule of its own, the federal Civil Transactions Law applies; this table does not cover it."
   },
   {
    "id": "fujairah.fee.sale_registration",
@@ -44,7 +44,7 @@
    "confidence": "low",
    "level": "emirate",
    "emirate": "fujairah",
-   "note": "not found in an official source as a rate; the authority's page gives only the basis (area and activity type). No fee table or decision found."
+   "note": "Not found in an official source as a rate; the authority's page gives only the basis (area and activity type). No fee table or decision found."
   },
   {
    "id": "fujairah.fee.mortgage_registration",
@@ -67,7 +67,7 @@
    "confidence": "low",
    "level": "emirate",
    "emirate": "fujairah",
-   "note": "not found in an official source as a figure."
+   "note": "Not found in an official source as a figure."
   },
   {
    "id": "fujairah.rent.increase",
@@ -88,7 +88,7 @@
    "effective_from_basis": "Law text: in force from issue; issued 26 Safar 1432 = 30 Jan 2011",
    "effective_to": null,
    "law": "Fujairah Law No. (1) of 2011 on leasing of places in the Emirate of Fujairah, as amended (latest found: Law No. (1) of 2021)",
-   "article": "Article 7(3) and 7(5) (numbers inferred, see note); also 5(4), 5(6), 6(6)",
+   "article": "Article 7(3) and 7(5) (numbers from the order of the articles); also 5(4), 5(6), 6(6)",
    "sources": [
     {
      "id": "fuj_law1_2011",
@@ -100,7 +100,7 @@
    "confidence": "medium",
    "level": "emirate",
    "emirate": "fujairah",
-   "note": "Arabic read from OCR of the scanned PDF served by Fujairah Municipality; article numbers on several pages were lost in OCR and are inferred from order (Art 1 definitions, 2 scope, 3 definition, 4 writing/registration, 5 term, 6 extension, 7 rent value, 8-9 landlord, 10 tenant, 11 termination, 12-13 committee, 14 complaint), consistent with the article numbers cited by the 2021 amendment. The 2021 amendment (Law 1/2021) does not touch Art 7. Law 1/2021 calls Law 1/2011 'وتعديلاته' (and its amendments), so other amendments may exist that we did not find - the cap should be re-checked against any amendment between 2011 and 2021 or after 2021. Third-party claims of 'once every two years after three years' (propdirect) are not in the 2011 text.",
+   "note": "The law is a scanned PDF on the site of Fujairah Municipality. The numbers of some articles are hard to read in the scan and are taken from their order (Art 1 definitions, 2 scope, 3 definition, 4 writing/registration, 5 term, 6 extension, 7 rent value, 8-9 landlord, 10 tenant, 11 termination, 12-13 committee, 14 complaint), consistent with the article numbers cited by the 2021 amendment. The 2021 amendment (Law 1/2021) does not touch Art 7. Law 1/2021 calls Law 1/2011 'وتعديلاته' (and its amendments), so other amendments may exist that we did not find - the cap should be re-checked against any amendment between 2011 and 2021 or after 2021. The claim 'once every two years after three years', repeated on property sites, is not in the 2011 text.",
    "replaced_note": "Fujairah Law No. (2) of 2007 on leasing of places repealed and replaced by Law 1/2011 (final provisions); its rent rule not found"
   },
   {
@@ -131,7 +131,7 @@
    "confidence": "medium",
    "level": "emirate",
    "emirate": "fujairah",
-   "note": "Arabic read from OCR of the scanned PDF served by Fujairah Municipality; article numbers on several pages were lost in OCR and are inferred from order (Art 1 definitions, 2 scope, 3 definition, 4 writing/registration, 5 term, 6 extension, 7 rent value, 8-9 landlord, 10 tenant, 11 termination, 12-13 committee, 14 complaint), consistent with the article numbers cited by the 2021 amendment."
+   "note": "The law is a scanned PDF on the site of Fujairah Municipality. The numbers of some articles are hard to read in the scan and are taken from their order (Art 1 definitions, 2 scope, 3 definition, 4 writing/registration, 5 term, 6 extension, 7 rent value, 8-9 landlord, 10 tenant, 11 termination, 12-13 committee, 14 complaint), consistent with the article numbers cited by the 2021 amendment."
   },
   {
    "id": "fujairah.rent.eviction_notice",
@@ -167,7 +167,7 @@
    "confidence": "medium",
    "level": "emirate",
    "emirate": "fujairah",
-   "note": "Arabic read from OCR of the scanned PDF served by Fujairah Municipality; article numbers on several pages were lost in OCR and are inferred from order (Art 1 definitions, 2 scope, 3 definition, 4 writing/registration, 5 term, 6 extension, 7 rent value, 8-9 landlord, 10 tenant, 11 termination, 12-13 committee, 14 complaint), consistent with the article numbers cited by the 2021 amendment. The quoted sentence spans several OCR lines; 'إلا' is as printed (likely ألا)."
+   "note": "The law is a scanned PDF on the site of Fujairah Municipality. The numbers of some articles are hard to read in the scan and are taken from their order (Art 1 definitions, 2 scope, 3 definition, 4 writing/registration, 5 term, 6 extension, 7 rent value, 8-9 landlord, 10 tenant, 11 termination, 12-13 committee, 14 complaint), consistent with the article numbers cited by the 2021 amendment. In the quoted sentence 'إلا' is as printed (likely ألا)."
   },
   {
    "id": "fujairah.rent.registration",
@@ -187,7 +187,7 @@
    "effective_from_basis": "Law 1/2011 issue date",
    "effective_to": null,
    "law": "Fujairah Law No. (1) of 2011 on leasing of places in the Emirate of Fujairah, as amended (latest found: Law No. (1) of 2021)",
-   "article": "Article 4(3)-(4) (number inferred); penalties chapter item 1",
+   "article": "Article 4(3)-(4) (number from the order of the articles); penalties chapter item 1",
    "sources": [
     {
      "id": "fuj_law1_2011",
@@ -204,7 +204,7 @@
    "confidence": "medium",
    "level": "emirate",
    "emirate": "fujairah",
-   "note": "Fee figure from the service page only (no fee decision found; Law 1/2011 leaves fees to Crown Prince regulations). 12% for industrial looks unusual but is what the page says. Arabic read from OCR of the scanned PDF served by Fujairah Municipality; article numbers on several pages were lost in OCR and are inferred from order (Art 1 definitions, 2 scope, 3 definition, 4 writing/registration, 5 term, 6 extension, 7 rent value, 8-9 landlord, 10 tenant, 11 termination, 12-13 committee, 14 complaint), consistent with the article numbers cited by the 2021 amendment."
+   "note": "Fee figure from the service page only (no fee decision found; Law 1/2011 leaves fees to Crown Prince regulations). 12% for industrial looks unusual but is what the page says. The law is a scanned PDF on the site of Fujairah Municipality. The numbers of some articles are hard to read in the scan and are taken from their order (Art 1 definitions, 2 scope, 3 definition, 4 writing/registration, 5 term, 6 extension, 7 rent value, 8-9 landlord, 10 tenant, 11 termination, 12-13 committee, 14 complaint), consistent with the article numbers cited by the 2021 amendment."
   },
   {
    "id": "fujairah.body.register",
@@ -255,7 +255,7 @@
    "effective_from_basis": "Law 1/2011 issue date",
    "effective_to": null,
    "law": "Fujairah Law No. (1) of 2011 on leasing of places in the Emirate of Fujairah, as amended (latest found: Law No. (1) of 2021)",
-   "article": "Chapter 5 (Articles 12-13, inferred)",
+   "article": "Chapter 5 (Articles 12-13 by order)",
    "sources": [
     {
      "id": "fuj_law1_2011",
@@ -267,7 +267,7 @@
    "confidence": "medium",
    "level": "emirate",
    "emirate": "fujairah",
-   "note": "No website for the committee found. Arabic read from OCR of the scanned PDF served by Fujairah Municipality; article numbers on several pages were lost in OCR and are inferred from order (Art 1 definitions, 2 scope, 3 definition, 4 writing/registration, 5 term, 6 extension, 7 rent value, 8-9 landlord, 10 tenant, 11 termination, 12-13 committee, 14 complaint), consistent with the article numbers cited by the 2021 amendment."
+   "note": "No website for the committee found. The law is a scanned PDF on the site of Fujairah Municipality. The numbers of some articles are hard to read in the scan and are taken from their order (Art 1 definitions, 2 scope, 3 definition, 4 writing/registration, 5 term, 6 extension, 7 rent value, 8-9 landlord, 10 tenant, 11 termination, 12-13 committee, 14 complaint), consistent with the article numbers cited by the 2021 amendment."
   }
  ]
 }

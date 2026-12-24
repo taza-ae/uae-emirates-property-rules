@@ -222,7 +222,7 @@ def build_gaps(meta, sources, records):
          "empty rather than fill it from a law firm's note, a broker's blog or memory. If you know the official text, "
          "please [open an issue](" + REPO_URL + "/issues/new/choose) with the link.", "",
          f"**{n - len(gaps)} of {n} cells** have an official source; **{len(gaps)}** are gaps.", ""]
-    L += ["| Emirate | Topic | What we tried |", "|---|---|---|"]
+    L += ["| Emirate | Topic | Where we looked |", "|---|---|---|"]
     for r in gaps:
         L.append(f"| {em[r['emirate']]['name_en']} | {tp[r['topic']]['title_en']} | {md_escape(r.get('note') or '')} |")
     return "\n".join(L) + "\n"
