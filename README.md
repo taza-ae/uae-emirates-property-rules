@@ -138,12 +138,12 @@ own page and the Arabic text of the law prevail.
 
 - [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
   increases, Ejari and the Golden Visa as data, each with its official source
+- [Gulf property rules for a foreign buyer](https://github.com/taza-ae/gulf-property-rules): ownership, fees,
+  residence and home loans in six countries side by side, each with its official source
+- [UAE utility tariffs](https://github.com/taza-ae/uae-utility-tariffs): electricity and water rates of the seven
+  emirates side by side, with a bill function for Python and JavaScript
 - [Dubai property law timeline](https://github.com/taza-ae/dubai-property-law-timeline): property laws, decrees and
   resolutions since 2006, with what each one changed
-- [Buying a home in Dubai, compared](https://github.com/taza-ae/buying-in-dubai-compared): taxes and fees to buy,
-  hold, let and sell in Dubai and eight other places, with a calculator
-- [Dubai property glossary](https://github.com/taza-ae/dubai-property-glossary): property and tenancy terms in
-  English and Arabic, as the laws write them
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=uae-emirates-property-rules&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
 Buying in Dubai in plain words: [taza.ae/buy](https://taza.ae/buy/?utm_source=github&utm_medium=referral&utm_campaign=uae-emirates-property-rules&utm_content=readme) · letting and managing a Dubai home:
