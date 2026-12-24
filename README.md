@@ -89,7 +89,8 @@ the map or pick a question.
   [GAPS.md](GAPS.md) lists what was tried. We did not get around blocks, logins or captchas.
 - **Checked by a script every month.** [`tools/check_sources.py`](tools/check_sources.py) opens each source and reports
   pages that moved or no longer show the phrase we read. A person then reads the page and any change becomes a new
-  record and a line in [CHANGELOG.md](CHANGELOG.md).
+  record and a line in [CHANGELOG.md](CHANGELOG.md). The day and outcome of the last check are in
+  [last_check.json](last_check.json).
 
 ## Limits
 

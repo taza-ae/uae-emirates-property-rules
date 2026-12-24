@@ -4,16 +4,20 @@
     python3 tools/check_sources.py            all sources
     python3 tools/check_sources.py SRC_ID ...  some of them
     python3 tools/check_sources.py --report out.md   also write the findings as Markdown (used by the monthly workflow)
+    python3 tools/check_sources.py --record   also write the day and the outcome to last_check.json (the monthly workflow)
 
 For each source in data/sources.json it fetches the page (or PDF) and looks for the phrases in its "check" list.
 A missing phrase does not prove the rule changed, only that a person should read the source again.
 Some government sites refuse scripts or answer only inside the country; they are printed as "could not fetch", never
 worked around, and the report only counts them. A page that answers 404 or 410 is listed as gone. After two silent
 answers from one site its other pages are skipped.
-PDF and scanned sources are only checked for an answer (their text needs a PDF reader).
+PDF and scanned sources are only checked for an answer (their text needs a PDF reader), and so are the pages where the
+text opens after a search or a click ("how_to_open" in data/sources.json): a person reads those. Pages cited in Arabic
+are asked for in Arabic, because some sites answer in English by default and the English page can differ.
 Standard library only. It always exits 0 (a site that refuses scripts is not a failure); the monthly workflow turns the
 report into a GitHub issue for a person to read.
 """
+import datetime
 import html
 import json
 import os
@@ -34,6 +38,12 @@ def norm(s):
     return re.sub(r"\s+", " ", s).strip().lower()
 
 
+def headers_for(source):
+    """Ask for the language the source was read in."""
+    language = "ar-AE" if source["language"].startswith("ar") else "en"
+    return {"User-Agent": UA, "Accept-Language": language}
+
+
 def text_of(raw, ctype):
     if "pdf" in ctype:
         return None
@@ -49,9 +59,12 @@ def main():
         i = args.index("--report")
         report = args[i + 1]
         del args[i:i + 2]
+    record = "--record" in args
+    if record:
+        args.remove("--record")
     sources = json.load(open(os.path.join(ROOT, "data", "sources.json"), encoding="utf-8"))["sources"]
     want = args or sorted(sources)
-    gone, dead, unreachable, pdfs, silent = [], [], [], [], {}
+    gone, dead, unreachable, by_hand, silent = [], [], [], [], {}
     for sid in want:
         s = sources[sid]
         host = urllib.parse.urlsplit(s["url"]).hostname
@@ -60,7 +73,7 @@ def main():
             unreachable.append(sid)
             continue
         try:
-            req = urllib.request.Request(s["url"], headers={"User-Agent": UA})
+            req = urllib.request.Request(s["url"], headers=headers_for(s))
             with urllib.request.urlopen(req, timeout=30) as r:
                 raw, ctype = r.read(), r.headers.get("Content-Type", "")
         except urllib.error.HTTPError as e:
@@ -78,7 +91,11 @@ def main():
         text = text_of(raw, ctype)
         if text is None:
             print(f"~ {sid}: PDF answered ({len(raw)} bytes); read it by hand")
-            pdfs.append(sid)
+            by_hand.append(sid)
+            continue
+        if s.get("how_to_open"):
+            print(f"~ {sid}: page answered; the text opens by hand: {s['how_to_open']}")
+            by_hand.append(sid)
             continue
         page = norm(text)
         missing = [p for p in s.get("check", []) if norm(p) not in page]
@@ -89,6 +106,11 @@ def main():
             print(f"ok {sid}")
     print(f"{len(want) - len(gone) - len(dead) - len(unreachable)} of {len(want)} sources answered as before; "
           f"{len(gone)} changed, {len(dead)} gone, {len(unreachable)} could not be fetched")
+    if record and not args:
+        out = {"date": datetime.date.today().isoformat(), "sources": len(want), "changed": [g[0] for g in gone],
+               "gone": [d[0] for d in dead], "did_not_answer": unreachable, "answered_read_by_a_person": by_hand}
+        with open(os.path.join(ROOT, "last_check.json"), "w", encoding="utf-8") as f:
+            f.write(json.dumps(out, indent=1) + "\n")
     if report:
         lines = []
         if gone:
