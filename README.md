@@ -20,8 +20,7 @@ page behind every cell.
 
 People often apply Dubai's rules to Sharjah or Abu Dhabi. Most property rules in the UAE are set by each emirate, so the
 4% transfer fee, Ejari, the RERA rent index and the 90-day notice are Dubai's, not the country's. This repository puts
-the seven rulebooks next to each other. Taza is a Dubai company that makes a free map of Dubai homes and publishes open
-data and tools about the city. Taza also lets, manages and sells homes in Dubai, so Dubai gets the same treatment here as every
+the seven rulebooks next to each other. Taza: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best. Taza also lets, manages and sells homes in Dubai, so Dubai gets the same treatment here as every
 other emirate, drawbacks included.
 
 *Information from public sources, not legal advice. The Arabic text of a law and the authority's own page prevail.
@@ -134,6 +133,12 @@ own page and the Arabic text of the law prevail.
 [Zenodo](https://doi.org/10.5281/zenodo.25319452) ·
 [Hugging Face](https://huggingface.co/datasets/taza-ae/uae-emirates-property-rules) ·
 [Kaggle](https://www.kaggle.com/datasets/tazaae/uae-emirates-property-rules)
+
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=uae-emirates-property-rules&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=uae-emirates-property-rules&utm_content=about)**
 
 ## More open data from Taza
 
